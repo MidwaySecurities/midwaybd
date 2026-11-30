@@ -77,11 +77,11 @@
   },
   "nextAuction": {
     "label": "Next Auction",
-    "tenor": "5-Year",
-    "date": "8 Dec 2026",
-    "amount": "৳2,000 Cr",
-    "applyBy": "Thursday 3 Dec 2026, 1:00 PM",
-    "applyNote": "Applications for the 1 Dec 2-Year auction (৳2,500 Cr) are closed. Clients apply in the Midway Portal by Thursday 1:00 PM for next week’s auction.",
+    "tenor": "2-Year",
+    "date": "1 Dec 2026",
+    "amount": "৳2,500 Cr",
+    "applyBy": "Thursday 26 Nov 2026, 1:00 PM",
+    "applyNote": "Clients apply in the Midway Portal by Thursday 1:00 PM for next week’s auction.",
     "cta": "Apply via Midway Portal"
   },
   "frequency": {

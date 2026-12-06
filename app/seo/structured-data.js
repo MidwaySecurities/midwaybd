@@ -23,8 +23,23 @@
  *   about: [{ name, description? }], keywords: [..], sources: [{ name, url }]
  *   app: { name, subCategory, featureList: [..], version }   (tool and app pages)
  *   noindex: true to keep a page out of search
+ *   undated: true when the page deliberately carries no dateModified (silences the freshness warning; the sitemap omits lastmod)
  * Visible content contract: content.faq.items = [{ q, a }]; the same objects drive the visible Q&A and the FAQPage schema.
  */
+
+/** FAQ answer text. `a` is a string, or an array of paragraphs plus an optional `list`. {placeholders} are filled from content.values,
+ *  so a fee, date or phone number lives in one place and the page and the markup always carry the same text. */
+/** Answer text may carry inline links written [label](key): `key` is a name in content.links (or a full address). The page turns them into
+ *  <a>; everywhere else (JSON-LD, search, validators) they are plain text, so the markup and the visible words are always identical. */
+export const stripLinks = (x) => String(x).replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1");
+/** Paragraphs and list items with {placeholders} filled and link markup kept (what the page renders). */
+export const faqRaw = (f, vals) => {
+  const fill = (x) => String(x).replace(/\{(\w+)\}/g, (m, k) => (vals && vals[k] !== undefined ? vals[k] : m));
+  return (Array.isArray(f.a) ? [...f.a, ...(f.list || [])] : [f.a]).map(fill);
+};
+/** Same, as plain text (link markup removed). */
+export const faqParts = (f, vals) => faqRaw(f, vals).map(stripLinks);
+export const faqText = (f, vals) => faqParts(f, vals).join(" ");
 
 export const abs = (path, origin) => (/^https?:\/\//.test(path) ? path : origin.replace(/\/$/, "") + (path.startsWith("/") ? path : "/" + path));
 
@@ -194,7 +209,7 @@ export function buildGraph(content, site) {
   if (faq.length) {
     graph.push({
       "@type": "FAQPage", "@id": faqId, url: p.url + "#faq", isPartOf: { "@id": pageId }, inLanguage: p.language,
-      mainEntity: faq.map((f, i) => ({ "@type": "Question", "@id": p.url + "#q" + (i + 1), name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      mainEntity: faq.map((f, i) => ({ "@type": "Question", "@id": p.url + "#q" + (i + 1), name: f.q, acceptedAnswer: { "@type": "Answer", text: faqText(f, content.values) } })),
     });
   }
   graph.push({
@@ -218,7 +233,7 @@ export function validateGraph(graph, content, site) {
   const types = nodes.flatMap((n) => [].concat(n["@type"]));
   ["Organization", "WebSite", "WebPage", "BreadcrumbList"].forEach((t) => { if (!types.includes(t)) errors.push("Missing " + t); });
   const p = pageInfo(content, site);
-  if (!p.dateModified) warnings.push("seo.dateModified is missing (freshness signal)");
+  if (!p.dateModified) { if (!(content.seo && content.seo.undated)) warnings.push("seo.dateModified is missing (freshness signal). A page that shows no date on purpose sets seo.undated: true."); }
   else if (!/^\d{4}-\d{2}-\d{2}/.test(p.dateModified)) errors.push("dateModified must be ISO");
   if (p.title.length > 65) warnings.push("Title is " + p.title.length + " characters (aim for 60 or fewer)");
   if (p.description.length > 160) warnings.push("Description is " + p.description.length + " characters (aim for 155 or fewer)");
@@ -228,7 +243,7 @@ export function validateGraph(graph, content, site) {
   if (faq.length && !fq) errors.push("FAQPage missing although the page has FAQ items");
   if (fq) {
     if (fq.mainEntity.length !== faq.length) errors.push("FAQ count differs from visible FAQ");
-    fq.mainEntity.forEach((q, i) => { if (q.name !== faq[i].q || q.acceptedAnswer.text !== faq[i].a) errors.push("FAQ " + (i + 1) + " differs from visible text"); });
+    fq.mainEntity.forEach((q, i) => { if (q.name !== faq[i].q || q.acceptedAnswer.text !== faqText(faq[i], content.values)) errors.push("FAQ " + (i + 1) + " differs from visible text"); });
   }
   const bc = nodes.find((n) => n["@type"] === "BreadcrumbList");
   if (bc) bc.itemListElement.forEach((i) => { if (!/^https?:\/\//.test(i.item)) errors.push("Breadcrumb item must be an absolute URL: " + i.item); });

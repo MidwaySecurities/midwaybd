@@ -1,0 +1,164 @@
+{
+  "_about": "Money leaves Midway the same day the DSE pays settlement into Midway's account, or on the first working day after the client's request if that is later (owner, 4 Dec 2026). RTGS (amount at or above rails[RTGS].minAmount) reaches the bank that day; BEFTN (below it) the next working day. Everything the Withdrawal Date Calculator knows lives in this file. To change a rule or add a holiday, edit data here; the code does not change. The calendar is copied from the DSE page https://www.dse.com.bd/holidays (see calendar.source). The calculator refuses to guess outside calendar.coveredFrom to calendar.coveredTo.",
+  "utcOffsetMinutes": 360,
+  "weekend": [
+    5,
+    6
+  ],
+  "calendar": {
+    "coveredFrom": "2026-01-01",
+    "coveredTo": "2026-12-31",
+    "checkedOn": "2026-12-04",
+    "source": {
+      "name": "DSE: Holidays and Trading Sessions",
+      "url": "https://www.dse.com.bd/holidays"
+    },
+    "holidays": [
+      {
+        "name": "Shab-e-Barat",
+        "from": "2026-02-04",
+        "bn": "শবে বরাত"
+      },
+      {
+        "name": "13th National Parliamentary Election and Referendum",
+        "from": "2026-02-11",
+        "to": "2026-02-12",
+        "bn": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও গণভোট"
+      },
+      {
+        "name": "Shaheed Day and International Mother Language Day",
+        "from": "2026-02-21",
+        "bn": "শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস"
+      },
+      {
+        "name": "Shab-e-Qadar",
+        "from": "2026-03-17",
+        "bn": "শবে কদর"
+      },
+      {
+        "name": "Jumat-ul-Bida",
+        "from": "2026-03-20",
+        "bn": "জুমাতুল বিদা"
+      },
+      {
+        "name": "Eid-ul-Fitr",
+        "from": "2026-03-17",
+        "to": "2026-03-23",
+        "bn": "ঈদুল ফিতর"
+      },
+      {
+        "name": "Independence Day",
+        "from": "2026-03-26",
+        "bn": "স্বাধীনতা দিবস"
+      },
+      {
+        "name": "Bengali New Year",
+        "from": "2026-04-14",
+        "bn": "পহেলা বৈশাখ"
+      },
+      {
+        "name": "May Day",
+        "from": "2026-05-01",
+        "bn": "মে দিবস"
+      },
+      {
+        "name": "Buddha Purnima",
+        "from": "2026-05-01",
+        "bn": "বুদ্ধ পূর্ণিমা"
+      },
+      {
+        "name": "Eid-ul-Azha",
+        "from": "2026-05-25",
+        "to": "2026-05-31",
+        "bn": "ঈদুল আযহা"
+      },
+      {
+        "name": "Muharram (Ashura)",
+        "from": "2026-06-26",
+        "bn": "আশুরা (মহররম)"
+      },
+      {
+        "name": "Trading Holiday (Bank Holiday)",
+        "from": "2026-07-01",
+        "bn": "ট্রেডিং ছুটি (ব্যাংক ছুটি)"
+      },
+      {
+        "name": "July Uprising Day",
+        "from": "2026-08-05",
+        "bn": "জুলাই গণঅভ্যুত্থান দিবস"
+      },
+      {
+        "name": "Eid-e-Milad-un-Nabi",
+        "from": "2026-08-26",
+        "bn": "ঈদে মিলাদুন্নবী"
+      },
+      {
+        "name": "Janmashtami",
+        "from": "2026-09-04",
+        "bn": "জন্মাষ্টমী"
+      },
+      {
+        "name": "Durga Puja (Dashami)",
+        "from": "2026-10-20",
+        "to": "2026-10-22",
+        "bn": "দুর্গাপূজা (বিজয়া দশমী)"
+      },
+      {
+        "name": "Victory Day",
+        "from": "2026-12-16",
+        "bn": "বিজয় দিবস"
+      },
+      {
+        "name": "Christmas Day",
+        "from": "2026-12-25",
+        "bn": "বড়দিন"
+      },
+      {
+        "name": "Trading Holiday (Bank Holiday)",
+        "from": "2026-12-31",
+        "bn": "ট্রেডিং ছুটি (ব্যাংক ছুটি)"
+      }
+    ]
+  },
+  "categories": [
+    "A",
+    "B",
+    "N",
+    "Z"
+  ],
+  "settlement": [
+    {
+      "from": "2026-01-01",
+      "days": {
+        "A": 2,
+        "B": 2,
+        "N": 2,
+        "Z": 3
+      },
+      "spotDays": 1,
+      "note": "T+2 for A, B and N; T+3 for Z. A trade in the Spot market (the trading days just before a record date) settles T+1 for every category; the Z category on Spot days is not separately confirmed."
+    },
+    {
+      "from": "2027-01-04",
+      "days": {},
+      "confirmed": false,
+      "note": "DSE starts T+1 on this date. Which categories it covers (and how it treats the Spot market) is not yet published, so no date is given for trades from this day. Add the days per category, and spotDays, here once DSE confirms."
+    }
+  ],
+  "request": {
+    "workingDaysBeforeSettlement": 1,
+    "requestCutoff": "14:00",
+    "cutoffNote": "A request made today after this time counts as the next working day (owner, 5 Dec 2026)."
+  },
+  "rails": [
+    {
+      "id": "RTGS",
+      "minAmount": 100000,
+      "workingDaysAfterTransfer": 0
+    },
+    {
+      "id": "BEFTN",
+      "workingDaysAfterTransfer": 1
+    }
+  ]
+}

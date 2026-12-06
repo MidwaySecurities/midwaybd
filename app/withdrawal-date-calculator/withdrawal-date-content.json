@@ -1,0 +1,391 @@
+{
+  "seo": {
+    "type": "tool",
+    "path": "/tools/withdrawal-date-calculator",
+    "title": "Withdrawal Date Calculator for DSE Share Sales | Midway",
+    "description": "Find the date your share sale money can reach your bank. Free Midway calculator for DSE settlement, holidays, RTGS and BEFTN transfers.",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "section": "Tools",
+    "image": "/og/withdrawal-date-calculator.png",
+    "about": [
+      {
+        "name": "Settlement",
+        "description": "The step that completes a DSE trade, a set number of trading days after the sale, after which the sale proceeds can be withdrawn."
+      },
+      {
+        "name": "RTGS and BEFTN",
+        "description": "The Bangladesh Bank networks used to send money to a bank account. RTGS is used for larger amounts and BEFTN for smaller ones."
+      }
+    ],
+    "keywords": [
+      "withdrawal date calculator",
+      "DSE settlement calculator",
+      "when can I withdraw money after selling shares",
+      "T+2 settlement Bangladesh",
+      "RTGS BEFTN withdrawal",
+      "Midway Securities withdrawal"
+    ],
+    "sources": [
+      {
+        "name": "Dhaka Stock Exchange: Holidays and Trading Sessions",
+        "url": "https://www.dse.com.bd/holidays"
+      }
+    ],
+    "app": {
+      "name": "Withdrawal Date Calculator",
+      "subCategory": "Withdrawal date calculator",
+      "version": "1.0",
+      "featureList": [
+        "Date your share sale money can reach your bank",
+        "Skips DSE holidays, Fridays and Saturdays",
+        "RTGS or BEFTN date chosen by the withdrawal amount",
+        "Spot market sales settle sooner",
+        "Earliest day you can place the withdrawal request",
+        "Works for A, B, N and Z Category shares"
+      ]
+    },
+    "alternates": {
+      "bn": "/bn/tools/withdrawal-date-calculator"
+    }
+  },
+  "values": {
+    "settleAbn": "2",
+    "settleZ": "3",
+    "rtgsMin": "Tk 1,00,000",
+    "calendarTo": "Thursday, 31 December 2026",
+    "t1Date": "Monday, 4 January 2027",
+    "spotDaysText": "1 trading day",
+    "cutoff": "2:00 PM"
+  },
+  "labels": {
+    "weekdays": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "currency": "Tk ",
+    "am": "AM",
+    "pm": "PM",
+    "day": [
+      "trading day",
+      "trading days"
+    ],
+    "dseDay": [
+      "DSE trading day",
+      "DSE trading days"
+    ],
+    "ariaBreadcrumb": "Breadcrumb",
+    "ariaRelated": "Related pages",
+    "ariaWhatsapp": "WhatsApp",
+    "chatWhatsapp": "Chat on WhatsApp"
+  },
+  "links": {
+    "portal": "https://portal.midwaybd.com/",
+    "openBo": "https://portal.midwaybd.com/bo/portal-login",
+    "web": "https://oms.midwaybd.com/",
+    "app": "/mobile-app",
+    "pricing": "/pricing",
+    "faq": "/frequently-asked-question",
+    "withdrawals": "/withdrawals",
+    "deposit": "/deposit",
+    "tools": "/tools",
+    "whatsapp": "https://wa.me/8801874444816?text=I%20have%20a%20question%20about%20my%20withdrawal%20date."
+  },
+  "header": {
+    "breadcrumb": [
+      "Home",
+      "Tools",
+      "Withdrawal Date Calculator"
+    ],
+    "headline": "Withdrawal Date Calculator",
+    "subhead": "Find the date your share sale money can reach your bank account, counting DSE trading days, holidays and the RTGS or BEFTN transfer.",
+    "summary": "In short: sale proceeds can be withdrawn once the trade settles, {settleAbn} DSE trading days after the sale for A, B and N Category shares and {settleZ} for Z Category shares. By Bangladesh Bank rules, withdrawals of {rtgsMin} or more go by RTGS, and withdrawals below {rtgsMin} go by BEFTN and arrive the next working day.",
+    "altLang": {
+      "label": "বাংলা",
+      "href": "/bn/withdrawal-date-calculator",
+      "lang": "bn"
+    }
+  },
+  "inputs": {
+    "title": "Check Your Date",
+    "modeLabel": "What Are You Withdrawing?",
+    "modes": [
+      {
+        "id": "sale",
+        "label": "Proceeds of a Share Sale"
+      },
+      {
+        "id": "account",
+        "label": "Money Already in My Account"
+      }
+    ],
+    "saleDate": {
+      "label": "Date You Sold the Shares"
+    },
+    "category": {
+      "label": "Share Category",
+      "hint": "A, B and N Category shares settle in {settleAbn} trading days and Z Category shares in {settleZ}."
+    },
+    "requestDate": {
+      "label": "Date You Will Place the Request",
+      "hint": "Today unless you change it. A request made today after {cutoff} counts as the next working day."
+    },
+    "spot": {
+      "label": "Was the Share in the Spot Market on That Day?",
+      "options": [
+        {
+          "id": "no",
+          "label": "No"
+        },
+        {
+          "id": "yes",
+          "label": "Yes"
+        }
+      ],
+      "hint": "Shares trade in the Spot market for a few trading days before a company's record date. A Spot market sale settles {spotDaysText} after the sale. If you are not sure, leave it on No."
+    },
+    "amount": {
+      "label": "Amount You Want to Withdraw",
+      "prefix": "Tk",
+      "placeholder": "For example 2,50,000"
+    }
+  },
+  "messages": {
+    "empty": "Choose the date of your sale to see when your money can reach your bank.",
+    "emptyAccount": "Choose the day you will place your request.",
+    "closedWeekend": "The DSE was closed on {date} (weekend), so no trade could take place that day. Please choose a trading day.",
+    "closedHoliday": "The DSE was closed on {date} for {name}, so no trade could take place that day. Please choose a trading day.",
+    "future": "Please choose today or an earlier date.",
+    "past": "Please choose today or a later date.",
+    "invalid": "Please check the date you entered.",
+    "checkCalendar": "We cannot give a reliable date for this one yet. The days involved go beyond the DSE holiday calendar we have, which runs to {calendarTo}. Please ask us and we will confirm the date.",
+    "checkUnconfirmed": "The DSE starts T+1 settlement on {t1Date} and has not yet published which shares it covers. Until it does, we do not give a date for trades from that day. Please ask us and we will confirm.",
+    "checkRow": "Please check with us",
+    "askUs": "Ask on WhatsApp",
+    "emptyAmount": "Enter the amount you want to withdraw to see your date.",
+    "amount": "Please enter an amount greater than zero."
+  },
+  "result": {
+    "title": "Your Estimated Date",
+    "estimate": "Estimate",
+    "bigLabel": "Expected in Your Bank Account",
+    "today": "Today",
+    "rails": {
+      "RTGS": {
+        "name": "RTGS"
+      },
+      "BEFTN": {
+        "name": "BEFTN"
+      }
+    },
+    "stepsTitle": "Step by Step",
+    "steps": {
+      "trade": {
+        "title": "You Sell",
+        "detail": "A DSE trading day. The time of day does not matter."
+      },
+      "requestFrom": {
+        "title": "Place Your Request",
+        "detail": "Use the QuickTrade Pro app, the Midway Portal or the website. You can request on the working day before settlement.",
+        "dateTemplate": "From {date}"
+      },
+      "requestNow": {
+        "title": "Place Your Request",
+        "date": "Now",
+        "detail": "Use the QuickTrade Pro app, the Midway Portal or the website."
+      },
+      "settle": {
+        "title": "Trade Settles",
+        "detail": "{days} after the sale. The DSE deposits the money into Midway's account on this day."
+      },
+      "settleSpot": {
+        "title": "Trade Settles",
+        "detail": "{days} after the sale, because the share was in the Spot market. The DSE deposits the money into Midway's account on this day."
+      },
+      "settled": {
+        "title": "Trade Settled",
+        "detail": "{days} after the sale. The DSE has already deposited the money into Midway's account."
+      },
+      "settledSpot": {
+        "title": "Trade Settled",
+        "detail": "{days} after the sale, because the share was in the Spot market. The DSE has already deposited the money into Midway's account."
+      },
+      "requestDay": {
+        "title": "Place Your Request",
+        "detail": "Use the QuickTrade Pro app, the Midway Portal or the website."
+      },
+      "requestMoved": {
+        "title": "Your Request Counts From",
+        "detail": "A request placed on a closed day or after {cutoff} counts as the next working day."
+      },
+      "sendRTGS": {
+        "title": "Midway Sends the Money",
+        "detail": "Sent by RTGS on this day. It reaches your bank the same working day."
+      },
+      "sendBEFTN": {
+        "title": "Midway Sends the Money",
+        "detail": "Sent by BEFTN on this day. BEFTN reaches your bank the next working day."
+      },
+      "arrive": {
+        "title": "Money Reaches Your Bank",
+        "detail": "The next working day after Midway sends it."
+      }
+    },
+    "skipped": "Not counted: {list}. Fridays and Saturdays are not counted either.",
+    "calendarNote": "Uses the DSE holiday calendar to {calendarTo}, as published on dse.com.bd and checked on {checkedOn}.",
+    "calendarLink": "DSE Holidays",
+    "estimateNote": "This is an estimate, not a promise. The DSE or Bangladesh Bank can change a holiday or a timing, and a request made today after {cutoff} counts as the next working day."
+  },
+  "how": {
+    "title": "How the Date Is Worked Out",
+    "items": [
+      {
+        "title": "Your Trade Settles",
+        "body": "A sale settles {settleAbn} DSE trading days later for A, B and N Category shares and {settleZ} for Z Category shares. A Spot market sale settles {spotDaysText} after the sale. The DSE is closed on Fridays, Saturdays and public holidays, so those days are not counted."
+      },
+      {
+        "title": "You Request Ahead",
+        "body": "You can place your withdrawal request on the working day before settlement, in the [QuickTrade Pro](app) app, the [Midway Portal](portal) or on [oms.midwaybd.com](web). Withdrawal is fully automated."
+      },
+      {
+        "title": "Midway Sends the Money",
+        "body": "Midway sends your money out the same day the DSE deposits it into Midway's account. By Bangladesh Bank rules, withdrawals of {rtgsMin} or more go by RTGS, and withdrawals below {rtgsMin} go by BEFTN and arrive the next working day. Both follow Bangladesh Bank timing rules."
+      }
+    ],
+    "example": "Example: a sale of an A Category share on Monday, 14 December 2026 settles on Thursday, 17 December 2026, because Wednesday, 16 December 2026 is Victory Day. An RTGS withdrawal arrives that day, and a BEFTN withdrawal on Sunday, 20 December 2026."
+  },
+  "faq": {
+    "title": "Withdrawal Date Questions",
+    "items": [
+      {
+        "q": "How long does it take to withdraw money after I sell shares?",
+        "a": [
+          "Sale proceeds can be withdrawn once the trade settles. That is {settleAbn} DSE trading days after the sale for A, B and N Category shares and {settleZ} for Z Category shares. Fridays, Saturdays and public holidays are not counted.",
+          "Midway sends the money out the same day the DSE deposits it into Midway's account. By Bangladesh Bank rules, withdrawals of {rtgsMin} or more go by RTGS, and withdrawals below {rtgsMin} go by BEFTN and arrive the next working day. Use the calculator above for your exact date."
+        ]
+      },
+      {
+        "q": "What does the Spot market change?",
+        "a": [
+          "Shares trade in the Spot market for a few trading days before a company's record date. A sale in the Spot market settles {spotDaysText} after the sale, so the money reaches you sooner.",
+          "Choose Yes on the calculator if the share was in the Spot market on the day you sold it. If you are not sure, leave it on No, which gives the later date."
+        ]
+      },
+      {
+        "q": "Can I request a withdrawal before my shares settle?",
+        "a": [
+          "Yes. You can place your withdrawal request on the working day before settlement, in the [QuickTrade Pro](app) app, the [Midway Portal](portal) or on [oms.midwaybd.com](web). The calculator shows the first day you can request.",
+          "Midway sends the money the same day the DSE deposits it into Midway's account, so a request placed ahead does not wait any longer than it has to."
+        ]
+      },
+      {
+        "q": "What is the difference between RTGS and BEFTN?",
+        "a": [
+          "By Bangladesh Bank rules, withdrawals of {rtgsMin} or more go by RTGS, and withdrawals below {rtgsMin} go by BEFTN, which reaches your bank the next working day. Midway chooses automatically by the amount.",
+          "Both run on the Bangladesh Bank network and follow its timing rules."
+        ]
+      },
+      {
+        "q": "Why are weekends and holidays not counted?",
+        "a": [
+          "Settlement is counted in DSE trading days. The DSE is closed on Fridays, Saturdays and public holidays. Bank transfers also run only on working days, so the calculator counts the same working days for both.",
+          "For example, a sale on Monday, 14 December 2026 settles on Thursday, 17 December 2026, because Wednesday, 16 December 2026 is Victory Day."
+        ]
+      },
+      {
+        "q": "Does Midway charge a fee for withdrawals?",
+        "a": [
+          "No. Midway does not charge any deposit or withdrawal fees. Our other published charges are on the [Pricing](pricing) page."
+        ]
+      },
+      {
+        "q": "Is the date I see guaranteed?",
+        "a": [
+          "No. It is an estimate based on the DSE holiday list and the usual RTGS and BEFTN timing. The DSE or Bangladesh Bank can change a holiday or a timing, and a request made today after {cutoff} counts as the next working day. If the date matters to you, ask us on WhatsApp."
+        ]
+      },
+      {
+        "q": "Why does the calculator sometimes say to check with Midway?",
+        "a": [
+          "It only gives a date it can stand behind. It uses the DSE holiday list, which it currently has to {calendarTo}, and the settlement rules the DSE has confirmed.",
+          "The DSE starts T+1 settlement on {t1Date}. Until it publishes which shares T+1 covers, the calculator asks you to check with us for trades from that day."
+        ]
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Quick Glossary",
+    "items": [
+      {
+        "term": "Settlement",
+        "def": "The step that completes a trade. Shares and money change hands a set number of DSE trading days after the sale."
+      },
+      {
+        "term": "Spot Market",
+        "def": "A DSE market where a share trades for a few trading days before its record date. Trades there settle sooner than normal."
+      },
+      {
+        "term": "Trading Day",
+        "def": "A day the DSE is open: Sunday to Thursday, except public holidays."
+      },
+      {
+        "term": "BO Account",
+        "def": "Your Beneficiary Owner's account, which holds your shares electronically. You need one to trade on the DSE."
+      },
+      {
+        "term": "RTGS",
+        "def": "Real Time Gross Settlement, the Bangladesh Bank network that sends larger amounts to a bank account instantly."
+      },
+      {
+        "term": "BEFTN",
+        "def": "Bangladesh Electronic Funds Transfer Network, the Bangladesh Bank network that sends smaller amounts in batches, reaching the bank the next working day."
+      }
+    ]
+  },
+  "related": [
+    {
+      "label": "Frequently Asked Questions",
+      "href": "/frequently-asked-question"
+    },
+    {
+      "label": "Deposits and Withdrawals",
+      "href": "/withdrawals"
+    },
+    {
+      "label": "QuickTrade Pro",
+      "href": "/mobile-app"
+    },
+    {
+      "label": "All Tools",
+      "href": "/tools"
+    }
+  ],
+  "legal": "An estimate for information only, based on the DSE holiday list and the usual RTGS and BEFTN timing. Actual dates depend on the DSE, Bangladesh Bank and your bank, and can change. It is not a promise of a transfer date.",
+  "cta": {
+    "title": "Ready to Withdraw?",
+    "body": "Place your request in the QuickTrade Pro app, the Midway Portal or on the website, or ask us anything on WhatsApp.",
+    "primary": "Open Midway Portal",
+    "secondary": "Get QuickTrade Pro",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "whatsappKey": "withdrawal-date-calculator"
+}

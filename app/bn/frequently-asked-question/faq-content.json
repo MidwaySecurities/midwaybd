@@ -1,0 +1,1553 @@
+{
+  "seo": {
+    "type": "landing",
+    "path": "/frequently-asked-question",
+    "title": "Frequently Asked Questions | Midway Securities",
+    "description": "Answers to common questions about opening a BO account, trading on the DSE, deposits, withdrawals and QuickTrade Pro.",
+    "image": "/og/faq.png",
+    "section": "Support",
+    "breadcrumb": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "FAQ",
+        "path": "/frequently-asked-question"
+      }
+    ],
+    "about": [
+      {
+        "name": "BO Account"
+      },
+      {
+        "name": "Dhaka Stock Exchange trading"
+      },
+      {
+        "name": "QuickTrade Pro"
+      },
+      {
+        "name": "IPO"
+      },
+      {
+        "name": "Government bonds"
+      }
+    ],
+    "keywords": [
+      "Midway Securities FAQ",
+      "BO account Bangladesh",
+      "DSE trading questions",
+      "QuickTrade Pro help"
+    ],
+    "undated": true,
+    "alternates": {
+      "bn": "/bn/frequently-asked-question"
+    }
+  },
+  "values": {
+    "boFee": "Tk 150",
+    "scripNettingDate": "Thursday, 17 December 2026",
+    "t1Date": "Monday, 4 January 2027",
+    "hotline": "09609 100 142",
+    "email": "info@midwaybd.com",
+    "whatsappDisplay": "+880 1874-444816",
+    "hours": "Sunday to Thursday, 9:30 am to 5:30 pm"
+  },
+  "links": {
+    "portal": "https://portal.midwaybd.com/",
+    "openBo": "https://portal.midwaybd.com/bo/portal-login",
+    "linkBo": "https://portal.midwaybd.com/link-bo/portal-login",
+    "web": "https://oms.midwaybd.com/",
+    "whatsapp": "https://wa.me/8801874444816?text=I%20have%20a%20question%20about%20Midway",
+    "pricing": "/pricing",
+    "stocks": "/stocks",
+    "smeAtb": "/sme-atb",
+    "bonds": "/government-bonds",
+    "calendar": "/treasury-bond-center/auction-calendar",
+    "funds": "/mutual-funds",
+    "switching": "/link-bo-account",
+    "ipo": "/ipo",
+    "app": "/mobile-app",
+    "dividendCalc": "/dividend-calculator",
+    "withdrawalCalc": "/tools/withdrawal-date-calculator",
+    "bonusCalc": "/bonus-share-adjustment-calculator",
+    "android": "https://play.google.com/store/apps/details?id=com.midwaybd.quick_trade_pro",
+    "ios": "https://apps.apple.com/app/id6740322022"
+  },
+  "header": {
+    "breadcrumb": [
+      "Home",
+      "FAQ"
+    ],
+    "eyebrow": "Support · FAQ",
+    "headline": "Frequently Asked Questions",
+    "subhead": "Quick answers about your BO Account, money, trading and more. Can’t find yours? We are one message away.",
+    "searchLabel": "Search Questions",
+    "searchPlaceholder": "Search, for example “withdraw”",
+    "searchButton": "Search",
+    "breadcrumbLabel": "Breadcrumb",
+    "categoriesLabel": "Categories",
+    "altLang": {
+      "label": "বাংলা",
+      "href": "/bn/frequently-asked-question",
+      "lang": "bn"
+    }
+  },
+  "mostAsked": {
+    "title": "Most Asked",
+    "ids": [
+      "open-bo-account",
+      "bo-approval-time",
+      "how-to-withdraw",
+      "how-to-deposit",
+      "when-can-i-sell"
+    ]
+  },
+  "categories": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "start",
+      "label": "Getting Started"
+    },
+    {
+      "id": "money",
+      "label": "Deposits and Withdrawals"
+    },
+    {
+      "id": "trade",
+      "label": "Trading and QuickTrade Pro"
+    },
+    {
+      "id": "ipo",
+      "label": "IPOs"
+    },
+    {
+      "id": "bonds",
+      "label": "Bonds and Mutual Funds"
+    },
+    {
+      "id": "switch",
+      "label": "Switching Brokers"
+    },
+    {
+      "id": "account",
+      "label": "Account and Security"
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "id": "what-is-bo-account",
+        "cat": "start",
+        "q": "What is a BO Account?",
+        "a": [
+          "A BO (Beneficiary Owner) Account is the account that holds your shares, bonds and mutual fund units in electronic form at the Central Depository Bangladesh Limited (CDBL). You need one to buy or sell on the Dhaka Stock Exchange (DSE).",
+          "At Midway you open it online in the Midway Portal and trade it through [QuickTrade Pro](app)."
+        ],
+        "links": [
+          {
+            "label": "Open BO Account",
+            "key": "openBo"
+          }
+        ],
+        "related": [
+          "open-bo-account"
+        ],
+        "alias": [
+          "bo account meaning",
+          "what is bo",
+          "beneficiary owner",
+          "demat account",
+          "share account",
+          "bo akaunt",
+          "bo acount",
+          "b o account",
+          "বিও অ্যাকাউন্ট কী",
+          "বিও একাউন্ট কি",
+          "বিও অ্যাকাউন্ট মানে",
+          "শেয়ার অ্যাকাউন্ট",
+          "ডিম্যাট অ্যাকাউন্ট",
+          "bo account ki",
+          "biyo account ki",
+          "share account ki"
+        ]
+      },
+      {
+        "id": "open-bo-account",
+        "cat": "start",
+        "q": "How do I open a BO Account with Midway?",
+        "a": [
+          "Apply online in the Midway Portal. A standard individual BO Account has a {boFee} opening fee. For an NRB or Corporate BO Account, contact us first so our team can confirm the exact documents and guide you through the application."
+        ],
+        "links": [
+          {
+            "label": "Open BO Account",
+            "key": "openBo"
+          }
+        ],
+        "related": [
+          "bo-documents",
+          "bo-approval-time"
+        ],
+        "alias": [
+          "open bo account",
+          "bo account opening",
+          "create account",
+          "register",
+          "sign up",
+          "start investing",
+          "new account",
+          "bo acount open",
+          "bo account kholar niyom",
+          "account khola",
+          "account kivabe khulbo",
+          "biyo account kivabe khulbo",
+          "বিও অ্যাকাউন্ট খোলা",
+          "বিও একাউন্ট খুলব",
+          "অ্যাকাউন্ট খোলার নিয়ম",
+          "কীভাবে অ্যাকাউন্ট খুলবো",
+          "শেয়ার বাজারে অ্যাকাউন্ট",
+          "নতুন অ্যাকাউন্ট"
+        ]
+      },
+      {
+        "id": "bo-approval-time",
+        "cat": "start",
+        "q": "How long does it take to open a BO Account?",
+        "a": [
+          "If all your information is accurate, your BO Account is opened after 1 working day of your application. We email you the details."
+        ],
+        "alias": [
+          "how long bo account",
+          "bo account time",
+          "how many days bo account",
+          "account active kokhon",
+          "koto din lage",
+          "koto din lagbe",
+          "bo account koto dine hoy",
+          "কতদিন লাগে",
+          "কত দিন লাগবে",
+          "অ্যাকাউন্ট চালু হতে কতদিন",
+          "বিও অ্যাকাউন্ট কতদিনে হয়",
+          "approval time",
+          "waiting time"
+        ]
+      },
+      {
+        "id": "bo-documents",
+        "cat": "start",
+        "q": "What documents do I need for a resident individual BO Account?",
+        "a": [
+          "Have these ready before you apply:"
+        ],
+        "list": [
+          "National ID (NID)",
+          "Recent passport-size photograph",
+          "Bank Account Number",
+          "Nominee’s information and photograph",
+          "Valid mobile number and email address"
+        ],
+        "alias": [
+          "documents",
+          "required documents",
+          "papers",
+          "nid",
+          "national id",
+          "passport photo",
+          "nominee",
+          "ki ki lagbe",
+          "kagoj potro",
+          "কাগজপত্র",
+          "প্রয়োজনীয় কাগজ",
+          "কী কী লাগবে",
+          "এনআইডি",
+          "ছবি",
+          "docoments",
+          "documants",
+          "bank account number",
+          "ব্যাংক অ্যাকাউন্ট নম্বর",
+          "bank account number lagbe"
+        ]
+      },
+      {
+        "id": "nrb-company-bo",
+        "cat": "start",
+        "q": "Can NRBs and companies open an account?",
+        "a": [
+          "Yes. The documents are more detailed and depend on your residency, banking arrangements or company structure. For an NRB, we generally ask for your NID and passport copy, photograph and signature, proof of residence abroad where applicable, and your Bangladesh bank account number. A company generally needs its Certificate of Incorporation, Memorandum and Articles of Association, TIN, a Board Resolution, and details of its authorised signatories.",
+          "Contact us so our team can confirm the exact checklist for you."
+        ],
+        "links": [
+          {
+            "label": "Message Us on WhatsApp",
+            "key": "whatsapp"
+          }
+        ],
+        "alias": [
+          "nrb",
+          "non resident bangladeshi",
+          "expat",
+          "probashi",
+          "abroad",
+          "company account",
+          "corporate account",
+          "institution",
+          "limited company",
+          "প্রবাসী",
+          "প্রবাসী বাংলাদেশি",
+          "এনআরবি",
+          "কোম্পানি অ্যাকাউন্ট",
+          "কর্পোরেট অ্যাকাউন্ট",
+          "বিদেশ থেকে",
+          "probashi account",
+          "nrb account"
+        ]
+      },
+      {
+        "id": "bo-account-cost",
+        "cat": "start",
+        "q": "How much does it cost to open a BO Account?",
+        "a": [
+          "The opening fee is {boFee} for a standard individual BO Account. For all our published charges in one place, see Pricing."
+        ],
+        "links": [
+          {
+            "label": "See Pricing",
+            "key": "pricing"
+          }
+        ],
+        "related": [
+          "charges"
+        ],
+        "alias": [
+          "bo account fee",
+          "opening fee",
+          "account opening charge",
+          "cost",
+          "price",
+          "free",
+          "bo account cost koto",
+          "account khulte koto taka",
+          "koto taka lage",
+          "খরচ",
+          "ফি",
+          "অ্যাকাউন্ট খোলার খরচ",
+          "কত টাকা লাগে",
+          "বিও অ্যাকাউন্ট ফি",
+          "charge"
+        ]
+      },
+      {
+        "id": "charges",
+        "cat": "start",
+        "q": "What are Midway's charges?",
+        "a": [
+          "Midway does not charge any deposit or withdrawal fees. Our other published charges are on the Pricing page.",
+          "Brokerage commission follows industry-standard rates. Message us on WhatsApp and our team will confirm the rate for you."
+        ],
+        "links": [
+          {
+            "label": "See Pricing",
+            "key": "pricing"
+          },
+          {
+            "label": "Ask on WhatsApp",
+            "key": "whatsapp"
+          }
+        ],
+        "related": [
+          "bo-account-cost",
+          "deposit-charges"
+        ],
+        "alias": [
+          "commission",
+          "brokerage",
+          "brokerage fee",
+          "brokerage charge",
+          "fees",
+          "charges",
+          "pricing",
+          "tariff",
+          "cost of trading",
+          "service charge",
+          "কমিশন",
+          "ব্রোকারেজ",
+          "চার্জ",
+          "ফি কত",
+          "খরচ কত",
+          "commission koto",
+          "charge koto",
+          "fee koto",
+          "comission",
+          "comision",
+          "deposit fee free",
+          "withdrawal fee free",
+          "জমা ও উত্তোলন ফি নেই"
+        ]
+      },
+      {
+        "id": "how-many-bo",
+        "cat": "start",
+        "q": "How many BO Accounts can I have?",
+        "a": [
+          "You can open 1 single BO Account and 1 joint BO Account with a brokerage. You can also have BO Accounts with more than one brokerage."
+        ],
+        "related": [
+          "multiple-bo-app"
+        ],
+        "alias": [
+          "how many accounts",
+          "joint account",
+          "single account",
+          "multiple bo",
+          "two bo accounts",
+          "more than one account",
+          "family account",
+          "koyta account",
+          "joint bo",
+          "একাধিক অ্যাকাউন্ট",
+          "কয়টা অ্যাকাউন্ট",
+          "যৌথ অ্যাকাউন্ট",
+          "জয়েন্ট অ্যাকাউন্ট",
+          "একাধিক বিও"
+        ]
+      },
+      {
+        "id": "minimum-deposit",
+        "cat": "money",
+        "q": "Is there a minimum deposit?",
+        "a": [
+          "No. There is no minimum deposit at Midway."
+        ],
+        "alias": [
+          "minimum amount",
+          "minimum balance",
+          "least amount",
+          "how much to start",
+          "start with how much",
+          "minimum invest",
+          "minimum taka",
+          "kom pokkhe koto taka",
+          "সর্বনিম্ন",
+          "ন্যূনতম টাকা",
+          "সর্বনিম্ন জমা",
+          "কত টাকা দিয়ে শুরু",
+          "minimum deposite",
+          "minimun deposit"
+        ]
+      },
+      {
+        "id": "how-to-deposit",
+        "cat": "money",
+        "q": "How do I add money to my account, and how fast does it arrive?",
+        "a": [
+          "Midway creates a dedicated Virtual Account just for your BO Account. You can deposit by RTGS, NPSB, mobile money (bKash, Rocket and Nagad), credit cards or BEFTN.",
+          "Deposits by RTGS, NPSB, mobile money and credit cards reach your BO Account almost instantly. BEFTN deposits usually take 1 working day to clear."
+        ],
+        "links": [
+          {
+            "label": "Open Midway Portal",
+            "key": "portal"
+          }
+        ],
+        "related": [
+          "deposit-charges",
+          "minimum-deposit"
+        ],
+        "oldIds": [
+          "deposit-speed"
+        ],
+        "alias": [
+          "deposit",
+          "add money",
+          "fund account",
+          "put money",
+          "bkash",
+          "rocket",
+          "nagad",
+          "rtgs",
+          "npsb",
+          "beftn",
+          "card payment",
+          "deposit speed",
+          "how fast deposit",
+          "taka joma",
+          "taka joma dibo",
+          "joma",
+          "টাকা জমা",
+          "জমা",
+          "ডিপোজিট",
+          "টাকা জমা দেওয়া",
+          "বিকাশ",
+          "রকেট",
+          "নগদ",
+          "কত দ্রুত জমা",
+          "depost",
+          "diposit",
+          "deposite",
+          "virtual account",
+          "dedicated account",
+          "bo virtual account",
+          "ভার্চুয়াল অ্যাকাউন্ট",
+          "ভার্চুয়াল একাউন্ট",
+          "virtual account ki",
+          "vartual account"
+        ]
+      },
+      {
+        "id": "deposit-charges",
+        "cat": "money",
+        "q": "Are there charges for deposits?",
+        "a": [
+          "No. Midway never charges for any deposit.",
+          "However, your bank, mobile money provider or card issuer may apply their own charges. Mobile money and card charges are set by the provider, not Midway. Current charges are listed on our Pricing page."
+        ],
+        "links": [
+          {
+            "label": "See Pricing",
+            "key": "pricing"
+          }
+        ],
+        "alias": [
+          "deposit fee",
+          "deposit charge",
+          "bkash charge",
+          "card charge",
+          "bank charge",
+          "transfer fee",
+          "joma charge",
+          "জমার চার্জ",
+          "ডিপোজিট চার্জ",
+          "জমা দিতে ফি",
+          "বিকাশ চার্জ",
+          "কার্ড চার্জ",
+          "free deposit",
+          "deposit free",
+          "জমা ফ্রি",
+          "জমায় চার্জ নেই",
+          "joma free"
+        ]
+      },
+      {
+        "id": "how-to-withdraw",
+        "cat": "money",
+        "q": "How do I withdraw money?",
+        "a": [
+          "Withdrawal is fully automated. Place your request in the [QuickTrade Pro](app) app, the Midway Portal or on our website. The money goes to your registered bank account.",
+          "Withdrawals of Tk 1 lakh or more are sent automatically by RTGS, which is instant. Withdrawals below Tk 1 lakh are sent by BEFTN and are typically processed within 1 working day.",
+          "You can withdraw once your funds have matured. Check your Portfolio to see which have. Midway does not charge any withdrawal fee.",
+          "To estimate the date your share sale money can reach your bank, use the [Withdrawal Date Calculator](withdrawalCalc).",
+          "All fund transfers run on the Bangladesh Bank network and follow its timing rules."
+        ],
+        "links": [
+          {
+            "label": "Open Midway Portal",
+            "key": "portal"
+          }
+        ],
+        "related": [
+          "withdraw-after-sale"
+        ],
+        "alias": [
+          "withdraw",
+          "withdrawal",
+          "cash out",
+          "take money out",
+          "money out",
+          "withdrawl",
+          "withdrawel",
+          "widthdraw",
+          "taka tola",
+          "taka tolar niyom",
+          "taka uttolon",
+          "টাকা তোলা",
+          "টাকা উত্তোলন",
+          "উত্তোলন",
+          "টাকা তুলবো",
+          "টাকা তোলার নিয়ম",
+          "বিইএফটিএন",
+          "beftn withdraw",
+          "withdraw charge",
+          "withdraw fee",
+          "rtgs",
+          "rtgs withdraw",
+          "automatic withdrawal",
+          "withdraw request",
+          "আরটিজিএস",
+          "অটোমেটিক উত্তোলন",
+          "স্বয়ংক্রিয় উত্তোলন",
+          "rtgs diye taka tola"
+        ]
+      },
+      {
+        "id": "withdraw-after-sale",
+        "cat": "money",
+        "q": "When can I withdraw money after selling shares?",
+        "a": [
+          "Sale proceeds become withdrawable once the DSE settlement for that trade is complete. Today that is 2 trading days after the sale for A, B and N Category stocks and 3 for Z Category stocks. Then place a withdrawal request in the Midway Portal.",
+          "To estimate your own date, use the [Withdrawal Date Calculator](withdrawalCalc). It counts holidays and the transfer method (RTGS or BEFTN).",
+          "T+1 means a trade settles one trading day after the trade date. The DSE starts it on {t1Date}."
+        ],
+        "links": [
+          {
+            "label": "Open Midway Portal",
+            "key": "portal"
+          }
+        ],
+        "related": [
+          "when-can-i-sell",
+          "how-to-withdraw"
+        ],
+        "reviewBy": "2027-01-05",
+        "alias": [
+          "withdraw after selling",
+          "sale proceeds",
+          "sell money",
+          "when get money",
+          "money after sale",
+          "settlement withdraw",
+          "t+2",
+          "t+1",
+          "t plus 2",
+          "বিক্রির পর টাকা",
+          "শেয়ার বিক্রির টাকা",
+          "বিক্রির টাকা কবে",
+          "টাকা কবে পাবো",
+          "kokhon taka pabo",
+          "share becha taka",
+          "bikri taka",
+          "sell korar por taka",
+          "t+1 ki",
+          "টি প্লাস ওয়ান"
+        ]
+      },
+      {
+        "id": "where-to-trade",
+        "cat": "trade",
+        "q": "Where can I trade?",
+        "a": [
+          "Use [QuickTrade Pro](app), our trading app for [Android](android), [iOS](ios) and desktop. You can also trade on the web at [oms.midwaybd.com](web) with the same login. The app is available 24/7."
+        ],
+        "links": [
+          {
+            "label": "Open Web Trading",
+            "key": "web"
+          }
+        ],
+        "alias": [
+          "trade",
+          "buy shares",
+          "sell shares",
+          "trading app",
+          "web trading",
+          "oms",
+          "desktop trading",
+          "laptop trading",
+          "browser trading",
+          "quicktrade",
+          "quick trade pro",
+          "quicktrade pro",
+          "where to buy",
+          "kothay trade",
+          "kothay share kinbo",
+          "ট্রেড করবো কোথায়",
+          "শেয়ার কেনা",
+          "শেয়ার বেচা",
+          "ট্রেডিং অ্যাপ",
+          "ট্রেডিং",
+          "ওয়েব ট্রেডিং",
+          "কুইকট্রেড",
+          "kwiktrade",
+          "quick trad"
+        ]
+      },
+      {
+        "id": "download-quicktrade-pro",
+        "cat": "trade",
+        "q": "How do I download QuickTrade Pro?",
+        "a": [
+          "[QuickTrade Pro](app) is available for [Android](android) and [iOS](ios). You can also use it on any desktop, laptop, tablet or mobile browser at [oms.midwaybd.com](web) with the same User ID and password."
+        ],
+        "links": [
+          {
+            "label": "See the Mobile App",
+            "key": "app"
+          },
+          {
+            "label": "Open Web Trading",
+            "key": "web"
+          }
+        ],
+        "alias": [
+          "download app",
+          "install app",
+          "app store",
+          "play store",
+          "google play",
+          "android app",
+          "iphone app",
+          "ios app",
+          "mobile app",
+          "get the app",
+          "app download",
+          "app kothay pabo",
+          "app download korbo",
+          "অ্যাপ ডাউনলোড",
+          "অ্যাপ",
+          "মোবাইল অ্যাপ",
+          "প্লে স্টোর",
+          "অ্যাপ স্টোর",
+          "ডাউনলোড",
+          "downlod",
+          "donload"
+        ]
+      },
+      {
+        "id": "quicktrade-free-approved",
+        "cat": "trade",
+        "q": "Is QuickTrade Pro free, and is it DSE approved?",
+        "a": [
+          "Yes to both. [QuickTrade Pro](app) is free for Midway clients and is a DSE-approved mobile app. Here is what you get:"
+        ],
+        "links": [
+          {
+            "label": "See the Mobile App",
+            "key": "app"
+          }
+        ],
+        "alias": [
+          "free app",
+          "app charge",
+          "app fee",
+          "approved",
+          "dse approved",
+          "safe app",
+          "trusted app",
+          "tradingview",
+          "charts",
+          "chart",
+          "technical analysis",
+          "বিনামূল্যে",
+          "ফ্রি",
+          "অ্যাপ ফ্রি",
+          "অনুমোদিত",
+          "ডিএসই অনুমোদিত",
+          "চার্ট",
+          "ট্রেডিং ভিউ",
+          "free kina",
+          "app ki free",
+          "stop loss",
+          "take profit",
+          "stoploss",
+          "pre market order",
+          "advanced order",
+          "advanced orders",
+          "স্টপ লস",
+          "টেক প্রফিট",
+          "প্রি-মার্কেট অর্ডার",
+          "অ্যাডভান্সড অর্ডার",
+          "stop loss kivabe dibo",
+          "pre market order kivabe"
+        ],
+        "list": [
+          "Stop Loss and Take Profit: set your exit conditions up front so you do not have to watch the screen. These do not guarantee a result.",
+          "Advanced Orders: Good Till Date, plus modify or cancel an open order.",
+          "Pre-Market Orders: place your order before the market opens.",
+          "Charts and depth: TradingView charts, market depth and real-time order tracking.",
+          "One login: manage multiple BO Accounts on [Android](android), [iOS](ios) and the web."
+        ]
+      },
+      {
+        "id": "trading-hours",
+        "cat": "trade",
+        "q": "What are the DSE trading hours?",
+        "a": [
+          "The DSE trades Sunday to Thursday. Continuous trading runs from 10:00 am to 2:00 pm, followed by a closing session until 2:10 pm (hours confirmed on 24 October 2026).",
+          "The DSE can change its hours by notice, for example during Ramadan. [QuickTrade Pro](app) is available 24/7, and you can place pre-market orders before the market opens."
+        ],
+        "reviewBy": "2027-02-01",
+        "alias": [
+          "market hours",
+          "market time",
+          "opening time",
+          "closing time",
+          "trading time",
+          "when does market open",
+          "when market close",
+          "ramadan hours",
+          "holiday",
+          "closed days",
+          "sunday thursday",
+          "bazar kokhon khola",
+          "market kokhon",
+          "bazar bondho",
+          "ট্রেডিং সময়",
+          "বাজার খোলা",
+          "বাজার বন্ধ",
+          "বাজারের সময়",
+          "শেয়ার বাজার কখন",
+          "রমজান",
+          "ছুটি",
+          "সময়সূচি",
+          "trading tym",
+          "tradng time"
+        ]
+      },
+      {
+        "id": "order-types",
+        "cat": "trade",
+        "q": "What order types does QuickTrade Pro offer?",
+        "a": [
+          "You can use these tools:"
+        ],
+        "list": [
+          "Limit Order: set your preferred buy or sell price. The order executes when a matching buyer or seller is available.",
+          "Market at Best: place an order at the best available market price without entering a limit price.",
+          "Stop Loss and Take Profit: set conditions for your order. These do not guarantee a result.",
+          "Pre-Market Orders: place orders before the market opens.",
+          "Good Till Date: set how long an order stays valid, within the available order settings.",
+          "Modify or Cancel: change the price or quantity of an eligible open order, or cancel it.",
+          "Market Depth: view available buy and sell prices and quantities before you order.",
+          "Real-Time Order Tracking: follow Accepted, Partially Filled and Filled orders."
+        ],
+        "alias": [
+          "order",
+          "limit order",
+          "market order",
+          "stop loss",
+          "take profit",
+          "pre market",
+          "good till date",
+          "gtd",
+          "modify order",
+          "cancel order",
+          "market depth",
+          "order status",
+          "buy order",
+          "sell order",
+          "অর্ডার",
+          "লিমিট অর্ডার",
+          "স্টপ লস",
+          "অর্ডার বাতিল",
+          "অর্ডার পরিবর্তন",
+          "order kivabe dibo",
+          "order cancel",
+          "limt order",
+          "stoploss"
+        ]
+      },
+      {
+        "id": "when-can-i-sell",
+        "cat": "trade",
+        "q": "When can I sell shares I just bought?",
+        "a": [
+          "It depends on the stock’s category. A, B and N Category stocks settle in 2 trading days, and Z Category stocks in 3. For example, if you buy an A, B or N Category stock on Thursday, you can normally sell it from Monday, if there are no market holidays. Once settlement is complete, your shares show as available to sell in your Portfolio.",
+          "T+1 means a trade settles one trading day after the trade date. The DSE starts it on {t1Date}. Scrip Netting starts on {scripNettingDate}."
+        ],
+        "links": [
+          {
+            "label": "Read about Stocks",
+            "key": "stocks"
+          }
+        ],
+        "related": [
+          "scrip-netting",
+          "withdraw-after-sale"
+        ],
+        "reviewBy": "2026-12-18",
+        "alias": [
+          "sell",
+          "sell after buy",
+          "sell immediately",
+          "settlement",
+          "t+2",
+          "t+1",
+          "t plus 2",
+          "spot",
+          "same day sell",
+          "buy and sell same day",
+          "kokhon bikri korte parbo",
+          "kinar por kokhon becha jay",
+          "কখন বিক্রি",
+          "কেনার পর বিক্রি",
+          "সেটেলমেন্ট",
+          "শেয়ার বিক্রি করতে পারবো",
+          "কবে বিক্রি",
+          "settlment",
+          "setelment",
+          "t+1 ki",
+          "টি প্লাস ওয়ান"
+        ]
+      },
+      {
+        "id": "scrip-netting",
+        "cat": "trade",
+        "q": "What is Scrip Netting, also commonly known as Intraday Trading?",
+        "a": [
+          "Scrip Netting is a DSE system that lets you sell shares on the same day you buy them. The DSE starts it on {scripNettingDate}."
+        ],
+        "links": [
+          {
+            "label": "Read about Stocks",
+            "key": "stocks"
+          }
+        ],
+        "related": [
+          "when-can-i-sell"
+        ],
+        "reviewBy": "2026-12-18",
+        "alias": [
+          "scrip netting",
+          "share netting",
+          "intraday",
+          "intraday trading",
+          "day trading",
+          "same day trading",
+          "buy sell same day",
+          "purchase power",
+          "dse netting",
+          "netting",
+          "স্ক্রিপ নেটিং",
+          "শেয়ার নেটিং",
+          "ইন্ট্রাডে",
+          "ইন্ট্রা ডে",
+          "একই দিনে কেনাবেচা",
+          "একই দিনে বিক্রি",
+          "ডে ট্রেডিং",
+          "পারচেজ পাওয়ার",
+          "scrip neting",
+          "scrip netin",
+          "intraday trading ki",
+          "ek diney kena becha"
+        ]
+      },
+      {
+        "id": "sell-after-record-date",
+        "cat": "trade",
+        "q": "If I sell the day after the record date, do I still get the dividend?",
+        "a": [
+          "Yes. Eligibility depends on the shares you hold on the record date, so you can sell the day after and still receive the dividend."
+        ],
+        "links": [
+          {
+            "label": "Try the Dividend Calculator",
+            "key": "dividendCalc"
+          }
+        ],
+        "alias": [
+          "record date",
+          "dividend",
+          "cash dividend",
+          "dividend eligibility",
+          "book closure",
+          "ex dividend",
+          "lovangsho",
+          "dividend pabo",
+          "ডিভিডেন্ড",
+          "লভ্যাংশ",
+          "রেকর্ড ডেট",
+          "রেকর্ড তারিখ",
+          "লভ্যাংশ পাবো",
+          "dividant",
+          "divident",
+          "record dat"
+        ],
+        "reviewBy": "2027-01-05"
+      },
+      {
+        "id": "small-holding-bonus",
+        "cat": "trade",
+        "q": "I own only a few shares. What happens if the company declares a bonus?",
+        "a": [
+          "The DSE has no fractional shares. If your bonus works out to less than one whole share, you receive no bonus shares. For example, 2 shares with a 10% bonus is 0.2 of a share. The company pays cash for the fraction instead. Check the company’s announcement for how it is calculated."
+        ],
+        "links": [
+          {
+            "label": "Try the Bonus Share Calculator",
+            "key": "bonusCalc"
+          }
+        ],
+        "alias": [
+          "bonus share",
+          "bonus",
+          "fraction",
+          "fractional share",
+          "few shares",
+          "small holding",
+          "bonus kom",
+          "ভগ্নাংশ",
+          "বোনাস শেয়ার",
+          "বোনাস",
+          "কম শেয়ার",
+          "বোনাস শেয়ার কত",
+          "bonas",
+          "bonush share",
+          "fractional bonus",
+          "bonus share koto pabo",
+          "kom share bonus",
+          "bonus kom pele ki hobe",
+          "bonus share kom hole ki hobe"
+        ]
+      },
+      {
+        "id": "sme-atb-trading",
+        "cat": "trade",
+        "q": "Can I trade SME and ATB securities?",
+        "a": [
+          "Yes. You can trade both ATB and SME securities in [QuickTrade Pro](app). ATB is open to any investor with a BO Account. The SME Platform is open to Qualified Investors, who need a portfolio of listed securities worth at least Tk 10 lakh."
+        ],
+        "links": [
+          {
+            "label": "Read about SME and ATB",
+            "key": "smeAtb"
+          }
+        ],
+        "alias": [
+          "sme",
+          "atb",
+          "alternative trading board",
+          "sme platform",
+          "qualified investor",
+          "small medium enterprise",
+          "এসএমই",
+          "এটিবি",
+          "অল্টারনেটিভ ট্রেডিং বোর্ড",
+          "যোগ্য বিনিয়োগকারী",
+          "sme board",
+          "sme te kivabe trade korbo",
+          "atb ki",
+          "atb te trade kora jay ki",
+          "sme board kina",
+          "10 lakh",
+          "qualified investor limit",
+          "qi limit",
+          "১০ লাখ",
+          "কিউআই সীমা",
+          "sme limit koto"
+        ]
+      },
+      {
+        "id": "multiple-bo-app",
+        "cat": "trade",
+        "q": "Can I see more than one BO Account in the app?",
+        "a": [
+          "Yes. You can manage multiple BO Accounts through a single [QuickTrade Pro](app) login."
+        ],
+        "related": [
+          "how-many-bo"
+        ],
+        "alias": [
+          "multiple accounts app",
+          "two accounts",
+          "joint account app",
+          "switch account",
+          "family accounts",
+          "একাধিক অ্যাকাউন্ট অ্যাপ",
+          "দুটি অ্যাকাউন্ট",
+          "একই লগইন",
+          "ekadhik account app e dekha jay ki",
+          "duita account ek app e",
+          "ek login e koyta account"
+        ]
+      },
+      {
+        "id": "how-to-apply-ipo",
+        "cat": "ipo",
+        "q": "How do I apply for an IPO?",
+        "a": [
+          "All IPO applications are made through the Midway Portal. Check the IPO page for what is open, then apply in the Portal."
+        ],
+        "links": [
+          {
+            "label": "See IPOs",
+            "key": "ipo"
+          },
+          {
+            "label": "Open Midway Portal",
+            "key": "portal"
+          }
+        ],
+        "alias": [
+          "ipo",
+          "apply ipo",
+          "public offering",
+          "new share",
+          "new issue",
+          "lottery",
+          "initial public offering",
+          "ipo apply",
+          "ipo kivabe",
+          "ipo korbo",
+          "আইপিও",
+          "আইপিও আবেদন",
+          "আইপিওতে আবেদন",
+          "নতুন শেয়ার",
+          "লটারি",
+          "আইপিও কীভাবে",
+          "aipio",
+          "ipo aply",
+          "ipo apli"
+        ]
+      },
+      {
+        "id": "ipo-prior-investment",
+        "cat": "ipo",
+        "q": "Do I need to have invested before to apply for an IPO?",
+        "a": [
+          "No minimum prior stock-market investment is required to apply, per current BSEC rules."
+        ],
+        "alias": [
+          "ipo eligibility",
+          "ipo requirement",
+          "first time ipo",
+          "new investor ipo",
+          "ipo experience",
+          "ipo minimum",
+          "আইপিও যোগ্যতা",
+          "আগে বিনিয়োগ",
+          "নতুন বিনিয়োগকারী আইপিও",
+          "ipo korte ki agey invest korte hobe",
+          "notun hole ipo korte parbo ki",
+          "ipo korar jonno ki lagbe"
+        ]
+      },
+      {
+        "id": "ipo-refund",
+        "cat": "ipo",
+        "q": "When do I get my money back if I do not get shares?",
+        "a": [
+          "Refunds are made according to DSE rules, after the lottery. Once the money is back in your BO Account, you can place a withdrawal request."
+        ],
+        "alias": [
+          "ipo refund",
+          "refund",
+          "money back",
+          "not allotted",
+          "lottery lost",
+          "ipo taka ferot",
+          "taka ferot",
+          "রিফান্ড",
+          "টাকা ফেরত",
+          "আইপিও টাকা ফেরত",
+          "লটারিতে না পেলে",
+          "refnd",
+          "refund kobe"
+        ]
+      },
+      {
+        "id": "ipo-club",
+        "cat": "ipo",
+        "q": "What is the IPO Membership Club?",
+        "a": [
+          "Sign up once in the Midway Portal, and we apply to every eligible Equity IPO on your behalf, based on your available balance."
+        ],
+        "links": [
+          {
+            "label": "Open Midway Portal",
+            "key": "portal"
+          }
+        ],
+        "alias": [
+          "ipo membership",
+          "membership club",
+          "auto ipo",
+          "automatic ipo",
+          "ipo club",
+          "আইপিও ক্লাব",
+          "আইপিও মেম্বারশিপ",
+          "অটো আইপিও",
+          "স্বয়ংক্রিয় আইপিও",
+          "ipo club ki",
+          "auto ipo korbo kivabe",
+          "ipo membership ki",
+          "ipo club e kivabe jabo"
+        ]
+      },
+      {
+        "id": "ipo-lock-in",
+        "cat": "ipo",
+        "q": "Is there a lock-in on IPO shares?",
+        "a": [
+          "General Investor (GI) applicants have no lock-in. NRB applicants have a 1-year lock-in."
+        ],
+        "links": [
+          {
+            "label": "See IPOs",
+            "key": "ipo"
+          }
+        ],
+        "related": [
+          "how-to-apply-ipo"
+        ],
+        "alias": [
+          "lock in",
+          "lockin",
+          "lock-in period",
+          "hold period",
+          "cannot sell ipo",
+          "sell ipo shares",
+          "ipo sell",
+          "লক ইন",
+          "লকইন",
+          "লক-ইন",
+          "আইপিও শেয়ার বিক্রি",
+          "কতদিন বিক্রি করা যাবে না",
+          "nrb lock in",
+          "lok in",
+          "ipo share kobe becha jabe",
+          "lock in koto din",
+          "ipo share koto din rakhte hobe"
+        ]
+      },
+      {
+        "id": "buy-gov-bond",
+        "cat": "bonds",
+        "q": "How do I buy a government bond?",
+        "a": [
+          "Apply in the Midway Portal by Thursday 1:00 PM for next week’s auction. The minimum is Tk 1 lakh, in multiples of Tk 1 lakh."
+        ],
+        "links": [
+          {
+            "label": "Read about Government Bonds",
+            "key": "bonds"
+          },
+          {
+            "label": "See the Auction Calendar",
+            "key": "calendar"
+          }
+        ],
+        "alias": [
+          "government bond",
+          "treasury bond",
+          "t bond",
+          "g sec",
+          "gsec",
+          "bond buy",
+          "bond auction",
+          "govt bond",
+          "sorkari bond",
+          "bond kinbo",
+          "bond kena",
+          "সরকারি বন্ড",
+          "ট্রেজারি বন্ড",
+          "বন্ড কেনা",
+          "বন্ড নিলাম",
+          "বন্ড কীভাবে কিনব",
+          "bond kivabe",
+          "goverment bond",
+          "goverment",
+          "treasury"
+        ],
+        "related": [
+          "t-bills-sukuk"
+        ]
+      },
+      {
+        "id": "t-bills-sukuk",
+        "cat": "bonds",
+        "q": "Can I buy Treasury Bills or Sukuk through Midway?",
+        "a": [
+          "Through Midway you can apply for Treasury Bond auctions. Treasury Bills and Government Sukuk auctions are not open to brokerage clients."
+        ],
+        "links": [
+          {
+            "label": "Read about Government Bonds",
+            "key": "bonds"
+          },
+          {
+            "label": "See the Auction Calendar",
+            "key": "calendar"
+          }
+        ],
+        "related": [
+          "buy-gov-bond"
+        ],
+        "alias": [
+          "t bill",
+          "treasury bill",
+          "tbill",
+          "sukuk",
+          "islamic bond",
+          "government sukuk",
+          "sharia bond",
+          "bill auction",
+          "টি-বিল",
+          "ট্রেজারি বিল",
+          "সুকুক",
+          "ইসলামী বন্ড",
+          "শরিয়াহ বন্ড",
+          "tbil",
+          "sukook",
+          "sukuk kena"
+        ]
+      },
+      {
+        "id": "bond-interest",
+        "cat": "bonds",
+        "q": "When do I receive bond interest?",
+        "a": [
+          "Bangladesh Bank deposits interest into your bank account every 6 months, and the principal at maturity. You do not need to do anything.",
+          "Bangladesh Bank deducts AIT (advance income tax) at source: 10% for individuals. We do not give tax advice."
+        ],
+        "alias": [
+          "bond interest",
+          "coupon",
+          "interest payment",
+          "ait",
+          "tax",
+          "interest tax",
+          "bond profit",
+          "bond return",
+          "sud",
+          "sud kobe",
+          "bond sud",
+          "সুদ",
+          "বন্ডের সুদ",
+          "সুদ কবে",
+          "কর",
+          "এআইটি",
+          "উৎসে কর",
+          "বন্ড লাভ",
+          "intrest",
+          "intrest payment"
+        ]
+      },
+      {
+        "id": "mutual-fund-buy-sell",
+        "cat": "bonds",
+        "q": "How do I buy and sell mutual fund units?",
+        "a": [
+          "Listed funds trade in [QuickTrade Pro](app), just like a stock. For open-end funds, you deal with the fund company, and you need a BO Account. The Mutual Funds page shows the steps."
+        ],
+        "links": [
+          {
+            "label": "Read about Mutual Funds",
+            "key": "funds"
+          }
+        ],
+        "alias": [
+          "mutual fund",
+          "fund",
+          "open end fund",
+          "closed end fund",
+          "nav",
+          "amc",
+          "unit",
+          "mutal fund",
+          "mutual fand",
+          "মিউচুয়াল ফান্ড",
+          "ফান্ড",
+          "ইউনিট",
+          "এনএভি",
+          "mutual fund kivabe",
+          "fund kena",
+          "mutal"
+        ]
+      },
+      {
+        "id": "switch-broker",
+        "cat": "switch",
+        "q": "Can I move my existing BO Account to Midway?",
+        "a": [
+          "Yes. Use the Link BO Account form in the Midway Portal. It is free and takes about 1 working day after you submit the form. Your shares move at the same quantity and cost price, and you do not have to sell anything."
+        ],
+        "links": [
+          {
+            "label": "Start Link BO Account",
+            "key": "linkBo"
+          },
+          {
+            "label": "Read about Switching",
+            "key": "switching"
+          }
+        ],
+        "alias": [
+          "switch broker",
+          "transfer account",
+          "link bo",
+          "link account",
+          "move account",
+          "change broker",
+          "other broker",
+          "old broker",
+          "broker change",
+          "bo transfer",
+          "account transfer",
+          "ব্রোকার পরিবর্তন",
+          "অ্যাকাউন্ট ট্রান্সফার",
+          "বিও লিঙ্ক",
+          "অন্য ব্রোকার",
+          "পুরনো ব্রোকার",
+          "link bo account",
+          "broker bodol",
+          "account tranfer",
+          "trasfer"
+        ]
+      },
+      {
+        "id": "leftover-cash",
+        "cat": "switch",
+        "q": "What happens to my leftover cash when I switch?",
+        "a": [
+          "Once the link is done, transfer any remaining funds from your old broker to Midway yourself."
+        ],
+        "alias": [
+          "leftover",
+          "remaining cash",
+          "old broker money",
+          "transfer cash",
+          "cash after switch",
+          "পুরনো ব্রোকারের টাকা",
+          "অবশিষ্ট টাকা",
+          "ব্যালেন্স",
+          "baki taka"
+        ]
+      },
+      {
+        "id": "change-password",
+        "cat": "account",
+        "q": "How do I change my password or PIN?",
+        "a": [
+          "You can do it yourself in [QuickTrade Pro](app) or the Midway Portal. There is no need to contact us."
+        ],
+        "alias": [
+          "password",
+          "pin",
+          "reset password",
+          "forgot password",
+          "forget password",
+          "change pin",
+          "login problem",
+          "cannot login",
+          "user id",
+          "reset pin",
+          "পাসওয়ার্ড",
+          "পিন",
+          "পাসওয়ার্ড ভুলে গেছি",
+          "লগইন",
+          "পাসওয়ার্ড পরিবর্তন",
+          "পিন পরিবর্তন",
+          "passwrod",
+          "pasword",
+          "password bhule gechi",
+          "pin change"
+        ]
+      },
+      {
+        "id": "update-details",
+        "cat": "account",
+        "q": "How do I change my nominee, phone, email, address or bank details?",
+        "a": [
+          "You can make all of these changes yourself in the Midway Portal. There is no need to visit a branch."
+        ],
+        "links": [
+          {
+            "label": "Open Midway Portal",
+            "key": "portal"
+          }
+        ],
+        "oldIds": [
+          "change-nominee"
+        ],
+        "alias": [
+          "nominee",
+          "change nominee",
+          "nomini",
+          "nominy",
+          "update details",
+          "change phone",
+          "change email",
+          "change address",
+          "change bank",
+          "bank account change",
+          "update mobile",
+          "mobile number change",
+          "contact update",
+          "নমিনি",
+          "নমিনি পরিবর্তন",
+          "মোবাইল নম্বর পরিবর্তন",
+          "ইমেইল পরিবর্তন",
+          "ঠিকানা পরিবর্তন",
+          "ব্যাংক হিসাব পরিবর্তন",
+          "তথ্য হালনাগাদ",
+          "nomini bodol",
+          "mobile number bodol",
+          "bank bodol",
+          "nominne"
+        ]
+      },
+      {
+        "id": "contact-midway",
+        "cat": "account",
+        "q": "How do I contact Midway?",
+        "a": [
+          "Call our hotline on {hotline}, email {email}, or message us on WhatsApp at {whatsappDisplay}. Office hours are {hours}."
+        ],
+        "links": [
+          {
+            "label": "Message Us on WhatsApp",
+            "key": "whatsapp"
+          }
+        ],
+        "alias": [
+          "contact",
+          "phone",
+          "hotline",
+          "call",
+          "email",
+          "whatsapp",
+          "address",
+          "office",
+          "branch",
+          "location",
+          "helpline",
+          "support",
+          "customer service",
+          "number",
+          "যোগাযোগ",
+          "ফোন",
+          "হটলাইন",
+          "ইমেইল",
+          "অফিস",
+          "ঠিকানা",
+          "শাখা",
+          "হোয়াটসঅ্যাপ",
+          "সাহায্য",
+          "jogajog",
+          "office kothay",
+          "phone number",
+          "kontakt"
+        ]
+      }
+    ]
+  },
+  "search": {
+    "resultsOne": "1 question found",
+    "resultsMany": "{n} questions found",
+    "closest": "No exact match for “{q}”. Closest:",
+    "clear": "Clear search",
+    "relatedLabel": "Related"
+  },
+  "noResults": {
+    "title": "No Questions Found",
+    "body": "Try a different word, or message us and we will help."
+  },
+  "contact": {
+    "title": "Still Have a Question?",
+    "body": "Our team is happy to help.",
+    "hotlineLabel": "Hotline",
+    "emailLabel": "Email",
+    "hoursLabel": "Office Hours",
+    "whatsapp": "WhatsApp Us"
+  },
+  "cta": {
+    "title": "Ready to Get Started?",
+    "body": "Open a BO Account online in the Midway Portal.",
+    "primary": "Open BO Account",
+    "whatsapp": "WhatsApp Us"
+  },
+  "disclaimer": "Information on this page is general and can change. Investing in the stock market carries risk, and you can lose some or all of the money you invest. No returns are guaranteed. This page is for education and information only and is not investment advice."
+}

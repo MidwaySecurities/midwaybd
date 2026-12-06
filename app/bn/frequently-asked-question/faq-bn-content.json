@@ -1,0 +1,1719 @@
+{
+  "seo": {
+    "type": "landing",
+    "path": "/bn/frequently-asked-question",
+    "inLanguage": "bn",
+    "title": "সচরাচর জিজ্ঞাসিত প্রশ্ন | মিডওয়ে সিকিউরিটিজ",
+    "description": "বিও অ্যাকাউন্ট খোলা, ডিএসইতে ট্রেডিং, টাকা জমা ও উত্তোলন এবং QuickTrade Pro নিয়ে সচরাচর জিজ্ঞাসিত প্রশ্নের উত্তর।",
+    "image": "/og/faq-bn.png",
+    "section": "সহায়তা",
+    "undated": true,
+    "alternates": {
+      "en": "/frequently-asked-question",
+      "x-default": "/frequently-asked-question"
+    },
+    "breadcrumb": [
+      {
+        "name": "হোম",
+        "path": "/"
+      },
+      {
+        "name": "সচরাচর জিজ্ঞাসা",
+        "path": "/bn/frequently-asked-question"
+      }
+    ],
+    "about": [
+      {
+        "name": "বিও অ্যাকাউন্ট"
+      },
+      {
+        "name": "ঢাকা স্টক এক্সচেঞ্জে ট্রেডিং"
+      },
+      {
+        "name": "QuickTrade Pro"
+      },
+      {
+        "name": "আইপিও"
+      },
+      {
+        "name": "সরকারি বন্ড"
+      }
+    ],
+    "keywords": [
+      "মিডওয়ে সিকিউরিটিজ সচরাচর জিজ্ঞাসা",
+      "বিও অ্যাকাউন্ট বাংলাদেশ",
+      "ডিএসই ট্রেডিং প্রশ্ন",
+      "QuickTrade Pro সহায়তা"
+    ]
+  },
+  "values": {
+    "boFee": "৳১৫০",
+    "scripNettingDate": "বৃহস্পতিবার, ১৭ ডিসেম্বর ২০২৬",
+    "t1Date": "সোমবার, ৪ জানুয়ারি ২০২৭",
+    "hotline": "09609 100 142",
+    "email": "info@midwaybd.com",
+    "whatsappDisplay": "+880 1874-444816",
+    "hours": "রবিবার থেকে বৃহস্পতিবার, সকাল ৯:৩০ থেকে বিকাল ৫:৩০"
+  },
+  "links": {
+    "portal": "https://portal.midwaybd.com/",
+    "openBo": "https://portal.midwaybd.com/bo/portal-login",
+    "linkBo": "https://portal.midwaybd.com/link-bo/portal-login",
+    "web": "https://oms.midwaybd.com/",
+    "whatsapp": "https://wa.me/8801874444816?text=%E0%A6%AE%E0%A6%BF%E0%A6%A1%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%B0%20%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A7%8D%E0%A6%A8%20%E0%A6%86%E0%A6%9B%E0%A7%87",
+    "pricing": "/pricing",
+    "stocks": "/stocks",
+    "smeAtb": "/sme-atb",
+    "bonds": "/government-bonds",
+    "calendar": "/treasury-bond-center/auction-calendar",
+    "funds": "/mutual-funds",
+    "switching": "/link-bo-account",
+    "ipo": "/ipo",
+    "app": "/mobile-app",
+    "dividendCalc": "/dividend-calculator",
+    "withdrawalCalc": "/bn/tools/withdrawal-date-calculator",
+    "bonusCalc": "/bonus-share-adjustment-calculator",
+    "android": "https://play.google.com/store/apps/details?id=com.midwaybd.quick_trade_pro",
+    "ios": "https://apps.apple.com/app/id6740322022"
+  },
+  "header": {
+    "breadcrumb": [
+      "হোম",
+      "সচরাচর জিজ্ঞাসা"
+    ],
+    "breadcrumbLabel": "পথনির্দেশ",
+    "categoriesLabel": "বিভাগ",
+    "eyebrow": "সহায়তা · সচরাচর জিজ্ঞাসা",
+    "headline": "সচরাচর জিজ্ঞাসিত প্রশ্ন",
+    "subhead": "আপনার বিও অ্যাকাউন্ট, টাকা লেনদেন, ট্রেডিং ও আরও বিষয়ে দ্রুত উত্তর। আপনার প্রশ্নের উত্তর না পেলে একটি মেসেজ করুন।",
+    "searchLabel": "প্রশ্ন খুঁজুন",
+    "searchPlaceholder": "খুঁজুন, যেমন “টাকা তোলা”",
+    "searchButton": "খুঁজুন",
+    "altLang": {
+      "label": "English",
+      "href": "/frequently-asked-question",
+      "lang": "en"
+    }
+  },
+  "mostAsked": {
+    "title": "সবচেয়ে বেশি জিজ্ঞাসিত",
+    "ids": [
+      "open-bo-account",
+      "bo-approval-time",
+      "how-to-withdraw",
+      "how-to-deposit",
+      "when-can-i-sell"
+    ]
+  },
+  "categories": [
+    {
+      "id": "all",
+      "label": "সব"
+    },
+    {
+      "id": "start",
+      "label": "শুরু করা"
+    },
+    {
+      "id": "money",
+      "label": "জমা ও উত্তোলন"
+    },
+    {
+      "id": "trade",
+      "label": "ট্রেডিং ও QuickTrade Pro"
+    },
+    {
+      "id": "ipo",
+      "label": "আইপিও"
+    },
+    {
+      "id": "bonds",
+      "label": "বন্ড ও মিউচুয়াল ফান্ড"
+    },
+    {
+      "id": "switch",
+      "label": "ব্রোকার পরিবর্তন"
+    },
+    {
+      "id": "account",
+      "label": "অ্যাকাউন্ট ও নিরাপত্তা"
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "id": "what-is-bo-account",
+        "cat": "start",
+        "q": "বিও অ্যাকাউন্ট কী?",
+        "a": [
+          "বিও (বেনিফিশিয়ারি ওনার) অ্যাকাউন্ট হলো সেই অ্যাকাউন্ট, যেখানে সেন্ট্রাল ডিপোজিটরি বাংলাদেশ লিমিটেডে (সিডিবিএল) আপনার শেয়ার, বন্ড ও মিউচুয়াল ফান্ডের ইউনিট ইলেকট্রনিক আকারে জমা থাকে। ঢাকা স্টক এক্সচেঞ্জে (ডিএসই) কেনাবেচা করতে এই অ্যাকাউন্ট লাগে।",
+          "মিডওয়েতে আপনি মিডওয়ে পোর্টালে অনলাইনে এটি খুলতে পারেন এবং [QuickTrade Pro](app)-এর মাধ্যমে ট্রেড করতে পারেন।"
+        ],
+        "links": [
+          {
+            "label": "বিও অ্যাকাউন্ট খুলুন",
+            "key": "openBo"
+          }
+        ],
+        "related": [
+          "open-bo-account"
+        ],
+        "alias": [
+          "bo account meaning",
+          "what is bo",
+          "beneficiary owner",
+          "demat account",
+          "share account",
+          "bo akaunt",
+          "bo acount",
+          "b o account",
+          "বিও অ্যাকাউন্ট কী",
+          "বিও একাউন্ট কি",
+          "বিও অ্যাকাউন্ট মানে",
+          "শেয়ার অ্যাকাউন্ট",
+          "ডিম্যাট অ্যাকাউন্ট",
+          "bo account ki",
+          "biyo account ki",
+          "share account ki",
+          "what is a bo account",
+          "বিও কী",
+          "বিও অ্যাকাউন্ট মানে কী",
+          "bo ki"
+        ]
+      },
+      {
+        "id": "open-bo-account",
+        "cat": "start",
+        "q": "মিডওয়েতে কীভাবে বিও অ্যাকাউন্ট খুলব?",
+        "a": [
+          "মিডওয়ে পোর্টালে অনলাইনে আবেদন করুন। সাধারণ ব্যক্তিগত বিও অ্যাকাউন্ট খোলার ফি {boFee}। প্রবাসী বাংলাদেশি (এনআরবি) বা করপোরেট বিও অ্যাকাউন্টের জন্য আগে আমাদের সঙ্গে যোগাযোগ করুন, যাতে আমাদের টিম সঠিক কাগজপত্র নিশ্চিত করে আবেদনে আপনাকে সহায়তা করতে পারে।"
+        ],
+        "links": [
+          {
+            "label": "বিও অ্যাকাউন্ট খুলুন",
+            "key": "openBo"
+          }
+        ],
+        "related": [
+          "bo-documents",
+          "bo-approval-time"
+        ],
+        "alias": [
+          "open bo account",
+          "bo account opening",
+          "create account",
+          "register",
+          "sign up",
+          "start investing",
+          "new account",
+          "bo acount open",
+          "bo account kholar niyom",
+          "account khola",
+          "account kivabe khulbo",
+          "biyo account kivabe khulbo",
+          "বিও অ্যাকাউন্ট খোলা",
+          "বিও একাউন্ট খুলব",
+          "অ্যাকাউন্ট খোলার নিয়ম",
+          "কীভাবে অ্যাকাউন্ট খুলবো",
+          "শেয়ার বাজারে অ্যাকাউন্ট",
+          "নতুন অ্যাকাউন্ট",
+          "how do i open a bo account with midway",
+          "বিও খোলা",
+          "বিও একাউন্ট খোলার নিয়ম",
+          "বিও অ্যাকাউন্ট খুলতে চাই",
+          "একাউন্ট খুলবো",
+          "বিও কিভাবে খুলবো",
+          "bo khulte chai"
+        ]
+      },
+      {
+        "id": "bo-approval-time",
+        "cat": "start",
+        "q": "বিও অ্যাকাউন্ট খুলতে কত সময় লাগে?",
+        "a": [
+          "আপনার সব তথ্য সঠিক হলে আবেদনের ১ কর্মদিবস পরে আপনার বিও অ্যাকাউন্ট খোলা হয়। আমরা ইমেইলে বিস্তারিত জানিয়ে দিই।"
+        ],
+        "alias": [
+          "how long bo account",
+          "bo account time",
+          "how many days bo account",
+          "account active kokhon",
+          "koto din lage",
+          "koto din lagbe",
+          "bo account koto dine hoy",
+          "কতদিন লাগে",
+          "কত দিন লাগবে",
+          "অ্যাকাউন্ট চালু হতে কতদিন",
+          "বিও অ্যাকাউন্ট কতদিনে হয়",
+          "approval time",
+          "waiting time",
+          "how long does it take to open a bo account",
+          "কত দিনে বিও খোলা হয়",
+          "একাউন্ট চালু হতে কত দিন"
+        ]
+      },
+      {
+        "id": "bo-documents",
+        "cat": "start",
+        "q": "দেশে বসবাসকারী ব্যক্তির বিও অ্যাকাউন্টের জন্য কী কী কাগজপত্র লাগে?",
+        "a": [
+          "আবেদনের আগে এগুলো প্রস্তুত রাখুন:"
+        ],
+        "list": [
+          "জাতীয় পরিচয়পত্র (এনআইডি)",
+          "সাম্প্রতিক পাসপোর্ট সাইজ ছবি",
+          "ব্যাংক অ্যাকাউন্ট নম্বর",
+          "নমিনির তথ্য ও ছবি",
+          "সচল মোবাইল নম্বর ও ইমেইল ঠিকানা"
+        ],
+        "alias": [
+          "documents",
+          "required documents",
+          "papers",
+          "nid",
+          "national id",
+          "passport photo",
+          "nominee",
+          "ki ki lagbe",
+          "kagoj potro",
+          "কাগজপত্র",
+          "প্রয়োজনীয় কাগজ",
+          "কী কী লাগবে",
+          "এনআইডি",
+          "ছবি",
+          "docoments",
+          "documants",
+          "bank account number",
+          "ব্যাংক অ্যাকাউন্ট নম্বর",
+          "bank account number lagbe",
+          "what documents do i need for a resident individual bo account",
+          "কাগজ",
+          "ডকুমেন্ট",
+          "ডকুমেন্টস",
+          "কী কী লাগে"
+        ]
+      },
+      {
+        "id": "nrb-company-bo",
+        "cat": "start",
+        "q": "প্রবাসী বাংলাদেশি ও কোম্পানি কি অ্যাকাউন্ট খুলতে পারে?",
+        "a": [
+          "হ্যাঁ। কাগজপত্র আরও বিস্তারিত হয় এবং তা আপনার বসবাসের দেশ, ব্যাংকিং ব্যবস্থা বা কোম্পানির কাঠামোর ওপর নির্ভর করে। প্রবাসী বাংলাদেশির (এনআরবি) ক্ষেত্রে সাধারণত আমরা এনআইডি ও পাসপোর্টের কপি, ছবি ও স্বাক্ষর, প্রযোজ্য হলে বিদেশে বসবাসের প্রমাণ এবং বাংলাদেশে আপনার ব্যাংক অ্যাকাউন্ট নম্বর চাই। কোম্পানির ক্ষেত্রে সাধারণত সার্টিফিকেট অব ইনকরপোরেশন, মেমোরেন্ডাম ও আর্টিকেলস অব অ্যাসোসিয়েশন, টিআইএন, বোর্ড রেজল্যুশন এবং অনুমোদিত স্বাক্ষরকারীদের তথ্য লাগে।",
+          "সঠিক তালিকা জানতে আমাদের সঙ্গে যোগাযোগ করুন।"
+        ],
+        "links": [
+          {
+            "label": "হোয়াটসঅ্যাপে মেসেজ করুন",
+            "key": "whatsapp"
+          }
+        ],
+        "alias": [
+          "nrb",
+          "non resident bangladeshi",
+          "expat",
+          "probashi",
+          "abroad",
+          "company account",
+          "corporate account",
+          "institution",
+          "limited company",
+          "প্রবাসী",
+          "প্রবাসী বাংলাদেশি",
+          "এনআরবি",
+          "কোম্পানি অ্যাকাউন্ট",
+          "কর্পোরেট অ্যাকাউন্ট",
+          "বিদেশ থেকে",
+          "probashi account",
+          "nrb account",
+          "can nrbs and companies open an account",
+          "প্রবাসী বিও",
+          "কোম্পানির বিও",
+          "প্রবাসী বাংলাদেশি অ্যাকাউন্ট",
+          "করপোরেট"
+        ]
+      },
+      {
+        "id": "bo-account-cost",
+        "cat": "start",
+        "q": "বিও অ্যাকাউন্ট খুলতে কত খরচ?",
+        "a": [
+          "সাধারণ ব্যক্তিগত বিও অ্যাকাউন্ট খোলার ফি {boFee}। আমাদের সব প্রকাশিত চার্জ এক জায়গায় দেখতে মূল্য ও চার্জ পাতা দেখুন।"
+        ],
+        "links": [
+          {
+            "label": "মূল্য ও চার্জ দেখুন",
+            "key": "pricing"
+          }
+        ],
+        "related": [
+          "charges"
+        ],
+        "alias": [
+          "bo account fee",
+          "opening fee",
+          "account opening charge",
+          "cost",
+          "price",
+          "free",
+          "bo account cost koto",
+          "account khulte koto taka",
+          "koto taka lage",
+          "খরচ",
+          "ফি",
+          "অ্যাকাউন্ট খোলার খরচ",
+          "কত টাকা লাগে",
+          "বিও অ্যাকাউন্ট ফি",
+          "charge",
+          "how much does it cost to open a bo account",
+          "বিও খোলার খরচ",
+          "বিও খোলার ফি",
+          "১৫০ টাকা",
+          "একাউন্ট খোলার চার্জ"
+        ]
+      },
+      {
+        "id": "charges",
+        "cat": "start",
+        "q": "মিডওয়ের চার্জ কী কী?",
+        "a": [
+          "মিডওয়ে কোনো জমা বা উত্তোলন ফি নেয় না। আমাদের অন্যান্য প্রকাশিত চার্জ মূল্য ও চার্জ পাতায় আছে।",
+          "ব্রোকারেজ কমিশন শিল্পের প্রচলিত হার অনুযায়ী। হোয়াটসঅ্যাপে মেসেজ করুন, আমাদের টিম আপনাকে হারটি জানিয়ে দেবে।"
+        ],
+        "links": [
+          {
+            "label": "মূল্য ও চার্জ দেখুন",
+            "key": "pricing"
+          },
+          {
+            "label": "হোয়াটসঅ্যাপে মেসেজ করুন",
+            "key": "whatsapp"
+          }
+        ],
+        "related": [
+          "bo-account-cost",
+          "deposit-charges"
+        ],
+        "alias": [
+          "commission",
+          "brokerage",
+          "brokerage fee",
+          "brokerage charge",
+          "fees",
+          "charges",
+          "pricing",
+          "tariff",
+          "cost of trading",
+          "service charge",
+          "কমিশন",
+          "ব্রোকারেজ",
+          "চার্জ",
+          "ফি কত",
+          "খরচ কত",
+          "commission koto",
+          "charge koto",
+          "fee koto",
+          "comission",
+          "comision",
+          "deposit fee free",
+          "withdrawal fee free",
+          "জমা ও উত্তোলন ফি নেই",
+          "what are midway's charges",
+          "চার্জ কত",
+          "খরচ",
+          "ফি",
+          "ব্রোকারেজ কমিশন",
+          "জমা উত্তোলনে ফি আছে কি"
+        ]
+      },
+      {
+        "id": "how-many-bo",
+        "cat": "start",
+        "q": "আমি কয়টি বিও অ্যাকাউন্ট রাখতে পারি?",
+        "a": [
+          "একটি ব্রোকারেজ হাউসে আপনি ১টি একক (সিঙ্গেল) ও ১টি যৌথ (জয়েন্ট) বিও অ্যাকাউন্ট খুলতে পারেন। একাধিক ব্রোকারেজ হাউসেও আপনার বিও অ্যাকাউন্ট থাকতে পারে।"
+        ],
+        "related": [
+          "multiple-bo-app"
+        ],
+        "alias": [
+          "how many accounts",
+          "joint account",
+          "single account",
+          "multiple bo",
+          "two bo accounts",
+          "more than one account",
+          "family account",
+          "koyta account",
+          "joint bo",
+          "একাধিক অ্যাকাউন্ট",
+          "কয়টা অ্যাকাউন্ট",
+          "যৌথ অ্যাকাউন্ট",
+          "জয়েন্ট অ্যাকাউন্ট",
+          "একাধিক বিও",
+          "how many bo accounts can i have",
+          "কয়টি বিও",
+          "জয়েন্ট একাউন্ট",
+          "সিঙ্গেল অ্যাকাউন্ট"
+        ]
+      },
+      {
+        "id": "minimum-deposit",
+        "cat": "money",
+        "q": "ন্যূনতম জমার কোনো সীমা আছে কি?",
+        "a": [
+          "না। মিডওয়েতে ন্যূনতম জমার কোনো সীমা নেই।"
+        ],
+        "alias": [
+          "minimum amount",
+          "minimum balance",
+          "least amount",
+          "how much to start",
+          "start with how much",
+          "minimum invest",
+          "minimum taka",
+          "kom pokkhe koto taka",
+          "সর্বনিম্ন",
+          "ন্যূনতম টাকা",
+          "সর্বনিম্ন জমা",
+          "কত টাকা দিয়ে শুরু",
+          "minimum deposite",
+          "minimun deposit",
+          "is there a minimum deposit",
+          "ন্যূনতম জমা",
+          "মিনিমাম ডিপোজিট",
+          "কমপক্ষে কত টাকা",
+          "minimum taka koto"
+        ]
+      },
+      {
+        "id": "how-to-deposit",
+        "cat": "money",
+        "q": "আমার অ্যাকাউন্টে কীভাবে টাকা জমা দেব, আর কত দ্রুত তা পৌঁছায়?",
+        "a": [
+          "মিডওয়ে আপনার বিও অ্যাকাউন্টের জন্য আলাদা একটি ভার্চুয়াল অ্যাকাউন্ট তৈরি করে দেয়। আপনি RTGS, NPSB, মোবাইল ব্যাংকিং (বিকাশ, রকেট ও নগদ), ক্রেডিট কার্ড বা BEFTN-এর মাধ্যমে জমা দিতে পারেন।",
+          "RTGS, NPSB, মোবাইল ব্যাংকিং ও ক্রেডিট কার্ডে জমা দেওয়া টাকা প্রায় সঙ্গে সঙ্গে আপনার বিও অ্যাকাউন্টে পৌঁছায়। BEFTN-এ জমা সাধারণত ১ কর্মদিবসে ক্লিয়ার হয়।"
+        ],
+        "links": [
+          {
+            "label": "মিডওয়ে পোর্টাল খুলুন",
+            "key": "portal"
+          }
+        ],
+        "related": [
+          "deposit-charges",
+          "minimum-deposit"
+        ],
+        "oldIds": [
+          "deposit-speed"
+        ],
+        "alias": [
+          "deposit",
+          "add money",
+          "fund account",
+          "put money",
+          "bkash",
+          "rocket",
+          "nagad",
+          "rtgs",
+          "npsb",
+          "beftn",
+          "card payment",
+          "deposit speed",
+          "how fast deposit",
+          "taka joma",
+          "taka joma dibo",
+          "joma",
+          "টাকা জমা",
+          "জমা",
+          "ডিপোজিট",
+          "টাকা জমা দেওয়া",
+          "বিকাশ",
+          "রকেট",
+          "নগদ",
+          "কত দ্রুত জমা",
+          "depost",
+          "diposit",
+          "deposite",
+          "virtual account",
+          "dedicated account",
+          "bo virtual account",
+          "ভার্চুয়াল অ্যাকাউন্ট",
+          "ভার্চুয়াল একাউন্ট",
+          "virtual account ki",
+          "vartual account",
+          "how do i add money to my account, and how fast does it arrive",
+          "টাকা পাঠানো",
+          "টাকা ঢোকানো",
+          "ডিপোজিট করা",
+          "জমা দেওয়ার নিয়ম",
+          "বিকাশে জমা",
+          "নগদে জমা",
+          "আরটিজিএস",
+          "এনপিএসবি",
+          "বিইএফটিএন"
+        ]
+      },
+      {
+        "id": "deposit-charges",
+        "cat": "money",
+        "q": "জমা দিতে কি কোনো চার্জ আছে?",
+        "a": [
+          "না। মিডওয়ে কোনো জমার জন্যই চার্জ নেয় না।",
+          "তবে আপনার ব্যাংক, মোবাইল ব্যাংকিং সেবাদাতা বা কার্ড ইস্যুকারী নিজেদের চার্জ নিতে পারে। মোবাইল ব্যাংকিং ও কার্ডের চার্জ সেবাদাতা নির্ধারণ করে, মিডওয়ে নয়। বর্তমান চার্জ আমাদের মূল্য ও চার্জ পাতায় দেওয়া আছে।"
+        ],
+        "links": [
+          {
+            "label": "মূল্য ও চার্জ দেখুন",
+            "key": "pricing"
+          }
+        ],
+        "alias": [
+          "deposit fee",
+          "deposit charge",
+          "bkash charge",
+          "card charge",
+          "bank charge",
+          "transfer fee",
+          "joma charge",
+          "জমার চার্জ",
+          "ডিপোজিট চার্জ",
+          "জমা দিতে ফি",
+          "বিকাশ চার্জ",
+          "কার্ড চার্জ",
+          "free deposit",
+          "deposit free",
+          "জমা ফ্রি",
+          "জমায় চার্জ নেই",
+          "joma free",
+          "are there charges for deposits",
+          "জমায় চার্জ",
+          "জমা দিলে ফি",
+          "ডিপোজিট ফি",
+          "deposit e charge ache ki"
+        ]
+      },
+      {
+        "id": "how-to-withdraw",
+        "cat": "money",
+        "q": "কীভাবে টাকা উত্তোলন করব?",
+        "a": [
+          "উত্তোলন পুরোপুরি স্বয়ংক্রিয়। [QuickTrade Pro](app) অ্যাপ, মিডওয়ে পোর্টাল বা আমাদের ওয়েবসাইট থেকে আপনার অনুরোধ জমা দিন। টাকা আপনার নিবন্ধিত ব্যাংক অ্যাকাউন্টে যায়।",
+          "৳১ লাখ বা তার বেশি উত্তোলন স্বয়ংক্রিয়ভাবে RTGS-এর মাধ্যমে পাঠানো হয়, যা তাৎক্ষণিক। ৳১ লাখের কম উত্তোলন BEFTN-এর মাধ্যমে পাঠানো হয় এবং সাধারণত ১ কর্মদিবসের মধ্যে প্রক্রিয়া হয়।",
+          "আপনার অর্থ উত্তোলনযোগ্য (ম্যাচিউরড) হলে তবেই তুলতে পারবেন। কোন অর্থ ম্যাচিউরড হয়েছে তা আপনার পোর্টফোলিওতে দেখুন। মিডওয়ে কোনো উত্তোলন ফি নেয় না।",
+          "শেয়ার বিক্রির টাকা কবে আপনার ব্যাংকে পৌঁছাতে পারে, তা আন্দাজ করতে [টাকা উত্তোলনের তারিখ ক্যালকুলেটর](withdrawalCalc) ব্যবহার করুন।",
+          "সব অর্থ স্থানান্তর বাংলাদেশ ব্যাংকের নেটওয়ার্কের মাধ্যমে হয় এবং তার সময়সূচির নিয়ম অনুসরণ করে।"
+        ],
+        "links": [
+          {
+            "label": "মিডওয়ে পোর্টাল খুলুন",
+            "key": "portal"
+          }
+        ],
+        "related": [
+          "withdraw-after-sale"
+        ],
+        "alias": [
+          "withdraw",
+          "withdrawal",
+          "cash out",
+          "take money out",
+          "money out",
+          "withdrawl",
+          "withdrawel",
+          "widthdraw",
+          "taka tola",
+          "taka tolar niyom",
+          "taka uttolon",
+          "টাকা তোলা",
+          "টাকা উত্তোলন",
+          "উত্তোলন",
+          "টাকা তুলবো",
+          "টাকা তোলার নিয়ম",
+          "বিইএফটিএন",
+          "beftn withdraw",
+          "withdraw charge",
+          "withdraw fee",
+          "rtgs",
+          "rtgs withdraw",
+          "automatic withdrawal",
+          "withdraw request",
+          "আরটিজিএস",
+          "অটোমেটিক উত্তোলন",
+          "স্বয়ংক্রিয় উত্তোলন",
+          "rtgs diye taka tola",
+          "how do i withdraw money",
+          "টাকা উঠানো",
+          "উইথড্র",
+          "উইথড্রয়াল",
+          "টাকা তুলতে",
+          "আরটিজিএস উত্তোলন"
+        ]
+      },
+      {
+        "id": "withdraw-after-sale",
+        "cat": "money",
+        "q": "শেয়ার বিক্রির পর কবে টাকা তুলতে পারব?",
+        "a": [
+          "ওই ট্রেডের ডিএসই সেটেলমেন্ট সম্পন্ন হলে বিক্রয়লব্ধ অর্থ উত্তোলনযোগ্য হয়। বর্তমানে এ, বি ও এন ক্যাটাগরির শেয়ারে বিক্রির ২ ট্রেডিং দিবস পরে এবং জেড ক্যাটাগরির শেয়ারে ৩ ট্রেডিং দিবস পরে। এরপর মিডওয়ে পোর্টালে উত্তোলনের অনুরোধ করুন।",
+          "আপনার নিজের তারিখ আন্দাজ করতে [টাকা উত্তোলনের তারিখ ক্যালকুলেটর](withdrawalCalc) ব্যবহার করুন। এটি ছুটির দিন এবং ট্রান্সফারের পদ্ধতি (RTGS বা BEFTN) হিসাব করে।",
+          "T+1 মানে ট্রেডের তারিখের এক ট্রেডিং দিবস পরে সেটেলমেন্ট হওয়া। ডিএসই এটি {t1Date} থেকে চালু করবে।"
+        ],
+        "links": [
+          {
+            "label": "মিডওয়ে পোর্টাল খুলুন",
+            "key": "portal"
+          }
+        ],
+        "related": [
+          "when-can-i-sell",
+          "how-to-withdraw"
+        ],
+        "reviewBy": "2027-01-05",
+        "alias": [
+          "withdraw after selling",
+          "sale proceeds",
+          "sell money",
+          "when get money",
+          "money after sale",
+          "settlement withdraw",
+          "t+2",
+          "t+1",
+          "t plus 2",
+          "বিক্রির পর টাকা",
+          "শেয়ার বিক্রির টাকা",
+          "বিক্রির টাকা কবে",
+          "টাকা কবে পাবো",
+          "kokhon taka pabo",
+          "share becha taka",
+          "bikri taka",
+          "sell korar por taka",
+          "t+1 ki",
+          "টি প্লাস ওয়ান",
+          "when can i withdraw money after selling shares",
+          "শেয়ার বেচার টাকা",
+          "টাকা কবে পাব",
+          "সেটেলমেন্টের পর"
+        ]
+      },
+      {
+        "id": "where-to-trade",
+        "cat": "trade",
+        "q": "কোথায় ট্রেড করতে পারি?",
+        "a": [
+          "[QuickTrade Pro](app) ব্যবহার করুন, আমাদের ট্রেডিং অ্যাপ, যা [Android](android), [iOS](ios) ও ডেস্কটপে পাওয়া যায়। একই লগইন দিয়ে ওয়েবে [oms.midwaybd.com](web)-এও ট্রেড করতে পারেন। অ্যাপটি ২৪/৭ চালু থাকে।"
+        ],
+        "links": [
+          {
+            "label": "ওয়েব ট্রেডিং খুলুন",
+            "key": "web"
+          }
+        ],
+        "alias": [
+          "trade",
+          "buy shares",
+          "sell shares",
+          "trading app",
+          "web trading",
+          "oms",
+          "desktop trading",
+          "laptop trading",
+          "browser trading",
+          "quicktrade",
+          "quick trade pro",
+          "quicktrade pro",
+          "where to buy",
+          "kothay trade",
+          "kothay share kinbo",
+          "ট্রেড করবো কোথায়",
+          "শেয়ার কেনা",
+          "শেয়ার বেচা",
+          "ট্রেডিং অ্যাপ",
+          "ট্রেডিং",
+          "ওয়েব ট্রেডিং",
+          "কুইকট্রেড",
+          "kwiktrade",
+          "quick trad",
+          "where can i trade",
+          "কোথায় ট্রেড",
+          "ট্রেড করব",
+          "ওয়েবে ট্রেড",
+          "ওএমএস",
+          "কুইকট্রেড প্রো",
+          "ট্রেডিং প্ল্যাটফর্ম"
+        ]
+      },
+      {
+        "id": "download-quicktrade-pro",
+        "cat": "trade",
+        "q": "QuickTrade Pro কীভাবে ডাউনলোড করব?",
+        "a": [
+          "[QuickTrade Pro](app) পাওয়া যায় [Android](android) ও [iOS](ios)-এ। একই ইউজার আইডি ও পাসওয়ার্ড দিয়ে যেকোনো ডেস্কটপ, ল্যাপটপ, ট্যাবলেট বা মোবাইল ব্রাউজারে [oms.midwaybd.com](web)-এও ব্যবহার করতে পারেন।"
+        ],
+        "links": [
+          {
+            "label": "মোবাইল অ্যাপ দেখুন",
+            "key": "app"
+          },
+          {
+            "label": "ওয়েব ট্রেডিং খুলুন",
+            "key": "web"
+          }
+        ],
+        "alias": [
+          "download app",
+          "install app",
+          "app store",
+          "play store",
+          "google play",
+          "android app",
+          "iphone app",
+          "ios app",
+          "mobile app",
+          "get the app",
+          "app download",
+          "app kothay pabo",
+          "app download korbo",
+          "অ্যাপ ডাউনলোড",
+          "অ্যাপ",
+          "মোবাইল অ্যাপ",
+          "প্লে স্টোর",
+          "অ্যাপ স্টোর",
+          "ডাউনলোড",
+          "downlod",
+          "donload",
+          "how do i download quicktrade pro",
+          "অ্যাপ নামানো",
+          "অ্যাপ ইনস্টল",
+          "অ্যান্ড্রয়েড",
+          "আইফোন",
+          "অ্যাপ কোথায় পাব",
+          "কুইকট্রেড ডাউনলোড"
+        ]
+      },
+      {
+        "id": "quicktrade-free-approved",
+        "cat": "trade",
+        "q": "QuickTrade Pro কি বিনামূল্যে, আর এটি কি ডিএসই অনুমোদিত?",
+        "a": [
+          "দুটিই হ্যাঁ। [QuickTrade Pro](app) মিডওয়ের ক্লায়েন্টদের জন্য বিনামূল্যে এবং এটি ডিএসই-অনুমোদিত মোবাইল অ্যাপ। আপনি যা পাবেন:"
+        ],
+        "links": [
+          {
+            "label": "মোবাইল অ্যাপ দেখুন",
+            "key": "app"
+          }
+        ],
+        "alias": [
+          "free app",
+          "app charge",
+          "app fee",
+          "approved",
+          "dse approved",
+          "safe app",
+          "trusted app",
+          "tradingview",
+          "charts",
+          "chart",
+          "technical analysis",
+          "বিনামূল্যে",
+          "ফ্রি",
+          "অ্যাপ ফ্রি",
+          "অনুমোদিত",
+          "ডিএসই অনুমোদিত",
+          "চার্ট",
+          "ট্রেডিং ভিউ",
+          "free kina",
+          "app ki free",
+          "stop loss",
+          "take profit",
+          "stoploss",
+          "pre market order",
+          "advanced order",
+          "advanced orders",
+          "স্টপ লস",
+          "টেক প্রফিট",
+          "প্রি-মার্কেট অর্ডার",
+          "অ্যাডভান্সড অর্ডার",
+          "stop loss kivabe dibo",
+          "pre market order kivabe",
+          "is quicktrade pro free, and is it dse approved",
+          "প্রি মার্কেট অর্ডার",
+          "অ্যাডভান্স অর্ডার",
+          "ফ্রি অ্যাপ",
+          "ডিএসই অনুমোদিত অ্যাপ"
+        ],
+        "list": [
+          "স্টপ লস ও টেক প্রফিট: আগেই আপনার বের হওয়ার শর্ত ঠিক করে রাখুন, যাতে স্ক্রিনের দিকে তাকিয়ে থাকতে না হয়। এগুলো কোনো ফলাফলের নিশ্চয়তা দেয় না।",
+          "অ্যাডভান্সড অর্ডার: গুড টিল ডেট, এবং খোলা অর্ডার পরিবর্তন বা বাতিল।",
+          "প্রি-মার্কেট অর্ডার: বাজার খোলার আগেই অর্ডার দিন।",
+          "চার্ট ও মার্কেট ডেপথ: TradingView চার্ট, মার্কেট ডেপথ ও রিয়েল-টাইম অর্ডার ট্র্যাকিং।",
+          "একটি লগইন: [Android](android), [iOS](ios) ও ওয়েবে একাধিক বিও অ্যাকাউন্ট পরিচালনা করুন।"
+        ]
+      },
+      {
+        "id": "trading-hours",
+        "cat": "trade",
+        "q": "ডিএসইর ট্রেডিংয়ের সময় কখন?",
+        "a": [
+          "ডিএসইতে ট্রেডিং হয় রবিবার থেকে বৃহস্পতিবার। কন্টিনিউয়াস ট্রেডিং চলে সকাল ১০:০০ থেকে দুপুর ২:০০ পর্যন্ত, এরপর ক্লোজিং সেশন চলে ২:১০ পর্যন্ত (সময়সূচি ২৪ অক্টোবর ২০২৬ তারিখে নিশ্চিত করা)।",
+          "ডিএসই নোটিশের মাধ্যমে সময় পরিবর্তন করতে পারে, যেমন রমজানে। [QuickTrade Pro](app) ২৪/৭ চালু থাকে এবং বাজার খোলার আগে আপনি প্রি-মার্কেট অর্ডার দিতে পারেন।"
+        ],
+        "reviewBy": "2027-02-01",
+        "alias": [
+          "market hours",
+          "market time",
+          "opening time",
+          "closing time",
+          "trading time",
+          "when does market open",
+          "when market close",
+          "ramadan hours",
+          "holiday",
+          "closed days",
+          "sunday thursday",
+          "bazar kokhon khola",
+          "market kokhon",
+          "bazar bondho",
+          "ট্রেডিং সময়",
+          "বাজার খোলা",
+          "বাজার বন্ধ",
+          "বাজারের সময়",
+          "শেয়ার বাজার কখন",
+          "রমজান",
+          "ছুটি",
+          "সময়সূচি",
+          "trading tym",
+          "tradng time",
+          "what are the dse trading hours",
+          "ট্রেডিংয়ের সময়",
+          "বাজার কখন খোলে",
+          "বাজার কখন বন্ধ",
+          "ট্রেডিং টাইম",
+          "ক্লোজিং সেশন",
+          "রমজানে ট্রেডিং"
+        ]
+      },
+      {
+        "id": "order-types",
+        "cat": "trade",
+        "q": "QuickTrade Pro-তে কী কী অর্ডার টাইপ আছে?",
+        "a": [
+          "আপনি এই টুলগুলো ব্যবহার করতে পারেন:"
+        ],
+        "list": [
+          "লিমিট অর্ডার: আপনার পছন্দের কেনা বা বেচার দাম ঠিক করুন। মিল আছে এমন ক্রেতা বা বিক্রেতা পাওয়া গেলে অর্ডার কার্যকর হয়।",
+          "মার্কেট অ্যাট বেস্ট: লিমিট দাম না দিয়ে বাজারের সেরা প্রাপ্য দামে অর্ডার দিন।",
+          "স্টপ লস ও টেক প্রফিট: আপনার অর্ডারের জন্য শর্ত ঠিক করুন। এগুলো কোনো ফলাফলের নিশ্চয়তা দেয় না।",
+          "প্রি-মার্কেট অর্ডার: বাজার খোলার আগে অর্ডার দিন।",
+          "গুড টিল ডেট: অর্ডার কত দিন বৈধ থাকবে তা ঠিক করুন (অর্ডার সেটিংসের সীমার মধ্যে)।",
+          "পরিবর্তন বা বাতিল: যোগ্য খোলা অর্ডারের দাম বা পরিমাণ বদলান, অথবা অর্ডার বাতিল করুন।",
+          "মার্কেট ডেপথ: অর্ডার দেওয়ার আগে কেনা ও বেচার প্রাপ্য দাম ও পরিমাণ দেখুন।",
+          "রিয়েল-টাইম অর্ডার ট্র্যাকিং: “Accepted”, “Partially Filled” ও “Filled” অবস্থা অনুসরণ করুন।"
+        ],
+        "alias": [
+          "order",
+          "limit order",
+          "market order",
+          "stop loss",
+          "take profit",
+          "pre market",
+          "good till date",
+          "gtd",
+          "modify order",
+          "cancel order",
+          "market depth",
+          "order status",
+          "buy order",
+          "sell order",
+          "অর্ডার",
+          "লিমিট অর্ডার",
+          "স্টপ লস",
+          "অর্ডার বাতিল",
+          "অর্ডার পরিবর্তন",
+          "order kivabe dibo",
+          "order cancel",
+          "limt order",
+          "stoploss",
+          "what order types does quicktrade pro offer",
+          "মার্কেট অর্ডার",
+          "গুড টিল ডেট",
+          "মার্কেট ডেপথ"
+        ]
+      },
+      {
+        "id": "when-can-i-sell",
+        "cat": "trade",
+        "q": "এইমাত্র কেনা শেয়ার কখন বিক্রি করতে পারব?",
+        "a": [
+          "এটি শেয়ারের ক্যাটাগরির ওপর নির্ভর করে। এ, বি ও এন ক্যাটাগরির শেয়ারের সেটেলমেন্ট ২ ট্রেডিং দিবসে এবং জেড ক্যাটাগরির শেয়ারের ৩ ট্রেডিং দিবসে হয়। যেমন, আপনি বৃহস্পতিবার এ, বি বা এন ক্যাটাগরির শেয়ার কিনলে, বাজারে ছুটি না থাকলে সাধারণত সোমবার থেকে তা বিক্রি করতে পারবেন। সেটেলমেন্ট সম্পন্ন হলে আপনার পোর্টফোলিওতে শেয়ারগুলো বিক্রির জন্য প্রাপ্য দেখাবে।",
+          "T+1 মানে ট্রেডের তারিখের এক ট্রেডিং দিবস পরে সেটেলমেন্ট হওয়া। ডিএসই এটি {t1Date} থেকে চালু করবে। স্ক্রিপ নেটিং চালু হবে {scripNettingDate} থেকে।"
+        ],
+        "links": [
+          {
+            "label": "স্টকস সম্পর্কে পড়ুন",
+            "key": "stocks"
+          }
+        ],
+        "related": [
+          "scrip-netting",
+          "withdraw-after-sale"
+        ],
+        "reviewBy": "2026-12-18",
+        "alias": [
+          "sell",
+          "sell after buy",
+          "sell immediately",
+          "settlement",
+          "t+2",
+          "t+1",
+          "t plus 2",
+          "spot",
+          "same day sell",
+          "buy and sell same day",
+          "kokhon bikri korte parbo",
+          "kinar por kokhon becha jay",
+          "কখন বিক্রি",
+          "কেনার পর বিক্রি",
+          "সেটেলমেন্ট",
+          "শেয়ার বিক্রি করতে পারবো",
+          "কবে বিক্রি",
+          "settlment",
+          "setelment",
+          "t+1 ki",
+          "টি প্লাস ওয়ান",
+          "when can i sell shares i just bought",
+          "কখন বেচতে পারব",
+          "শেয়ার কখন বিক্রি করা যায়",
+          "টি প্লাস ২"
+        ]
+      },
+      {
+        "id": "scrip-netting",
+        "cat": "trade",
+        "q": "স্ক্রিপ নেটিং কী, যা ইন্ট্রাডে ট্রেডিং নামেও পরিচিত?",
+        "a": [
+          "স্ক্রিপ নেটিং হলো ডিএসইর এমন একটি ব্যবস্থা, যাতে আপনি যেদিন শেয়ার কেনেন, সেদিনই তা বিক্রি করতে পারেন। ডিএসই এটি {scripNettingDate} থেকে চালু করবে।"
+        ],
+        "links": [
+          {
+            "label": "স্টকস সম্পর্কে পড়ুন",
+            "key": "stocks"
+          }
+        ],
+        "related": [
+          "when-can-i-sell"
+        ],
+        "reviewBy": "2026-12-18",
+        "alias": [
+          "scrip netting",
+          "share netting",
+          "intraday",
+          "intraday trading",
+          "day trading",
+          "same day trading",
+          "buy sell same day",
+          "purchase power",
+          "dse netting",
+          "netting",
+          "স্ক্রিপ নেটিং",
+          "শেয়ার নেটিং",
+          "ইন্ট্রাডে",
+          "ইন্ট্রা ডে",
+          "একই দিনে কেনাবেচা",
+          "একই দিনে বিক্রি",
+          "ডে ট্রেডিং",
+          "পারচেজ পাওয়ার",
+          "scrip neting",
+          "scrip netin",
+          "intraday trading ki",
+          "ek diney kena becha",
+          "what is scrip netting, also commonly known as intraday trading",
+          "ইন্ট্রাডে ট্রেডিং",
+          "একদিনে শেয়ার কিনে বিক্রি"
+        ]
+      },
+      {
+        "id": "sell-after-record-date",
+        "cat": "trade",
+        "q": "রেকর্ড ডেটের পরের দিন বিক্রি করলে কি ডিভিডেন্ড (লভ্যাংশ) পাব?",
+        "a": [
+          "হ্যাঁ। রেকর্ড ডেটে আপনার কাছে থাকা শেয়ারের ওপর ডিভিডেন্ডের যোগ্যতা নির্ভর করে, তাই পরের দিন বিক্রি করলেও আপনি ডিভিডেন্ড পাবেন।"
+        ],
+        "links": [
+          {
+            "label": "ডিভিডেন্ড ক্যালকুলেটর ব্যবহার করুন",
+            "key": "dividendCalc"
+          }
+        ],
+        "alias": [
+          "record date",
+          "dividend",
+          "cash dividend",
+          "dividend eligibility",
+          "book closure",
+          "ex dividend",
+          "lovangsho",
+          "dividend pabo",
+          "ডিভিডেন্ড",
+          "লভ্যাংশ",
+          "রেকর্ড ডেট",
+          "রেকর্ড তারিখ",
+          "লভ্যাংশ পাবো",
+          "dividant",
+          "divident",
+          "record dat",
+          "if i sell the day after the record date, do i still get the dividend",
+          "লভ্যাংশ পাব",
+          "রেকর্ড ডেটের পর বিক্রি"
+        ],
+        "reviewBy": "2027-01-05"
+      },
+      {
+        "id": "small-holding-bonus",
+        "cat": "trade",
+        "q": "আমার কাছে মাত্র কয়েকটি শেয়ার আছে। কোম্পানি বোনাস ঘোষণা করলে কী হবে?",
+        "a": [
+          "ডিএসইতে ভগ্নাংশ শেয়ার নেই। আপনার বোনাস ১টি পূর্ণ শেয়ারের কম হলে আপনি কোনো বোনাস শেয়ার পাবেন না। যেমন, ২টি শেয়ারে ১০% বোনাস হলো শেয়ারের ০.২ অংশ। ভগ্নাংশের বদলে কোম্পানি নগদ টাকা দেয়। হিসাব কীভাবে হয় তা জানতে কোম্পানির ঘোষণা দেখুন।"
+        ],
+        "links": [
+          {
+            "label": "বোনাস শেয়ার ক্যালকুলেটর ব্যবহার করুন",
+            "key": "bonusCalc"
+          }
+        ],
+        "alias": [
+          "bonus share",
+          "bonus",
+          "fraction",
+          "fractional share",
+          "few shares",
+          "small holding",
+          "bonus kom",
+          "ভগ্নাংশ",
+          "বোনাস শেয়ার",
+          "বোনাস",
+          "কম শেয়ার",
+          "বোনাস শেয়ার কত",
+          "bonas",
+          "bonush share",
+          "fractional bonus",
+          "bonus share koto pabo",
+          "kom share bonus",
+          "bonus kom pele ki hobe",
+          "bonus share kom hole ki hobe",
+          "i own only a few shares. what happens if the company declares a bonus",
+          "কম শেয়ার বোনাস",
+          "বোনাস কম হলে",
+          "ফ্র্যাকশন"
+        ]
+      },
+      {
+        "id": "sme-atb-trading",
+        "cat": "trade",
+        "q": "আমি কি এসএমই ও এটিবি সিকিউরিটিজে ট্রেড করতে পারি?",
+        "a": [
+          "হ্যাঁ। আপনি [QuickTrade Pro](app)-এ এটিবি ও এসএমই দুটিতেই ট্রেড করতে পারেন। এটিবি বিও অ্যাকাউন্ট আছে এমন যেকোনো বিনিয়োগকারীর জন্য উন্মুক্ত। এসএমই প্ল্যাটফর্ম যোগ্য বিনিয়োগকারীদের (কোয়ালিফায়েড ইনভেস্টর) জন্য, যাদের তালিকাভুক্ত সিকিউরিটিজের পোর্টফোলিওর মূল্য কমপক্ষে ৳১০ লাখ।"
+        ],
+        "links": [
+          {
+            "label": "এসএমই ও এটিবি সম্পর্কে পড়ুন",
+            "key": "smeAtb"
+          }
+        ],
+        "alias": [
+          "sme",
+          "atb",
+          "alternative trading board",
+          "sme platform",
+          "qualified investor",
+          "small medium enterprise",
+          "এসএমই",
+          "এটিবি",
+          "অল্টারনেটিভ ট্রেডিং বোর্ড",
+          "যোগ্য বিনিয়োগকারী",
+          "sme board",
+          "sme te kivabe trade korbo",
+          "atb ki",
+          "atb te trade kora jay ki",
+          "sme board kina",
+          "10 lakh",
+          "qualified investor limit",
+          "qi limit",
+          "১০ লাখ",
+          "কিউআই সীমা",
+          "sme limit koto",
+          "can i trade sme and atb securities",
+          "কিউআই",
+          "এসএমই বোর্ড"
+        ]
+      },
+      {
+        "id": "multiple-bo-app",
+        "cat": "trade",
+        "q": "অ্যাপে কি একাধিক বিও অ্যাকাউন্ট দেখা যায়?",
+        "a": [
+          "হ্যাঁ। একটি [QuickTrade Pro](app) লগইনেই আপনি একাধিক বিও অ্যাকাউন্ট পরিচালনা করতে পারেন।"
+        ],
+        "related": [
+          "how-many-bo"
+        ],
+        "alias": [
+          "multiple accounts app",
+          "two accounts",
+          "joint account app",
+          "switch account",
+          "family accounts",
+          "একাধিক অ্যাকাউন্ট অ্যাপ",
+          "দুটি অ্যাকাউন্ট",
+          "একই লগইন",
+          "ekadhik account app e dekha jay ki",
+          "duita account ek app e",
+          "ek login e koyta account",
+          "can i see more than one bo account in the app",
+          "একাধিক বিও",
+          "দুটি বিও অ্যাকাউন্ট",
+          "অ্যাপে একাধিক অ্যাকাউন্ট"
+        ]
+      },
+      {
+        "id": "how-to-apply-ipo",
+        "cat": "ipo",
+        "q": "কীভাবে আইপিওতে আবেদন করব?",
+        "a": [
+          "সব আইপিও আবেদন মিডওয়ে পোর্টালের মাধ্যমে করা হয়। কোন আইপিও খোলা আছে তা আইপিও পাতায় দেখুন, তারপর পোর্টালে আবেদন করুন।"
+        ],
+        "links": [
+          {
+            "label": "আইপিও দেখুন",
+            "key": "ipo"
+          },
+          {
+            "label": "মিডওয়ে পোর্টাল খুলুন",
+            "key": "portal"
+          }
+        ],
+        "alias": [
+          "ipo",
+          "apply ipo",
+          "public offering",
+          "new share",
+          "new issue",
+          "lottery",
+          "initial public offering",
+          "ipo apply",
+          "ipo kivabe",
+          "ipo korbo",
+          "আইপিও",
+          "আইপিও আবেদন",
+          "আইপিওতে আবেদন",
+          "নতুন শেয়ার",
+          "লটারি",
+          "আইপিও কীভাবে",
+          "aipio",
+          "ipo aply",
+          "ipo apli",
+          "how do i apply for an ipo",
+          "আইপিও কিভাবে"
+        ]
+      },
+      {
+        "id": "ipo-prior-investment",
+        "cat": "ipo",
+        "q": "আইপিওতে আবেদনের জন্য কি আগে বিনিয়োগ করা থাকতে হবে?",
+        "a": [
+          "না। বিএসইসির বর্তমান নিয়ম অনুযায়ী আবেদনের জন্য শেয়ারবাজারে ন্যূনতম পূর্ব-বিনিয়োগ লাগে না।"
+        ],
+        "alias": [
+          "ipo eligibility",
+          "ipo requirement",
+          "first time ipo",
+          "new investor ipo",
+          "ipo experience",
+          "ipo minimum",
+          "আইপিও যোগ্যতা",
+          "আগে বিনিয়োগ",
+          "নতুন বিনিয়োগকারী আইপিও",
+          "ipo korte ki agey invest korte hobe",
+          "notun hole ipo korte parbo ki",
+          "ipo korar jonno ki lagbe",
+          "do i need to have invested before to apply for an ipo",
+          "আইপিওর যোগ্যতা"
+        ]
+      },
+      {
+        "id": "ipo-refund",
+        "cat": "ipo",
+        "q": "শেয়ার না পেলে আমার টাকা কবে ফেরত পাব?",
+        "a": [
+          "লটারির পর ডিএসইর নিয়ম অনুযায়ী টাকা ফেরত দেওয়া হয়। টাকা আপনার বিও অ্যাকাউন্টে ফিরে এলে আপনি উত্তোলনের অনুরোধ করতে পারবেন।"
+        ],
+        "alias": [
+          "ipo refund",
+          "refund",
+          "money back",
+          "not allotted",
+          "lottery lost",
+          "ipo taka ferot",
+          "taka ferot",
+          "রিফান্ড",
+          "টাকা ফেরত",
+          "আইপিও টাকা ফেরত",
+          "লটারিতে না পেলে",
+          "refnd",
+          "refund kobe",
+          "when do i get my money back if i do not get shares",
+          "আইপিও রিফান্ড",
+          "রিফান্ড কবে"
+        ]
+      },
+      {
+        "id": "ipo-club",
+        "cat": "ipo",
+        "q": "আইপিও মেম্বারশিপ ক্লাব কী?",
+        "a": [
+          "মিডওয়ে পোর্টালে একবার সাইন আপ করুন, তারপর আপনার প্রাপ্য ব্যালান্সের ভিত্তিতে আমরা আপনার পক্ষে প্রতিটি যোগ্য ইকুইটি আইপিওতে আবেদন করে দিই।"
+        ],
+        "links": [
+          {
+            "label": "মিডওয়ে পোর্টাল খুলুন",
+            "key": "portal"
+          }
+        ],
+        "alias": [
+          "ipo membership",
+          "membership club",
+          "auto ipo",
+          "automatic ipo",
+          "ipo club",
+          "আইপিও ক্লাব",
+          "আইপিও মেম্বারশিপ",
+          "অটো আইপিও",
+          "স্বয়ংক্রিয় আইপিও",
+          "ipo club ki",
+          "auto ipo korbo kivabe",
+          "ipo membership ki",
+          "ipo club e kivabe jabo",
+          "what is the ipo membership club",
+          "স্বয়ংক্রিয় আবেদন"
+        ]
+      },
+      {
+        "id": "ipo-lock-in",
+        "cat": "ipo",
+        "q": "আইপিওর শেয়ারে কি লক-ইন আছে?",
+        "a": [
+          "সাধারণ বিনিয়োগকারী (জিআই) আবেদনকারীদের কোনো লক-ইন নেই। প্রবাসী বাংলাদেশি (এনআরবি) আবেদনকারীদের ১ বছরের লক-ইন আছে।"
+        ],
+        "links": [
+          {
+            "label": "আইপিও দেখুন",
+            "key": "ipo"
+          }
+        ],
+        "related": [
+          "how-to-apply-ipo"
+        ],
+        "alias": [
+          "lock in",
+          "lockin",
+          "lock-in period",
+          "hold period",
+          "cannot sell ipo",
+          "sell ipo shares",
+          "ipo sell",
+          "লক ইন",
+          "লকইন",
+          "লক-ইন",
+          "আইপিও শেয়ার বিক্রি",
+          "কতদিন বিক্রি করা যাবে না",
+          "nrb lock in",
+          "lok in",
+          "ipo share kobe becha jabe",
+          "lock in koto din",
+          "ipo share koto din rakhte hobe",
+          "is there a lock-in on ipo shares",
+          "আইপিও লক-ইন",
+          "এনআরবি লক ইন"
+        ]
+      },
+      {
+        "id": "buy-gov-bond",
+        "cat": "bonds",
+        "q": "কীভাবে সরকারি বন্ড কিনব?",
+        "a": [
+          "পরবর্তী সপ্তাহের নিলামের জন্য বৃহস্পতিবার দুপুর ১:০০টার মধ্যে মিডওয়ে পোর্টালে আবেদন করুন। ন্যূনতম ৳১ লাখ, এবং ৳১ লাখের গুণিতকে।"
+        ],
+        "links": [
+          {
+            "label": "সরকারি বন্ড সম্পর্কে পড়ুন",
+            "key": "bonds"
+          },
+          {
+            "label": "নিলামের ক্যালেন্ডার দেখুন",
+            "key": "calendar"
+          }
+        ],
+        "alias": [
+          "government bond",
+          "treasury bond",
+          "t bond",
+          "g sec",
+          "gsec",
+          "bond buy",
+          "bond auction",
+          "govt bond",
+          "sorkari bond",
+          "bond kinbo",
+          "bond kena",
+          "সরকারি বন্ড",
+          "ট্রেজারি বন্ড",
+          "বন্ড কেনা",
+          "বন্ড নিলাম",
+          "বন্ড কীভাবে কিনব",
+          "bond kivabe",
+          "goverment bond",
+          "goverment",
+          "treasury",
+          "how do i buy a government bond",
+          "সরকারি বন্ড কেনা",
+          "ট্রেজারি বন্ড কেনা"
+        ],
+        "related": [
+          "t-bills-sukuk"
+        ]
+      },
+      {
+        "id": "t-bills-sukuk",
+        "cat": "bonds",
+        "q": "মিডওয়ের মাধ্যমে কি ট্রেজারি বিল বা সুকুক কিনতে পারি?",
+        "a": [
+          "মিডওয়ের মাধ্যমে আপনি ট্রেজারি বন্ডের নিলামে আবেদন করতে পারেন। ট্রেজারি বিল ও সরকারি সুকুকের নিলাম ব্রোকারেজ ক্লায়েন্টদের জন্য উন্মুক্ত নয়।"
+        ],
+        "links": [
+          {
+            "label": "সরকারি বন্ড সম্পর্কে পড়ুন",
+            "key": "bonds"
+          },
+          {
+            "label": "নিলামের ক্যালেন্ডার দেখুন",
+            "key": "calendar"
+          }
+        ],
+        "related": [
+          "buy-gov-bond"
+        ],
+        "alias": [
+          "t bill",
+          "treasury bill",
+          "tbill",
+          "sukuk",
+          "islamic bond",
+          "government sukuk",
+          "sharia bond",
+          "bill auction",
+          "টি-বিল",
+          "ট্রেজারি বিল",
+          "সুকুক",
+          "ইসলামী বন্ড",
+          "শরিয়াহ বন্ড",
+          "tbil",
+          "sukook",
+          "sukuk kena",
+          "can i buy treasury bills or sukuk through midway"
+        ]
+      },
+      {
+        "id": "bond-interest",
+        "cat": "bonds",
+        "q": "বন্ডের সুদ কবে পাব?",
+        "a": [
+          "বাংলাদেশ ব্যাংক প্রতি ৬ মাসে সুদ এবং মেয়াদ শেষে আসল টাকা সরাসরি আপনার ব্যাংক অ্যাকাউন্টে জমা দেয়। আপনাকে কিছু করতে হয় না।",
+          "বাংলাদেশ ব্যাংক উৎসে এআইটি (অগ্রিম আয়কর) কেটে নেয়: ব্যক্তির ক্ষেত্রে ১০%। আমরা কর-সংক্রান্ত পরামর্শ দিই না।"
+        ],
+        "alias": [
+          "bond interest",
+          "coupon",
+          "interest payment",
+          "ait",
+          "tax",
+          "interest tax",
+          "bond profit",
+          "bond return",
+          "sud",
+          "sud kobe",
+          "bond sud",
+          "সুদ",
+          "বন্ডের সুদ",
+          "সুদ কবে",
+          "কর",
+          "এআইটি",
+          "উৎসে কর",
+          "বন্ড লাভ",
+          "intrest",
+          "intrest payment",
+          "when do i receive bond interest",
+          "বন্ড সুদ",
+          "মুনাফা বন্ড"
+        ]
+      },
+      {
+        "id": "mutual-fund-buy-sell",
+        "cat": "bonds",
+        "q": "কীভাবে মিউচুয়াল ফান্ডের ইউনিট কিনব ও বেচব?",
+        "a": [
+          "তালিকাভুক্ত ফান্ড শেয়ারের মতোই [QuickTrade Pro](app)-এ ট্রেড হয়। ওপেন-এন্ড ফান্ডের ক্ষেত্রে আপনি সরাসরি ফান্ড কোম্পানির সঙ্গে লেনদেন করেন এবং আপনার বিও অ্যাকাউন্ট লাগে। ধাপগুলো মিউচুয়াল ফান্ড পাতায় দেখুন।"
+        ],
+        "links": [
+          {
+            "label": "মিউচুয়াল ফান্ড সম্পর্কে পড়ুন",
+            "key": "funds"
+          }
+        ],
+        "alias": [
+          "mutual fund",
+          "fund",
+          "open end fund",
+          "closed end fund",
+          "nav",
+          "amc",
+          "unit",
+          "mutal fund",
+          "mutual fand",
+          "মিউচুয়াল ফান্ড",
+          "ফান্ড",
+          "ইউনিট",
+          "এনএভি",
+          "mutual fund kivabe",
+          "fund kena",
+          "mutal",
+          "how do i buy and sell mutual fund units",
+          "মিউচুয়াল ফান্ড কেনা",
+          "ওপেন এন্ড",
+          "ক্লোজড এন্ড"
+        ]
+      },
+      {
+        "id": "switch-broker",
+        "cat": "switch",
+        "q": "আমার বিদ্যমান বিও অ্যাকাউন্ট কি মিডওয়েতে আনতে পারি?",
+        "a": [
+          "হ্যাঁ। মিডওয়ে পোর্টালে লিংক বিও অ্যাকাউন্ট ফর্মটি ব্যবহার করুন। এটি বিনামূল্যে, এবং ফর্ম জমা দেওয়ার পর প্রায় ১ কর্মদিবস লাগে। আপনার শেয়ার একই পরিমাণ ও ক্রয়মূল্যে স্থানান্তরিত হয়, কিছুই বিক্রি করতে হয় না।"
+        ],
+        "links": [
+          {
+            "label": "লিংক বিও অ্যাকাউন্ট শুরু করুন",
+            "key": "linkBo"
+          },
+          {
+            "label": "ব্রোকার পরিবর্তন সম্পর্কে পড়ুন",
+            "key": "switching"
+          }
+        ],
+        "alias": [
+          "switch broker",
+          "transfer account",
+          "link bo",
+          "link account",
+          "move account",
+          "change broker",
+          "other broker",
+          "old broker",
+          "broker change",
+          "bo transfer",
+          "account transfer",
+          "ব্রোকার পরিবর্তন",
+          "অ্যাকাউন্ট ট্রান্সফার",
+          "বিও লিঙ্ক",
+          "অন্য ব্রোকার",
+          "পুরনো ব্রোকার",
+          "link bo account",
+          "broker bodol",
+          "account tranfer",
+          "trasfer",
+          "can i move my existing bo account to midway",
+          "লিংক বিও",
+          "ব্রোকার বদল",
+          "বিও স্থানান্তর",
+          "অন্য ব্রোকার থেকে",
+          "বিও ট্রান্সফার"
+        ]
+      },
+      {
+        "id": "leftover-cash",
+        "cat": "switch",
+        "q": "ব্রোকার বদলালে আমার অবশিষ্ট নগদ টাকার কী হবে?",
+        "a": [
+          "লিংক সম্পন্ন হওয়ার পর পুরোনো ব্রোকারের কাছে থাকা অবশিষ্ট অর্থ আপনি নিজে মিডওয়েতে স্থানান্তর করুন।"
+        ],
+        "alias": [
+          "leftover",
+          "remaining cash",
+          "old broker money",
+          "transfer cash",
+          "cash after switch",
+          "পুরনো ব্রোকারের টাকা",
+          "অবশিষ্ট টাকা",
+          "ব্যালেন্স",
+          "baki taka",
+          "what happens to my leftover cash when i switch",
+          "পুরোনো ব্রোকারের টাকা",
+          "ব্রোকার বদলালে টাকা"
+        ]
+      },
+      {
+        "id": "change-password",
+        "cat": "account",
+        "q": "কীভাবে পাসওয়ার্ড বা পিন বদলাব?",
+        "a": [
+          "আপনি নিজেই [QuickTrade Pro](app) বা মিডওয়ে পোর্টালে এটি করতে পারেন। আমাদের সঙ্গে যোগাযোগ করার দরকার নেই।"
+        ],
+        "alias": [
+          "password",
+          "pin",
+          "reset password",
+          "forgot password",
+          "forget password",
+          "change pin",
+          "login problem",
+          "cannot login",
+          "user id",
+          "reset pin",
+          "পাসওয়ার্ড",
+          "পিন",
+          "পাসওয়ার্ড ভুলে গেছি",
+          "লগইন",
+          "পাসওয়ার্ড পরিবর্তন",
+          "পিন পরিবর্তন",
+          "passwrod",
+          "pasword",
+          "password bhule gechi",
+          "pin change",
+          "how do i change my password or pin",
+          "পাসওয়ার্ড বদল",
+          "পাসওয়ার্ড রিসেট"
+        ]
+      },
+      {
+        "id": "update-details",
+        "cat": "account",
+        "q": "কীভাবে নমিনি, ফোন, ইমেইল, ঠিকানা বা ব্যাংকের তথ্য বদলাব?",
+        "a": [
+          "এসব পরিবর্তন আপনি নিজেই মিডওয়ে পোর্টালে করতে পারেন। শাখায় যাওয়ার দরকার নেই।"
+        ],
+        "links": [
+          {
+            "label": "মিডওয়ে পোর্টাল খুলুন",
+            "key": "portal"
+          }
+        ],
+        "oldIds": [
+          "change-nominee"
+        ],
+        "alias": [
+          "nominee",
+          "change nominee",
+          "nomini",
+          "nominy",
+          "update details",
+          "change phone",
+          "change email",
+          "change address",
+          "change bank",
+          "bank account change",
+          "update mobile",
+          "mobile number change",
+          "contact update",
+          "নমিনি",
+          "নমিনি পরিবর্তন",
+          "মোবাইল নম্বর পরিবর্তন",
+          "ইমেইল পরিবর্তন",
+          "ঠিকানা পরিবর্তন",
+          "ব্যাংক হিসাব পরিবর্তন",
+          "তথ্য হালনাগাদ",
+          "nomini bodol",
+          "mobile number bodol",
+          "bank bodol",
+          "nominne",
+          "how do i change my nominee, phone, email, address or bank details",
+          "ফোন নম্বর বদল",
+          "ব্যাংকের তথ্য বদল",
+          "ইমেইল বদল"
+        ]
+      },
+      {
+        "id": "contact-midway",
+        "cat": "account",
+        "q": "মিডওয়ের সঙ্গে কীভাবে যোগাযোগ করব?",
+        "a": [
+          "আমাদের হটলাইনে কল করুন {hotline}, ইমেইল করুন {email}, অথবা হোয়াটসঅ্যাপে মেসেজ করুন {whatsappDisplay} নম্বরে। অফিস সময় {hours}।"
+        ],
+        "links": [
+          {
+            "label": "হোয়াটসঅ্যাপে মেসেজ করুন",
+            "key": "whatsapp"
+          }
+        ],
+        "alias": [
+          "contact",
+          "phone",
+          "hotline",
+          "call",
+          "email",
+          "whatsapp",
+          "address",
+          "office",
+          "branch",
+          "location",
+          "helpline",
+          "support",
+          "customer service",
+          "number",
+          "যোগাযোগ",
+          "ফোন",
+          "হটলাইন",
+          "ইমেইল",
+          "অফিস",
+          "ঠিকানা",
+          "শাখা",
+          "হোয়াটসঅ্যাপ",
+          "সাহায্য",
+          "jogajog",
+          "office kothay",
+          "phone number",
+          "kontakt",
+          "how do i contact midway",
+          "ফোন নম্বর",
+          "অফিসের ঠিকানা",
+          "হোয়াটসঅ্যাপ নম্বর"
+        ]
+      }
+    ]
+  },
+  "search": {
+    "resultsOne": "১টি প্রশ্ন পাওয়া গেছে",
+    "resultsMany": "{n}টি প্রশ্ন পাওয়া গেছে",
+    "closest": "“{q}”-এর সঠিক মিল পাওয়া যায়নি। সবচেয়ে কাছের প্রশ্ন:",
+    "clear": "খোঁজা মুছুন",
+    "relatedLabel": "সম্পর্কিত"
+  },
+  "noResults": {
+    "title": "কোনো প্রশ্ন পাওয়া যায়নি",
+    "body": "অন্য একটি শব্দে খুঁজুন, অথবা আমাদের মেসেজ করুন, আমরা সাহায্য করব।"
+  },
+  "contact": {
+    "title": "এখনও কোনো প্রশ্ন আছে?",
+    "body": "আমাদের টিম সাহায্য করতে প্রস্তুত।",
+    "hotlineLabel": "হটলাইন",
+    "emailLabel": "ইমেইল",
+    "hoursLabel": "অফিস সময়",
+    "whatsapp": "হোয়াটসঅ্যাপে মেসেজ করুন"
+  },
+  "cta": {
+    "title": "শুরু করতে প্রস্তুত?",
+    "body": "মিডওয়ে পোর্টালে অনলাইনে বিও অ্যাকাউন্ট খুলুন।",
+    "primary": "বিও অ্যাকাউন্ট খুলুন",
+    "whatsapp": "হোয়াটসঅ্যাপে মেসেজ করুন"
+  },
+  "disclaimer": "এই পাতার তথ্য সাধারণ এবং পরিবর্তন হতে পারে। শেয়ারবাজারে বিনিয়োগে ঝুঁকি আছে, এবং আপনি বিনিয়োগ করা অর্থের কিছু বা সবটাই হারাতে পারেন। কোনো মুনাফার নিশ্চয়তা নেই। এই পাতা শুধু শিক্ষা ও তথ্যের জন্য, এটি বিনিয়োগ পরামর্শ নয়।",
+  "whatsappKey": "faq-bn"
+}

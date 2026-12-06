@@ -102,6 +102,7 @@ export function headToHtml(h) {
   t.push(`<link rel="canonical" href="${esc(h.canonical)}">`);
   t.push(`<meta name="robots" content="${esc(h.robots)}">`);
   t.push(`<meta name="theme-color" content="${esc(h.themeColor)}">`);
+  t.push(`<meta name="text-scale" content="scale">`); // Modern Web Guidance: follow the visitor's OS text size (pages must size text in rem)
   Object.entries(h.alternates).forEach(([l, u]) => t.push(`<link rel="alternate" hreflang="${esc(l)}" href="${esc(u)}">`));
   const og = h.openGraph;
   [["og:type", og.type], ["og:site_name", og.siteName], ["og:title", og.title], ["og:description", og.description], ["og:url", og.url], ["og:image", og.image], ["og:locale", og.locale]]
@@ -116,7 +117,7 @@ export function headToHtml(h) {
 export function toNextMetadata(h) {
   return {
     title: h.title, description: h.description, alternates: { canonical: h.canonical, languages: h.alternates },
-    robots: h.robots, themeColor: h.themeColor,
+    robots: h.robots, themeColor: h.themeColor, other: { "text-scale": "scale" },
     openGraph: { type: h.openGraph.type, siteName: h.openGraph.siteName, title: h.openGraph.title, description: h.openGraph.description, url: h.openGraph.url, images: [h.openGraph.image], locale: h.openGraph.locale },
     twitter: { card: h.twitter.card, title: h.twitter.title, description: h.twitter.description, images: [h.twitter.image] },
   };

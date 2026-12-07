@@ -129,7 +129,8 @@
         },
         {
           "label": "Blog",
-          "href": "/blog"
+          "href": "https://blog.midwaybd.com",
+          "target": "_blank"
         }
       ]
     }

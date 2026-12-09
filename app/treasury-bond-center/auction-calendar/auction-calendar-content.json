@@ -112,15 +112,6 @@
     ],
     "rows": [
       {
-        "tenor": "5-Year",
-        "yearsLeft": "5.86",
-        "auctionDate": "10 Nov",
-        "issueDate": "21 Sep 2022",
-        "reissue": true,
-        "coupon": "8.10%",
-        "cutoff": "8.38%"
-      },
-      {
         "tenor": "10-Year",
         "yearsLeft": "10.61",
         "auctionDate": "17 Nov",
@@ -155,6 +146,15 @@
         "reissue": true,
         "coupon": "9.10%",
         "cutoff": "8.35%"
+      },
+      {
+        "tenor": "5-Year",
+        "yearsLeft": "5.46",
+        "auctionDate": "8 Dec",
+        "issueDate": "25 May 2022",
+        "reissue": true,
+        "coupon": "8.00%",
+        "cutoff": "8.75%"
       }
     ],
     "reissueTag": "Reissue",

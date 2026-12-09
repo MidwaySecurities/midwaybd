@@ -27,7 +27,7 @@ export const metadata = {
   description:
     'Midway Securities Limited provides brokerage, stock trading, BO account, and investment services in Bangladesh.',
     verification: {
-    google: "LsE_8kRso1mGGgi2N0pkIjKcm0u5L9ElPo-t8ZUhaq4",
+    google: "bAZKD-RSgkTM-lNoHCCHviicSNoV0pPeKezVzgG1brA",
   },
   robots: {
     index: isProduction,

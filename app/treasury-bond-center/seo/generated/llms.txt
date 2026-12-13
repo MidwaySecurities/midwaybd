@@ -1,0 +1,11 @@
+# Midway Securities Ltd.
+
+> Investing, Simplified!
+
+## Government Bonds
+- [Treasury Bond Interest Calculator | Midway Securities](https://www.midwaybd.com/bond-interest-calculator): Estimate the interest a Bangladesh Treasury Bond pays every 6 months after 10% AIT. Enter the amount, rate and years. Free calculator with a plain guide.
+- [Treasury Bond Auctions and Yields in Bangladesh | Midway](https://www.midwaybd.com/treasury-bond-center): Bangladesh Treasury Bond yield curve, latest auction results and cut-off yields, the next auction date, and how to apply through Midway Securities.
+
+## Tools
+- [Free Investing Tools for DSE Stocks and Bonds | Midway](https://www.midwaybd.com/tools): Free calculators for Bangladesh investors: dividends, bonus and rights shares, profit and loss, position size, valuation ratios, and Treasury Bond interest.
+

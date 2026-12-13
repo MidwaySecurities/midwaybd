@@ -1,3 +1,4 @@
+'use client';
 import { useEffect, useState } from "react";
 import defaultContent from "./auction-calendar-content.json";
 import site from "../seo/site.json";
@@ -318,20 +319,20 @@ export default function AuctionCalendarPage({ content = defaultContent }) {
   const graph = buildGraph(seoContent(content), site);
 
   return (
-    <div className="mx-auto max-w-6xl bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
+    <div className="mx-auto max-w-6xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(graph) }} />
 
       {/* Header */}
       <header className="border-b border-[#e5e7e5] bg-white px-4 pb-6 pt-5 md:px-10 md:pb-10 md:pt-8">
         <nav aria-label="Breadcrumb" className="text-[12px] text-[#6b7280]">
-          {header.breadcrumb.map((b, i) => (
+          {/* {header.breadcrumb.map((b, i) => (
             <span key={b}>
               {i > 0 && " / "}
               {i === header.breadcrumb.length - 1 ? <span aria-current="page" className="text-[#111827]">{b}</span> : b}
             </span>
-          ))}
+          ))} */}
         </nav>
-        <p className="mt-4 text-[11px] font-semibold uppercase tracking-wide text-[#1f7a4d] md:text-xs">
+        <p className="text-[11px] font-semibold uppercase tracking-wide text-[#1f7a4d] md:text-xs">
           {header.eyebrow}
         </p>
         <h1 className="mt-2 max-w-2xl text-[26px] font-semibold leading-tight md:text-5xl md:leading-tight">{header.headline}</h1>

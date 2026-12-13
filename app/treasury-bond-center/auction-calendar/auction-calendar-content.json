@@ -26,7 +26,7 @@
   "calendar": {
     "title": "Auction Calendar",
     "unit": "Amounts in ৳ Crore",
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-13",
     "tenors": [
       "2-Year",
       "5-Year",
@@ -35,37 +35,6 @@
       "20-Year"
     ],
     "months": [
-      {
-        "key": "2026-11",
-        "label": "November 2026",
-        "auctions": [
-          {
-            "date": "2026-11-03",
-            "amounts": {
-              "2-Year": 5000
-            }
-          },
-          {
-            "date": "2026-11-10",
-            "amounts": {
-              "5-Year": 5000
-            }
-          },
-          {
-            "date": "2026-11-17",
-            "amounts": {
-              "10-Year": 5000
-            }
-          },
-          {
-            "date": "2026-11-24",
-            "amounts": {
-              "15-Year": 2750,
-              "20-Year": 2750
-            }
-          }
-        ]
-      },
       {
         "key": "2026-12",
         "label": "December 2026",
@@ -134,7 +103,7 @@
   },
   "lastResults": {
     "title": "Last Auction Results",
-    "month": "November 2026",
+    "month": "December 2026",
     "columns": [
       "Tenor",
       "Years Left",
@@ -144,24 +113,6 @@
       "Cut-off Yield"
     ],
     "rows": [
-      {
-        "tenor": "2-Year",
-        "yearsLeft": "2.05",
-        "auctionDate": "3 Nov",
-        "issueDate": "22 Nov 2018",
-        "reissue": true,
-        "coupon": "7.15%",
-        "cutoff": "8.55%"
-      },
-      {
-        "tenor": "5-Year",
-        "yearsLeft": "5.86",
-        "auctionDate": "10 Nov",
-        "issueDate": "21 Sep 2022",
-        "reissue": true,
-        "coupon": "8.10%",
-        "cutoff": "8.38%"
-      },
       {
         "tenor": "10-Year",
         "yearsLeft": "10.61",
@@ -188,6 +139,24 @@
         "reissue": true,
         "coupon": "10.30%",
         "cutoff": "9.60%"
+      },
+      {
+        "tenor": "2-Year",
+        "yearsLeft": "1.78",
+        "auctionDate": "1 Dec",
+        "issueDate": "13 Sep 2023",
+        "reissue": true,
+        "coupon": "9.10%",
+        "cutoff": "8.35%"
+      },
+      {
+        "tenor": "5-Year",
+        "yearsLeft": "5.46",
+        "auctionDate": "8 Dec",
+        "issueDate": "25 May 2022",
+        "reissue": true,
+        "coupon": "8.00%",
+        "cutoff": "8.75%"
       }
     ],
     "reissueTag": "Reissue",
@@ -222,7 +191,7 @@
     "title": "Treasury Bill Auction Results",
     "badge": "Information Only",
     "note": "Treasury Bills cannot be bought through brokerage houses. Government Sukuk primary auctions are not available through brokerage houses either. We show bill results so you can see the full market.",
-    "month": "November 2026",
+    "month": "December 2026",
     "columns": [
       "Tenor",
       "Auction Date",
@@ -240,25 +209,25 @@
       },
       {
         "tenor": "91 Days",
-        "auctionDate": "22 Nov 2026",
-        "issueDate": "23 Nov 2026",
-        "cutoff": "8.08%",
+        "auctionDate": "13, 20, 27 Dec 2026",
+        "issueDate": "7 Dec 2026",
+        "cutoff": "8.29%",
         "auctionIso": "2026-11-22",
         "issueIso": "2026-11-23"
       },
       {
         "tenor": "182 Days",
-        "auctionDate": "22 Nov 2026",
-        "issueDate": "23 Nov 2026",
-        "cutoff": "8.44%",
+        "auctionDate": "13, 20, 27 Dec 2026",
+        "issueDate": "7 Dec 2026",
+        "cutoff": "8.45%",
         "auctionIso": "2026-11-22",
         "issueIso": "2026-11-23"
       },
       {
         "tenor": "364 Days",
-        "auctionDate": "22 Nov 2026",
-        "issueDate": "23 Nov 2026",
-        "cutoff": "8.53%",
+        "auctionDate": "13, 20, 27 Dec 2026",
+        "issueDate": "7 Dec 2026",
+        "cutoff": "8.49%",
         "auctionIso": "2026-11-22",
         "issueIso": "2026-11-23"
       }

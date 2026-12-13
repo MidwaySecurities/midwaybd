@@ -2,14 +2,14 @@
   "meta": {
     "path": "/treasury-bond-center/auction-calendar",
     "title": "Treasury Bond Auction Calendar | Midway Securities Ltd.",
-    "description": "Monthly Treasury Bond auction dates, amounts, last cut-off yields and how to apply through Midway Securities Ltd."
+    "description": "Treasury Bond auction dates and amounts for this month and the next, latest cut-off yields and how to apply through Midway Securities Ltd."
   },
   "links": {
     "treasuryCenter": "/treasury-bond-center",
     "governmentBonds": "/government-bonds",
     "reissuedExplainer": "/government-bonds#reissued-bonds",
     "calculator": "/bond-interest-calculator",
-    "portal": "https://portal.midwaybd.com",
+    "portal": "https://portal.midwaybd.com/",
     "whatsapp": "https://wa.me/8801874444816?text=I%20have%20a%20question%20about%20the%20Treasury%20Bond%20auction"
   },
   "header": {
@@ -20,88 +20,121 @@
     ],
     "eyebrow": "Treasury Bonds",
     "headline": "Treasury Bond Auction Calendar",
-    "subhead": "This month's Bangladesh Bank auction dates and amounts, plus last month's results, all in one place.",
-    "month": "December 2026",
+    "subhead": "Bangladesh Bank's bond auction dates and amounts for this month and the next, plus the latest results, all in one place.",
     "back": "Back to Treasury Bond Center"
   },
   "calendar": {
     "title": "Auction Calendar",
-    "month": "December 2026",
     "unit": "Amounts in ৳ Crore",
-    "dates": [
-      "1 Dec",
-      "8 Dec",
-      "15 Dec",
-      "22 Dec"
+    "asOf": "2026-11-30",
+    "tenors": [
+      "2-Year",
+      "5-Year",
+      "10-Year",
+      "15-Year",
+      "20-Year"
     ],
-    "rows": [
+    "months": [
       {
-        "tenor": "2-Year",
-        "amounts": [
-          "2,500",
-          null,
-          null,
-          null
+        "key": "2026-11",
+        "label": "November 2026",
+        "auctions": [
+          {
+            "date": "2026-11-03",
+            "amounts": {
+              "2-Year": 5000
+            }
+          },
+          {
+            "date": "2026-11-10",
+            "amounts": {
+              "5-Year": 5000
+            }
+          },
+          {
+            "date": "2026-11-17",
+            "amounts": {
+              "10-Year": 5000
+            }
+          },
+          {
+            "date": "2026-11-24",
+            "amounts": {
+              "15-Year": 2750,
+              "20-Year": 2750
+            }
+          }
         ]
       },
       {
-        "tenor": "5-Year",
-        "amounts": [
-          null,
-          "2,000",
-          null,
-          null
-        ]
-      },
-      {
-        "tenor": "10-Year",
-        "amounts": [
-          null,
-          null,
-          "1,500",
-          null
-        ]
-      },
-      {
-        "tenor": "15-Year",
-        "amounts": [
-          null,
-          null,
-          null,
-          "700"
-        ]
-      },
-      {
-        "tenor": "20-Year",
-        "amounts": [
-          null,
-          null,
-          null,
-          "700"
+        "key": "2026-12",
+        "label": "December 2026",
+        "auctions": [
+          {
+            "date": "2026-12-01",
+            "amounts": {
+              "2-Year": 2500
+            }
+          },
+          {
+            "date": "2026-12-08",
+            "amounts": {
+              "5-Year": 2000
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "amounts": {
+              "10-Year": 1500
+            }
+          },
+          {
+            "date": "2026-12-22",
+            "amounts": {
+              "15-Year": 700,
+              "20-Year": 700
+            }
+          }
         ]
       }
     ],
-    "totals": [
-      "2,500",
-      "2,000",
-      "1,500",
-      "1,400"
-    ],
+    "labels": {
+      "tabs": "Choose a month",
+      "auctions": "auctions",
+      "oneAuction": "auction",
+      "monthTotal": "in total",
+      "completed": "Completed",
+      "today": "Today",
+      "next": "Next Auction",
+      "special": "Special Auction",
+      "applyBy": "Apply by",
+      "applyClosed": "Applications closed",
+      "applyByRow": "Apply By (Thursday, 1:00 PM)",
+      "closed": "Closed",
+      "tenor": "Tenor",
+      "noticeDate": "Notice dated",
+      "reissue": "Reissue",
+      "yearsLeft": "years left",
+      "coupon": "coupon",
+      "specialHelp": "Bangladesh Bank announced this auction outside its calendar. The auction date and apply-by time are in the notice.",
+      "readNotice": "Read the Notice",
+      "askWhatsapp": "Ask Us on WhatsApp"
+    },
     "totalLabel": "Total Amount",
     "howToApply": {
       "title": "How to Apply Through Midway",
       "steps": [
         "Open the Midway Portal and choose Government Bonds.",
-        "Apply by 11:00 AM on Sunday. Minimum ৳1 lakh.",
+        "Apply in the Portal by Thursday 1:00 PM for next week’s auction. Minimum ৳1 lakh.",
         "Your bonds are credited to your BO Account about a week after a successful auction."
       ],
       "note": "Charges are shared when you contact us on WhatsApp."
     },
-    "monthKey": "2026-12"
+    "specials": []
   },
   "lastResults": {
     "title": "Last Auction Results",
-    "month": "December 2026",
+    "month": "November 2026",
     "columns": [
       "Tenor",
       "Years Left",
@@ -111,6 +144,24 @@
       "Cut-off Yield"
     ],
     "rows": [
+      {
+        "tenor": "2-Year",
+        "yearsLeft": "2.05",
+        "auctionDate": "3 Nov",
+        "issueDate": "22 Nov 2018",
+        "reissue": true,
+        "coupon": "7.15%",
+        "cutoff": "8.55%"
+      },
+      {
+        "tenor": "5-Year",
+        "yearsLeft": "5.86",
+        "auctionDate": "10 Nov",
+        "issueDate": "21 Sep 2022",
+        "reissue": true,
+        "coupon": "8.10%",
+        "cutoff": "8.38%"
+      },
       {
         "tenor": "10-Year",
         "yearsLeft": "10.61",
@@ -137,24 +188,6 @@
         "reissue": true,
         "coupon": "10.30%",
         "cutoff": "9.60%"
-      },
-      {
-        "tenor": "2-Year",
-        "yearsLeft": "1.78",
-        "auctionDate": "1 Dec",
-        "issueDate": "13 Sep 2023",
-        "reissue": true,
-        "coupon": "9.10%",
-        "cutoff": "8.35%"
-      },
-      {
-        "tenor": "5-Year",
-        "yearsLeft": "5.46",
-        "auctionDate": "8 Dec",
-        "issueDate": "25 May 2022",
-        "reissue": true,
-        "coupon": "8.00%",
-        "cutoff": "8.75%"
       }
     ],
     "reissueTag": "Reissue",
@@ -179,8 +212,8 @@
       },
       {
         "icon": "percent",
-        "title": "10% AIT",
-        "body": "AIT is deducted by Bangladesh Bank from every interest payment."
+        "title": "10% AIT for Individuals",
+        "body": "Bangladesh Bank deducts AIT from every interest payment, at 10% for individual investors. Your own tax position may differ, and this is not tax advice."
       }
     ],
     "calculatorLabel": "Estimate Your Interest"
@@ -189,7 +222,7 @@
     "title": "Treasury Bill Auction Results",
     "badge": "Information Only",
     "note": "Treasury Bills cannot be bought through brokerage houses. Government Sukuk primary auctions are not available through brokerage houses either. We show bill results so you can see the full market.",
-    "month": "December 2026",
+    "month": "November 2026",
     "columns": [
       "Tenor",
       "Auction Date",
@@ -201,25 +234,33 @@
         "tenor": "14 Days",
         "auctionDate": "28 Oct 2026",
         "issueDate": "29 Oct 2026",
-        "cutoff": "8.97%"
+        "cutoff": "8.97%",
+        "auctionIso": "2026-10-28",
+        "issueIso": "2026-10-29"
       },
       {
         "tenor": "91 Days",
-        "auctionDate": "13, 20, 27 Dec 2026",
-        "issueDate": "7 Dec 2026",
-        "cutoff": "8.29%"
+        "auctionDate": "22 Nov 2026",
+        "issueDate": "23 Nov 2026",
+        "cutoff": "8.08%",
+        "auctionIso": "2026-11-22",
+        "issueIso": "2026-11-23"
       },
       {
         "tenor": "182 Days",
-        "auctionDate": "13, 20, 27 Dec 2026",
-        "issueDate": "7 Dec 2026",
-        "cutoff": "8.45%"
+        "auctionDate": "22 Nov 2026",
+        "issueDate": "23 Nov 2026",
+        "cutoff": "8.44%",
+        "auctionIso": "2026-11-22",
+        "issueIso": "2026-11-23"
       },
       {
         "tenor": "364 Days",
-        "auctionDate": "13, 20, 27 Dec 2026",
-        "issueDate": "7 Dec 2026",
-        "cutoff": "8.49%"
+        "auctionDate": "22 Nov 2026",
+        "issueDate": "23 Nov 2026",
+        "cutoff": "8.53%",
+        "auctionIso": "2026-11-22",
+        "issueIso": "2026-11-23"
       }
     ]
   },
@@ -258,5 +299,89 @@
     "primary": "Apply via Midway Portal",
     "whatsapp": "WhatsApp Us"
   },
-  "disclaimer": "Information is from Bangladesh Bank auction notices and is provided for general guidance only. Bond yields and prices change with each auction and past results do not indicate future results. Returns are not guaranteed. Consider whether an investment suits your circumstances and seek professional advice if needed."
+  "disclaimer": "All data on this page are taken from Bangladesh Bank’s website. Bond yields and prices change with each auction and past results do not indicate future results. Returns are not guaranteed. This page is for general information only.",
+  "faq": {
+    "title": "Auction Calendar Questions",
+    "items": [
+      {
+        "q": "When do I need to apply for an auction?",
+        "a": "Apply in the Midway Portal by Thursday 1:00 PM for next week’s auction. Once that time has passed, applications for that auction are closed."
+      },
+      {
+        "q": "Which auctions can I join through Midway?",
+        "a": "Through Midway you can apply for Treasury Bond auctions. Treasury Bills cannot be bought through brokerage houses, and Government Sukuk primary auctions are not available through brokerage houses either. We show bill results so you can see the full market."
+      },
+      {
+        "q": "What is a cut-off yield?",
+        "a": "The highest yield Bangladesh Bank accepted at an auction. Bids above it were rejected."
+      },
+      {
+        "q": "What does reissue mean?",
+        "a": "More of an existing bond is sold again, with the same coupon and maturity date as the original. The time left is therefore shorter than the original term, so Bangladesh Bank groups each bond by about how many years it has left."
+      },
+      {
+        "q": "What happens after I buy a bond?",
+        "a": "Bangladesh Bank pays interest every 6 months and the principal at maturity directly into your bank account. AIT is deducted from each interest payment, at 10% for individual investors. This is not tax advice."
+      },
+      {
+        "q": "Where do the numbers on this page come from?",
+        "a": "All data on this page are taken from Bangladesh Bank’s website. Past results do not indicate future results, and returns are not guaranteed."
+      }
+    ]
+  },
+  "seo": {
+    "type": "page",
+    "path": "/treasury-bond-center/auction-calendar",
+    "title": "Treasury Bond Auction Calendar | Midway Securities Ltd.",
+    "description": "Treasury Bond auction dates and amounts for this month and the next, latest cut-off yields and how to apply through Midway Securities Ltd.",
+    "datePublished": "2026-10-07",
+    "dateModified": "2026-11-30",
+    "section": "Government Bonds",
+    "image": "/og/auction-calendar.png",
+    "breadcrumb": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "Treasury Bond Center",
+        "path": "/treasury-bond-center"
+      },
+      {
+        "name": "Auction Calendar",
+        "path": "/treasury-bond-center/auction-calendar"
+      }
+    ],
+    "about": [
+      {
+        "name": "Treasury Bond auction calendar",
+        "description": "The dates and amounts of Bangladesh Bank’s Treasury Bond auctions, by tenor."
+      },
+      {
+        "name": "Cut-off yield",
+        "description": "The highest yield Bangladesh Bank accepted at an auction."
+      }
+    ],
+    "keywords": [
+      "Treasury Bond auction calendar Bangladesh",
+      "Bangladesh Bank bond auction dates",
+      "Treasury Bond auction results",
+      "cut-off yield",
+      "apply for Treasury Bond"
+    ],
+    "sources": [
+      {
+        "name": "Bangladesh Bank: Auction Calendar",
+        "url": "https://www.bb.org.bd/en/index.php/monetaryactivity/auc_calendar"
+      },
+      {
+        "name": "Bangladesh Bank: Treasury Bill and Bond Auctions",
+        "url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury"
+      },
+      {
+        "name": "Bangladesh Bank: Auction Notices",
+        "url": "https://www.bb.org.bd/en/index.php/monetaryactivity/auc_notice"
+      }
+    ]
+  }
 }

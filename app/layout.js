@@ -19,7 +19,7 @@ const poppins = Poppins({
 });
 
 export const metadata = {
-  metadataBase: new URL('https://midwaybd.vercel.app'),
+  metadataBase: new URL('https://midwaybd.com'),
   title: {
     default: 'Midway Securities Limited',
     template: '%s | Midway Securities',
@@ -27,7 +27,7 @@ export const metadata = {
   description:
     'Midway Securities Limited provides brokerage, stock trading, BO account, and investment services in Bangladesh.',
     verification: {
-    google: "bAZKD-RSgkTM-lNoHCCHviicSNoV0pPeKezVzgG1brA",
+    google: "_MWLW7C6dRg35kXKd3fw6YSp2eXG9LLgEsPcG4bnENc",
   },
   robots: {
     index: isProduction,

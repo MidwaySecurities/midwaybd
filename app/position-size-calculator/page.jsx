@@ -2,6 +2,8 @@
 import { useState } from "react";
 import defaultContent from "./position-size-content.json";
 import { Icon } from "./icons";
+import { waProps } from "./whatsapp";
+import { WhatsAppFab } from "./WhatsAppFab";
 
 /**
  * Position Size and Stop-Loss Calculator: MOBILE-FIRST. Base classes = phone, `md:` = two columns.
@@ -44,6 +46,9 @@ function Chip({ on, onClick, children }) {
     </button>
   );
 }
+
+// Where each parent breadcrumb step links to (also used for the BreadcrumbList "item" URLs).
+const CRUMB_PATHS = { Home: "/", Tools: "/tools" };
 
 export default function PositionSizeCalculator({ content = defaultContent }) {
   const { meta, links, header, inputs, warnings, results, how, faq, glossary, related, legal, cta } = content;
@@ -103,20 +108,22 @@ export default function PositionSizeCalculator({ content = defaultContent }) {
     { "@context": "https://schema.org", "@type": "FAQPage",
       mainEntity: faq.items.map((i) => ({ "@type": "Question", name: i.q, acceptedAnswer: { "@type": "Answer", text: i.a } })) },
     { "@context": "https://schema.org", "@type": "BreadcrumbList",
-      itemListElement: header.breadcrumb.map((b, i) => ({ "@type": "ListItem", position: i + 1, name: b })) },
+      itemListElement: header.breadcrumb.map((b, i) => ({ "@type": "ListItem", position: i + 1, name: b,
+        // Google requires "item" (an absolute URL) on every step: parents from CRUMB_PATHS, the last step is this page.
+        item: (meta.origin || "") + (i === header.breadcrumb.length - 1 ? meta.path : (CRUMB_PATHS[b] || "/")) })) },
   ];
 
   return (
-    <div className="mx-auto max-w-6xl lg:container bg-[#f7f8f7] pb-6 text-[#111827]">
+    <div className="mx-auto max-w-6xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <section className="border-b border-[#e5e7e5] bg-white px-4 pb-6 pt-5 md:px-10 md:pb-10 md:pt-8">
-        {/* <nav aria-label="Breadcrumb" className="text-[12px] text-[#6b7280]">
+        <nav aria-label="Breadcrumb" className="text-[12px] text-[#6b7280]">
           {header.breadcrumb.map((b, i) => (
             <span key={b}>{i > 0 && " / "}{i === header.breadcrumb.length - 1 ? <span className="text-[#111827]">{b}</span> : b}</span>
           ))}
-        </nav> */}
-        <h1 className="text-[26px] font-semibold leading-tight md:text-5xl md:leading-tight">{header.headline}</h1>
+        </nav>
+        <h1 className="mt-4 text-[26px] font-semibold leading-tight md:text-5xl md:leading-tight">{header.headline}</h1>
         <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-[#4b5563] md:text-lg">{header.subhead}</p>
       </section>
 
@@ -257,8 +264,8 @@ export default function PositionSizeCalculator({ content = defaultContent }) {
           <p className="mt-2 max-w-xl text-[14px] leading-relaxed text-[#dbe7f3] md:text-base">{cta.body}</p>
         </div>
         <div className="mt-4 flex flex-col gap-3 md:mt-0 md:shrink-0 md:flex-row">
-          <a href={links.openBo} target="_blank" className="rounded-lg bg-[#fad870] px-5 py-3.5 text-center text-[15px] font-semibold text-[#004990] md:px-6 md:py-3">{cta.primary}</a>
-          <a href={links.whatsapp} target="_blank" className="flex items-center justify-center gap-2 rounded-lg bg-[#1fa855] px-5 py-3.5 text-[15px] font-semibold text-white md:px-6 md:py-3">
+          <a href={links.openBo} className="rounded-lg bg-[#fad870] px-5 py-3.5 text-center text-[15px] font-semibold text-[#004990] md:px-6 md:py-3">{cta.primary}</a>
+          <a {...waProps(links.whatsapp, "position-size-calculator", "page_cta")} className="flex items-center justify-center gap-2 rounded-lg bg-[#1fa855] px-5 py-3.5 text-[15px] font-semibold text-white md:px-6 md:py-3">
             <Icon name="whatsapp" className="h-5 w-5" />{cta.whatsapp}
           </a>
         </div>
@@ -266,8 +273,9 @@ export default function PositionSizeCalculator({ content = defaultContent }) {
 
       <div className="fixed inset-x-0 bottom-0 z-20 flex gap-2 border-t border-[#e5e7e5] bg-white p-3 md:hidden">
         <a href={links.openBo} className="flex-1 rounded-lg bg-[#004990] py-3 text-center text-[14px] font-semibold text-white">{cta.primary}</a>
-        <a href={links.whatsapp} aria-label="WhatsApp" className="flex w-12 items-center justify-center rounded-lg bg-[#1fa855] text-white"><Icon name="whatsapp" className="h-6 w-6" /></a>
+        <a {...waProps(links.whatsapp, "position-size-calculator", "mobile_bar")} aria-label="WhatsApp" className="flex w-12 items-center justify-center rounded-lg bg-[#1fa855] text-white"><Icon name="whatsapp" className="h-6 w-6" /></a>
       </div>
+      <WhatsAppFab pageKey="position-size-calculator" />
     </div>
   );
 }

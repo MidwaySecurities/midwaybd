@@ -26,7 +26,7 @@
   "calendar": {
     "title": "Auction Calendar",
     "unit": "Amounts in ৳ Crore",
-    "asOf": "2026-12-13",
+    "asOf": "2026-12-14",
     "tenors": [
       "2-Year",
       "5-Year",
@@ -209,7 +209,7 @@
       },
       {
         "tenor": "91 Days",
-        "auctionDate": "13, 20, 27 Dec 2026",
+        "auctionDate": "20, 27 Dec 2026",
         "issueDate": "7 Dec 2026",
         "cutoff": "8.29%",
         "auctionIso": "2026-11-22",
@@ -217,7 +217,7 @@
       },
       {
         "tenor": "182 Days",
-        "auctionDate": "13, 20, 27 Dec 2026",
+        "auctionDate": "20, 27 Dec 2026",
         "issueDate": "7 Dec 2026",
         "cutoff": "8.45%",
         "auctionIso": "2026-11-22",
@@ -225,7 +225,7 @@
       },
       {
         "tenor": "364 Days",
-        "auctionDate": "13, 20, 27 Dec 2026",
+        "auctionDate": "20, 27 Dec 2026",
         "issueDate": "7 Dec 2026",
         "cutoff": "8.49%",
         "auctionIso": "2026-11-22",

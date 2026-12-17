@@ -26,7 +26,7 @@
   "calendar": {
     "title": "Auction Calendar",
     "unit": "Amounts in ৳ Crore",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-17",
     "tenors": [
       "2-Year",
       "5-Year",
@@ -114,15 +114,6 @@
     ],
     "rows": [
       {
-        "tenor": "10-Year",
-        "yearsLeft": "10.61",
-        "auctionDate": "17 Nov",
-        "issueDate": "29 Jun 2022",
-        "reissue": true,
-        "coupon": "8.55%",
-        "cutoff": "9.33%"
-      },
-      {
         "tenor": "15-Year",
         "yearsLeft": "16.09",
         "auctionDate": "24 Nov",
@@ -157,6 +148,15 @@
         "reissue": true,
         "coupon": "8.00%",
         "cutoff": "8.75%"
+      },
+      {
+        "tenor": "10-Year",
+        "yearsLeft": "10.36",
+        "auctionDate": "15 Dec",
+        "issueDate": "27 Apr 2022",
+        "reissue": true,
+        "coupon": "7.98%",
+        "cutoff": "9.51%"
       }
     ],
     "reissueTag": "Reissue",

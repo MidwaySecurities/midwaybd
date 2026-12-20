@@ -12,6 +12,7 @@ export const SOURCE = {
   "pricesAsOf": "2026-12-20"
 };
 
+
 export const RAW = [
   ["aamra networks limited","AGM","Other","June 30, 2025","0.10% Cash Dividend for the General Shareholders except Sponsors and Directors","31-Dec-26","24-Sep-26","Venue/Mode: The AGM will be held through a Hybrid System in combination with a digital platform (https://aamranet.bdvirtual agm.com) and physical presence at Delta Life T","Hybrid","0-Jan-00"],
   ["aamra networks limited","AGM","Other","June 30, 2026","0.20% Cash Dividend (excluding Sponsors and Directors)","31-Dec-26","22-Nov-26","Venue: The AGM will be held through a Hybrid System in combination with a digital platform (https://aamranet.bdvirtual agm.com) and physical presence at Delta Life Tower,","Hybrid","9:30 AM"],

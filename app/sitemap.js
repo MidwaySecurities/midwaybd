@@ -1,4 +1,3 @@
-
 // app/sitemap.js
 
 const PREVIEW_URL = "https://midwaybd.vercel.app";
@@ -18,14 +17,39 @@ export default async function sitemap() {
 
   const staticUrls = [
     "/",
-    "/deposit",
-    "/withdraw",
     "/about-us",
-    "/contact-us",
-    "/client-services",
-    "/our-branches",
+    "/mobile-app",
+    "/deposit",
+    "/withdrawals", // live route is /withdrawals (/withdraw does not load)
+    "/new-investor",
+    "/link-bo-account",
     "/pricing",
-    "/ipo"
+    "/frequently-asked-question",
+    "/stocks",
+    "/mutual-funds",
+    "/ipo",
+    "/sme-atb",
+    "/government-bonds",
+    "/treasury-bond-center",
+    "/treasury-bond-center/auction-calendar",
+    "/client-services",
+    "/tools",
+    "/tools/corporate-calendar",
+    "/withdrawal-date-calculator",
+    "/dividend-calculator",
+    "/bonus-share-adjustment-calculator",
+    "/bond-interest-calculator",
+    "/dividend-income-goal-calculator",
+    "/rights-issue-calculator",
+    "/profit-and-loss-calculator",
+    "/position-size-calculator",
+    "/which-order-type",
+    "/valuation-ratios-calculator",
+    "/bond-vs-bank-deposit-calculator",
+    "/blog",
+    "/our-branches",
+    "/contact-us",
+    "/privacy-policy",
   ].map((path) => ({
     url: `${siteUrl}${path}`,
     lastModified: now,

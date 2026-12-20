@@ -167,6 +167,7 @@ const SubNav = () => {
             external: true,
             primary: true
         },
+        { href: "/mobile-app", label: "Mobile App" },
         { href: "/deposit", label: "Deposits" },
         { href: "/withdrawals", label: "Withdrawals" },
     ]

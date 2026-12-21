@@ -18,6 +18,11 @@ const nextConfig = {
                 permanent: true,
             },
             {
+                source: '/mobile-app.html',
+                destination: '/mobile-app',
+                permanent: true,
+            },
+            {
                 source: '/blog/open-bo-account-free-bangladesh',
                 destination: 'https://portal.midwaybd.com/bo/portal-login',
                 permanent: true,

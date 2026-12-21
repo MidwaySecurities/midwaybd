@@ -128,6 +128,51 @@ const nextConfig = {
                 permanent: true,
             },
             {
+                source: '/latest-market-news/9640849',
+                destination: 'https://blog.midwaybd.com/research',
+                permanent: true,
+            },
+            {
+                source: '/blog/bo-account-transfer',
+                destination: 'https://blog.midwaybd.com/learn/how-to-switch-stock-brokers-in-bangladesh-with-a-link-bo-account',
+                permanent: true,
+            },
+            {
+                source: '/latest-stock-market-news/6764533',
+                destination: 'https://blog.midwaybd.com/research',
+                permanent: true,
+            },
+            {
+                source: '/blog/quicktrade-pro',
+                destination: 'https://blog.midwaybd.com/bn/learn/quicktrade-pro-demo-app',
+                permanent: true,
+            },
+            {
+                source: '/latest-stock-market-news/1797624',
+                destination: 'https://blog.midwaybd.com/research',
+                permanent: true,
+            },
+            {
+                source: '/g-sec/treasury-auction-calendar-september-2026',
+                destination: '/treasury-bond-center/auction-calendar',
+                permanent: true,
+            },
+            {
+                source: '/g-sec/government-securities-auction-calendar-march-2024',
+                destination: '/treasury-bond-center/auction-calendar',
+                permanent: true,
+            },
+            {
+                source: '/g-sec/treasury-auction-calendar-june-2026',
+                destination: '/treasury-bond-center/auction-calendar',
+                permanent: true,
+            },
+            {
+                source: '/latest-stock-market-news/5719876',
+                destination: 'https://blog.midwaybd.com/research',
+                permanent: true,
+            },
+            {
                 source: '/blog/basics-of-share-market-explained-part-2',
                 destination: 'https://blog.midwaybd.com/learn/how-to-start-investing-in-the-bangladesh-stock-market-a-beginners-guide',
                 permanent: true,

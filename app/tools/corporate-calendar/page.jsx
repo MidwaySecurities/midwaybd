@@ -2,7 +2,7 @@
 import DseAgmCalendar from "../../components/DseAgmCalendar";
 import { buildJsonLd, summaryRows } from "../../components/agmSeo";
 
-const URL = "https://YOUR-DOMAIN/dse-calendar"; // set your canonical URL
+const URL = "/tools/corporate-calendar"; // set your canonical URL
 export const metadata = {
   title: "DSE AGM, EGM, IPO & Record Dates Calendar",
   description: "Dhaka Stock Exchange AGM and EGM dates, upcoming IPO subscriptions, record dates and proposed dividends in one calendar.",

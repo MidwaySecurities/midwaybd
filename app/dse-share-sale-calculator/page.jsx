@@ -11,6 +11,7 @@ import { waProps, waHref } from "./whatsapp";
 import { WhatsAppFab } from "./WhatsAppFab";
 import { linkPieces, fill } from "./text";
 import { calculate, bdNow, makeLocale, makeCalendar, buildIndex, searchSecurities, spotStatus, regimesFor, staleDays } from "./saleRules";
+import Link from "next/link";
 
 /**
  * DSE Share Sale Calculator v1 ("When Can I Sell My Shares?"), /dse-share-sale-calculator and /bn/dse-share-sale-calculator.
@@ -214,7 +215,7 @@ export default function ShareSaleCalculator({ content = defaultContent, rules = 
               <span key={b}>{i > 0 && " / "}{i === header.breadcrumb.length - 1 ? <span aria-current="page" className="text-[#111827]">{b}</span> : b}</span>
             ))}
           </nav>
-          {header.altLang && <a href={header.altLang.href} hrefLang={header.altLang.lang} lang={header.altLang.lang} className={"shrink-0 rounded-full border border-[#c9cdc9] px-3 py-1.5 text-[0.75rem] font-semibold text-[#004990] " + focus}>{header.altLang.label}</a>}
+          {header.altLang && <Link href={header.altLang.href} hrefLang={header.altLang.lang} lang={header.altLang.lang} className={"shrink-0 rounded-full border border-[#c9cdc9] px-3 py-1.5 text-[0.75rem] font-semibold text-[#004990] " + focus}>{header.altLang.label}</Link>}
         </div>
         <h1 className={"mt-4 text-[1.625rem] font-bold text-[#004990] md:text-5xl " + (bn ? "leading-[1.4] md:leading-[1.4]" : "leading-tight md:leading-tight")}>{header.headline}</h1>
         <p className={"mt-3 max-w-2xl text-[0.9375rem] text-[#4b5563] md:text-lg " + lh}>{header.subhead}</p>

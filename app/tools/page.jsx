@@ -1,4 +1,4 @@
-'use client';
+'use client'
 import defaultContent from "./tools-content.json";
 import site from "../seo/site.json";
 import { buildGraph, graphToString } from "../seo/structured-data";

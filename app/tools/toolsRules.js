@@ -21,7 +21,7 @@ export function toolsModel(content) {
 }
 
 /** Columns for a row of n cards on desktop (static class names so Tailwind keeps them): 4 cards sit 4 across, never 3 + 1. */
-export const colsFor = (n) => (n === 1 ? "md:grid-cols-1" : n === 2 ? "md:grid-cols-2" : n === 4 ? "md:grid-cols-2 lg:grid-cols-4" : "md:grid-cols-3");
+export const colsFor = (n) => (n === 1 ? "md:grid-cols-1" : n === 2 ? "md:grid-cols-2" : n === 4 ? "md:grid-cols-2 lg:grid-cols-4" : n === 5 ? "md:grid-cols-3 lg:grid-cols-5" : "md:grid-cols-3");
 
 /** Terms for the search description: each live group's topics, then the extra `term` of its live tools. */
 export function topicTerms(groups) {

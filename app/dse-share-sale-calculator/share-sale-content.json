@@ -1,0 +1,418 @@
+{
+  "seo": {
+    "type": "tool",
+    "path": "/dse-share-sale-calculator",
+    "title": "DSE Share Sale Calculator: When Can I Sell? | Midway",
+    "description": "Pick a DSE share and your buy date to see the first day you can sell it. Free Midway calculator with category, spot market and holidays.",
+    "inLanguage": "en",
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "undated": true,
+    "section": "Tools",
+    "image": "/og/dse-share-sale-calculator.png",
+    "about": [
+      {
+        "name": "Settlement",
+        "description": "The step that completes a DSE trade a set number of trading days after it. Bought shares can be sold from the settlement day."
+      },
+      {
+        "name": "Spot market",
+        "description": "The two trading days before a company's record date, when its shares settle in one trading day."
+      }
+    ],
+    "keywords": [
+      "when can I sell my shares",
+      "DSE share sale calculator",
+      "DSE settlement calculator",
+      "T+2 settlement Bangladesh",
+      "spot market DSE",
+      "share category A B N Z",
+      "Midway Securities"
+    ],
+    "sources": [
+      {
+        "name": "Dhaka Stock Exchange: Company AGM/EGM and Record Date Information",
+        "url": "https://www.dse.com.bd/corporate-actions"
+      },
+      {
+        "name": "Dhaka Stock Exchange: Holidays and Trading Sessions",
+        "url": "https://www.dse.com.bd/holidays"
+      }
+    ],
+    "app": {
+      "name": "DSE Share Sale Calculator",
+      "subCategory": "Settlement date calculator",
+      "version": "1.0",
+      "featureList": [
+        "Search any DSE share by code or company name",
+        "Shows the share's category from DSE",
+        "Spot market worked out from the company's record date",
+        "First day you can sell the shares you bought",
+        "Skips DSE holidays, Fridays and Saturdays",
+        "Works for A, B, N and Z Category shares"
+      ]
+    },
+    "alternates": {
+      "bn": "/bn/dse-share-sale-calculator"
+    }
+  },
+  "values": {
+    "settleAbn": "2",
+    "settleZ": "3",
+    "settleSpot": "1"
+  },
+  "labels": {
+    "weekdays": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "dseDay": [
+      "DSE trading day",
+      "DSE trading days"
+    ],
+    "ariaBreadcrumb": "Breadcrumb",
+    "ariaRelated": "Related pages",
+    "ariaWhatsapp": "WhatsApp",
+    "chatWhatsapp": "Chat on WhatsApp",
+    "and": "and",
+    "to": "to"
+  },
+  "links": {
+    "portal": "https://portal.midwaybd.com/",
+    "openBo": "https://portal.midwaybd.com/bo/portal-login",
+    "app": "/mobile-app",
+    "withdrawCalc": "/withdrawal-date-calculator",
+    "calendar": "/tools/corporate-calendar",
+    "faq": "/frequently-asked-question",
+    "tools": "/tools",
+    "newInvestor": "/new-investor",
+    "whatsapp": "https://wa.me/8801874444816"
+  },
+  "header": {
+    "breadcrumb": [
+      "Home",
+      "Tools",
+      "DSE Share Sale Calculator"
+    ],
+    "headline": "When Can I Sell My Shares?",
+    "subhead": "Pick the share and the day you buy it. We show its DSE category, whether it is on the spot market, and the first day you can sell it.",
+    "summary": "In short: shares you buy can be sold from their settlement day. That is {settleAbn} DSE trading days after the buy for A, B and N Category shares, {settleZ} for Z Category shares, and {settleSpot} on the spot market. Fridays, Saturdays and DSE holidays are not counted.",
+    "altLang": {
+      "label": "বাংলা",
+      "href": "/bn/dse-share-sale-calculator",
+      "lang": "bn"
+    }
+  },
+  "inputs": {
+    "title": "Your Share",
+    "share": {
+      "label": "Which share?",
+      "placeholder": "Type a code or company name",
+      "hint": "For example GP or Square. Category and record dates come from the DSE.",
+      "examplesLabel": "Try:",
+      "examples": [
+        "GP",
+        "SQURPHARMA",
+        "BSRMSTEEL",
+        "LRBDL"
+      ],
+      "noResults": "No DSE share matches \"{q}\".",
+      "results": "{n} matching shares",
+      "notListed": "I can't find my share or I'm not sure",
+      "change": "Change share",
+      "category": "Category {cat}",
+      "partial": "Only companies on DSE's meeting list can be searched until the daily update adds the full share list. For any other share, choose \"I can't find my share\"."
+    },
+    "manual": {
+      "title": "Choose the details yourself",
+      "category": "Share category",
+      "categoryHint": "Shown on the DSE website and in QuickTrade Pro next to the share.",
+      "spot": "Is the share on the spot market on the day you buy?",
+      "spotOptions": [
+        {
+          "id": "no",
+          "label": "No"
+        },
+        {
+          "id": "yes",
+          "label": "Yes"
+        }
+      ],
+      "spotHint": "If you are not sure, choose No. It gives the later date.",
+      "back": "Search for the share instead"
+    },
+    "mode": {
+      "legend": "When do you buy?",
+      "options": [
+        {
+          "id": "plan",
+          "label": "Buying today"
+        },
+        {
+          "id": "bought",
+          "label": "Already bought"
+        }
+      ]
+    },
+    "buyDate": {
+      "label": "Day you bought",
+      "hint": "The trade date on your contract note or in QuickTrade Pro."
+    },
+    "advanced": {
+      "summary": "Change the category or spot setting",
+      "note": "Use this only if Midway or the DSE told you something different from what is shown above.",
+      "category": "Category",
+      "spot": "Spot market",
+      "auto": "As shown",
+      "yes": "Yes",
+      "no": "No"
+    }
+  },
+  "picked": {
+    "settles": "settles {tPlus}",
+    "spot": "On the spot market on {date}",
+    "spotDetail": "Its record date is {record}, so trades on {d1} and {d2} settle in {days}.",
+    "recordDay": "{date} is its record date. The share does not trade that day.",
+    "nextSpot": "Spot market ahead: record date {record}, spot days {d1} and {d2}.",
+    "noRecordDate": "DSE's list shows a meeting without a fixed record date yet: \"{text}\".",
+    "otherCategory": "Category {cat}: this calculator covers A, B, N and Z Category shares."
+  },
+  "result": {
+    "title": "First Day You Can Sell",
+    "estimate": "Estimate",
+    "bigLabel": "You can sell from",
+    "now": "Sellable now, since",
+    "today": "Today",
+    "stepsTitle": "How we got this date",
+    "steps": {
+      "trade": {
+        "title": "You buy",
+        "detail": "The trade date.",
+        "titleBought": "You bought"
+      },
+      "settle": {
+        "title": "Settlement",
+        "detail": "{days} after the buy ({tPlus}) for Category {cat}."
+      },
+      "settleSpot": {
+        "title": "Settlement",
+        "detail": "{days} after the buy ({tPlus}) because the share is on the spot market that day."
+      },
+      "sell": {
+        "title": "You can sell from",
+        "detail": "The shares are in your BO Account and can be sold from this day."
+      }
+    },
+    "moved": {
+      "afterClose": "Today's trading has closed, so a buy order placed now trades on the next trading day.",
+      "closedToday": "The DSE is closed today, so a buy order placed now trades on the next trading day.",
+      "recordDay": "Today is this share's record date and it does not trade, so a buy order trades on the next trading day."
+    },
+    "recordShift": "The settlement day, {date}, is the share's record date. The share does not trade that day, so you can sell from the next trading day.",
+    "skipped": "Not counted: {list}.",
+    "alt": "If T+1 settlement starts on {start} as the DSE announced: {date}.",
+    "altUnknown": "The DSE has announced T+1 settlement from {start} but has not said how it applies here. We will update this page when it does.",
+    "netting": {
+      "eligible": "Scrip netting: this share is on the DSE's list, so you can also sell the same quantity you bought on the day you buy it. Shares you already hold follow the date above.",
+      "notEligible": "Scrip netting: this share is not on the DSE's list, so the date above applies.",
+      "noList": "Scrip netting has started, but we have not loaded the DSE's list of shares yet. Ask us before selling on the day you buy."
+    },
+    "withdraw": "Then, when can you withdraw the money from a sale?",
+    "dataNote": "Category from the DSE as of {asOf}. Record dates from the DSE's AGM/EGM list updated {listUpdated}.",
+    "stale": "Based on the DSE list updated {listUpdated}. It may have changed since, so please confirm with us before trading.",
+    "sourceLink": "DSE record dates"
+  },
+  "messages": {
+    "empty": "Pick a share to see the first day you can sell it.",
+    "emptyDate": "Enter the day you bought.",
+    "closedWeekend": "The DSE does not trade on {date}. Check the trade date on your contract note.",
+    "closedHoliday": "{date} was a DSE holiday ({name}). Check the trade date on your contract note.",
+    "closedRecordDay": "{date} was this share's record date, and it does not trade on that day. Check the trade date on your contract note.",
+    "future": "That day has not come yet. Choose \"Buying today\", or a day up to today.",
+    "date": "Enter a valid date.",
+    "early": "This calculator covers trades from {from}.",
+    "checkCalendar": "The answer runs past the DSE holiday list we have (to {through}), so we cannot be sure of the date. Ask us and we will check.",
+    "checkUnconfirmed": "The DSE has not confirmed the settlement rule for this trade yet. Ask us and we will check.",
+    "checkCategory": "This calculator covers A, B, N and Z Category shares. For SME, ATB and other boards, ask us.",
+    "checkSpotUnknown": "This share has a record date on {record}, after the DSE holiday list we have, so we cannot tell yet whether your trade day is on the spot market. Ask us and we will check.",
+    "checkBadRecord": "The record date on DSE's list ({record}) falls on a day the DSE is closed, so it looks wrong. Please check with us.",
+    "askUs": "Ask us on WhatsApp"
+  },
+  "rules": {
+    "title": "Settlement by Category",
+    "colWhat": "Shares",
+    "colWhen": "You can sell from",
+    "rows": [
+      {
+        "id": "A",
+        "label": "A, B and N Category",
+        "cats": [
+          "A",
+          "B",
+          "N"
+        ]
+      },
+      {
+        "id": "Z",
+        "label": "Z Category",
+        "cats": [
+          "Z"
+        ]
+      },
+      {
+        "id": "spot",
+        "label": "Spot market (two days before a record date)",
+        "spot": true
+      }
+    ],
+    "cell": "{tPlus}: {days} after the buy",
+    "note": "T is the trade date. Counting skips Fridays, Saturdays and DSE holidays. A share does not trade on its own record date."
+  },
+  "changes": {
+    "title": "Changes the DSE Has Announced",
+    "t1_announced": "T+1 settlement: the DSE announced it for trades from {date}. It had not confirmed the start as of the last check. This calculator keeps today's rules until it does, and shows the T+1 date alongside.",
+    "t1_planned": "T+1 settlement: planned by the DSE, with no start date yet.",
+    "t1_live": "From {date}, DSE trades settle under T+1. Dates above use the new rule.",
+    "scripNetting_planned": "Scrip netting (selling the same day you buy): postponed by the DSE, with no new date. It will start with DS30 shares.",
+    "scripNetting_announced": "Scrip netting (selling the same day you buy): the DSE announced it from {date}.",
+    "scripNetting_live": "From {date}, the DSE allows scrip netting for listed shares. The result shows whether your share is on the list.",
+    "checked": "Rules checked on {date}."
+  },
+  "special": {
+    "title": "IPO, Bonus and Rights Shares",
+    "body": "Shares from an IPO, bonus shares and rights shares reach your BO Account on their own credit dates, not by the rules above. [Ask us](whatsapp) before you plan to sell them."
+  },
+  "how": {
+    "title": "How It Works",
+    "items": [
+      {
+        "title": "Pick the share",
+        "body": "Search by code or name. The DSE category comes with it, so you do not need to know it."
+      },
+      {
+        "title": "We check the spot market",
+        "body": "From the company's record date on the DSE's list, we see whether your trade day is one of the two spot days."
+      },
+      {
+        "title": "We count trading days",
+        "body": "We add the settlement days for the category and skip Fridays, Saturdays and DSE holidays. Record dates come from the same list as our [Corporate Calendar](calendar)."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "When can I sell shares I just bought on the DSE?",
+        "a": [
+          "From their settlement day. That is {settleAbn} DSE trading days after the buy for A, B and N Category shares and {settleZ} for Z Category shares. Fridays, Saturdays and DSE holidays are not counted.",
+          "For example, A Category shares bought on a Sunday can be sold from Tuesday."
+        ]
+      },
+      {
+        "q": "Can I sell shares on the same day I buy them?",
+        "a": [
+          "Not under today's rules. The shares must settle first. The DSE plans to allow this for some shares through scrip netting; this page will show it once it starts."
+        ]
+      },
+      {
+        "q": "What is the spot market?",
+        "a": [
+          "The two trading days before a company's record date. Trades in those days settle in {settleSpot} DSE trading day, so shares bought then can be sold sooner. The share does not trade on the record date itself.",
+          "The calculator works this out from the record dates on the DSE's list, the same list our [Corporate Calendar](calendar) uses."
+        ]
+      },
+      {
+        "q": "How do I find my share's category?",
+        "a": [
+          "Pick the share above and the calculator shows the category the DSE gives it. You can also see it on the DSE website and in QuickTrade Pro. Categories can change, for example after a company misses its AGM."
+        ]
+      },
+      {
+        "q": "Why does Z Category take longer?",
+        "a": [
+          "The DSE settles Z Category trades in {settleZ} trading days instead of {settleAbn}, so you can sell one trading day later."
+        ]
+      },
+      {
+        "q": "Will these rules change?",
+        "a": [
+          "The DSE has announced changes to settlement. When a change is confirmed, this calculator updates on the day it starts. The box above shows what is announced and what is in force."
+        ]
+      },
+      {
+        "q": "When will the money from my sale reach my bank?",
+        "a": [
+          "Sale money settles on the same schedule, then goes to your bank by RTGS or BEFTN. Use our [Withdrawal Date Calculator](withdrawCalc) for the date."
+        ]
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Words Used Here",
+    "items": [
+      {
+        "term": "Settlement",
+        "def": "When the DSE completes a trade: the shares reach the buyer's BO Account and the money reaches the seller."
+      },
+      {
+        "term": "Category (A, B, N, Z)",
+        "def": "The DSE's grouping of shares, mainly by dividend record and AGM. It sets the settlement time."
+      },
+      {
+        "term": "Record date",
+        "def": "The day a company checks who holds its shares for a dividend or meeting. The share does not trade that day."
+      },
+      {
+        "term": "Spot market",
+        "def": "The two trading days before a record date, when trades settle in one trading day."
+      }
+    ]
+  },
+  "related": [
+    {
+      "label": "Withdrawal Date Calculator",
+      "href": "/withdrawal-date-calculator"
+    },
+    {
+      "label": "Corporate Calendar",
+      "href": "/tools/corporate-calendar"
+    },
+    {
+      "label": "Frequently Asked Questions",
+      "href": "/frequently-asked-question"
+    },
+    {
+      "label": "All Tools",
+      "href": "/tools"
+    }
+  ],
+  "legal": "An estimate for information only, based on the DSE's category list, record dates and holiday list. Actual settlement depends on the DSE and CDBL and can change. It is not a promise of a date and not investment advice.",
+  "cta": {
+    "title": "Ready to Trade?",
+    "body": "Buy and sell DSE shares in QuickTrade Pro, or ask us anything on WhatsApp.",
+    "primary": "Get QuickTrade Pro",
+    "secondary": "Open a BO Account",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "whatsappKey": "dse-share-sale-calculator"
+}

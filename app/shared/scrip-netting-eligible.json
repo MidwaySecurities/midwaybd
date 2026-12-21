@@ -1,0 +1,6 @@
+{
+  "_about": "Shares DSE allows for scrip netting (same-day resale of what you bought that day; only the net quantity settles). Fill from DSE's published list when scrip netting goes live, and set asOf. Empty while the feature is not live.",
+  "asOf": null,
+  "source": null,
+  "codes": []
+}

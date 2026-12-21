@@ -21,6 +21,11 @@
     "title": "Not Sure Where to Start?",
     "items": [
       {
+        "situation": "I bought shares and want to know when I can sell",
+        "tool": "DSE Share Sale Calculator",
+        "href": "/dse-share-sale-calculator"
+      },
+      {
         "situation": "I sold shares and want to withdraw the money",
         "tool": "Withdrawal Date Calculator",
         "href": "/withdrawal-date-calculator"
@@ -138,8 +143,17 @@
       "id": "settlement",
       "title": "Settlement and Withdrawals",
       "accent": "stocks",
-      "intro": "Find out when the money from a share sale can reach your bank account.",
+      "intro": "Find out when you can sell shares you bought, and when the money from a sale can reach your bank account.",
       "tools": [
+        {
+          "icon": "clock",
+          "name": "DSE Share Sale Calculator",
+          "body": "Pick a share and your buy date to see the first day you can sell it, with its category and spot market.",
+          "href": "/dse-share-sale-calculator",
+          "cta": "Open Calculator",
+          "live": true,
+          "keyword": "when can I sell my shares DSE"
+        },
         {
           "icon": "clock",
           "name": "Withdrawal Date Calculator",
@@ -228,7 +242,7 @@
       },
       {
         "q": "When can I withdraw the money from a share sale?",
-        "a": "The Dhaka Stock Exchange settles a share sale a set number of trading days after the sale, and holidays and the transfer method (RTGS or BEFTN) can add time. The Withdrawal Date Calculator estimates the date the money can reach your bank. It is an estimate, not a promise."
+        "a": "The Dhaka Stock Exchange settles a share sale a set number of trading days after the sale, and holidays and the transfer method (RTGS or BEFTN) can add time. The Withdrawal Date Calculator estimates the date the money can reach your bank. It is an estimate, not a promise. If you bought shares and want to know the first day you can sell them, use the DSE Share Sale Calculator."
       },
       {
         "q": "Which tools are for Government Bonds?",
@@ -271,7 +285,7 @@
     "title": "Free Investing Tools for DSE Stocks and Bonds | Midway",
     "description": "Free investing tools for DSE stocks and Government Bonds in Bangladesh, from Midway Securities.",
     "datePublished": "2026-09-20",
-    "dateModified": "2026-12-06",
+    "dateModified": "2026-12-21",
     "section": "Tools",
     "image": "/og/tools.png",
     "about": [

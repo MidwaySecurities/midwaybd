@@ -1,0 +1,42 @@
+{
+  "_about": "Single source for DSE settlement rules, read by the DSE Share Sale Calculator (and, once the developers switch it over, the Withdrawal Date Calculator). Edit data here; no code changes. Switch T+1 on: set regimes[t1].status to \"live\" and effectiveFrom to the confirmed date, fill its days. Switch scrip netting on: set features.scripNetting.status to \"live\", effectiveFrom, and fill scrip-netting-eligible.json. Then set reviewedOn and reviewBy and run the tests (a test fails after reviewBy so these rules never go stale silently).",
+  "reviewedOn": "2026-12-21",
+  "reviewBy": "2027-01-15",
+  "utcOffsetMinutes": 360,
+  "weekend": [5, 6],
+  "tradingClose": "14:20",
+  "categories": ["A", "B", "N", "Z"],
+  "regimes": [
+    {
+      "id": "t2",
+      "status": "live",
+      "effectiveFrom": "2000-01-01",
+      "days": { "A": 2, "B": 2, "N": 2, "Z": 3 },
+      "spotDays": 1,
+      "atbDays": 4,
+      "source": "DSE settlement rules; Z, spot and ATB confirmed by Midway Operations",
+      "confirmedOn": "2026-12-21"
+    },
+    {
+      "id": "t1",
+      "status": "announced",
+      "effectiveFrom": "2027-01-04",
+      "days": { "A": 1, "B": 1, "N": 1, "Z": null },
+      "spotDays": null,
+      "atbDays": null,
+      "source": "DSE letter of 30 Nov 2026 set Monday 4 January 2027. Not confirmed by DSE as of 17 Dec 2026. Per-category days are as announced for A, B and N; Z and spot not yet published.",
+      "confirmedOn": null,
+      "showChangeNoticeUntil": null
+    }
+  ],
+  "features": {
+    "scripNetting": {
+      "status": "planned",
+      "effectiveFrom": null,
+      "eligibleFile": "scrip-netting-eligible.json",
+      "source": "DSE postponed scrip netting on 17 Dec 2026 (not cancelled; no new date). DS30 shares first; eligible list not published.",
+      "confirmedOn": "2026-12-17",
+      "showChangeNoticeUntil": null
+    }
+  }
+}

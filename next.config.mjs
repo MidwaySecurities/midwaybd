@@ -3,6 +3,11 @@ const nextConfig = {
     async redirects() {
         return [
             {
+                source: '/blog/:slug',
+                destination: 'https://blog.midwaybd.com/learn/:slug',
+                permanent: true,
+            },
+            {
                 source: '/blogs.html',
                 destination: '/blog',
                 permanent: true,
@@ -100,6 +105,26 @@ const nextConfig = {
             {
                 source: '/taka-withdraw.html',
                 destination: '/withdrawals',
+                permanent: true,
+            },
+            {
+                source: '/latest-stock-market-news/5171615',
+                destination: 'https://blog.midwaybd.com/research',
+                permanent: true,
+            },
+            {
+                source: '/latest-stock-market-news/4385752',
+                destination: 'https://blog.midwaybd.com/research',
+                permanent: true,
+            },
+            {
+                source: '/latest-stock-market-news/8760988',
+                destination: 'https://blog.midwaybd.com/research',
+                permanent: true,
+            },
+            {
+                source: '/blog/basics-of-share-market-explained-part-2',
+                destination: 'https://blog.midwaybd.com/learn/how-to-start-investing-in-the-bangladesh-stock-market-a-beginners-guide',
                 permanent: true,
             }
         ]

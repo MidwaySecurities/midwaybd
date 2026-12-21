@@ -108,6 +108,36 @@ const nextConfig = {
                 permanent: true,
             },
             {
+                source: '/faq.html',
+                destination: '/frequently-asked-question',
+                permanent: true,
+            },
+            {
+                source: '/price.html',
+                destination: '/pricing',
+                permanent: true,
+            },
+            {
+                source: '/nrb-bo-account.html',
+                destination: 'https://portal.midwaybd.com/bo/portal-login',
+                permanent: true,
+            },
+            {
+                source: '/open-joint-bo-account.html',
+                destination: 'https://portal.midwaybd.com/bo/portal-login',
+                permanent: true,
+            },
+            {
+                source: '/blog.html',
+                destination: 'https://blog.midwaybd.com',
+                permanent: true,
+            },
+            {
+                source: '/visual-research.html',
+                destination: 'https://blog.midwaybd.com/research',
+                permanent: true,
+            },
+            {
                 source: '/taka-withdraw.html',
                 destination: '/withdrawals',
                 permanent: true,
@@ -169,6 +199,16 @@ const nextConfig = {
             },
             {
                 source: '/latest-stock-market-news/5719876',
+                destination: 'https://blog.midwaybd.com/research',
+                permanent: true,
+            },
+            {
+                source: '/latest-stock-market-news/1780947',
+                destination: 'https://blog.midwaybd.com/research',
+                permanent: true,
+            },
+            {
+                source: '/latest-stock-market-news/1062836',
                 destination: 'https://blog.midwaybd.com/research',
                 permanent: true,
             },

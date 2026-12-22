@@ -83,6 +83,8 @@ function Item({ it, open, onToggle, flash, ...rest }) {
   );
 }
 
+
+
 export default function FaqPage({ content = defaultContent, initialQuery = "" }) {
   const { links, header, mostAsked, categories, search, noResults, contact, cta, disclaimer, values } = content;
   const items = useMemo(() => resolveItems(content), [content]);

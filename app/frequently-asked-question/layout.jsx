@@ -7,7 +7,7 @@ export const metadata = {
     },
     openGraph: {
         title: 'Frequently Asked Questions | Midway Securities',
-        description: 'Find Midway Securities branch locations across Bangladesh. Get contact details and directions to our offices.',
+        description: 'Answers to common questions about opening a BO account, trading on the DSE, deposits, withdrawals and QuickTrade Pro.',
         url: 'https://midwaybd.com/frequently-asked-question',
         type: 'website',
         images: [{ url: 'https://midwaybd.com/og/faq.png' }],
@@ -15,7 +15,7 @@ export const metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Midway Securities Branch Locations',
-        description: 'Find our branch locations across Bangladesh with contact details and directions.',
+        description: 'Answers to common questions about opening a BO account, trading on the DSE, deposits, withdrawals and QuickTrade Pro.',
     },
     robots: {
         index: true,

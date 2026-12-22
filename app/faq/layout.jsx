@@ -3,8 +3,8 @@ export const metadata = {
   description: 'Find answers to frequently asked questions about Midway Securities, BO accounts, stock trading, deposits, withdrawals, fees, and client services.',
 
   robots: {
-    index: false,
-    follow: false,
+    index: true,
+    follow: true,
   },
 };
 

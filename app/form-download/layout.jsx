@@ -3,8 +3,8 @@ export const metadata = {
   description: 'Download BO account, trading, and other necessary forms from Midway Securities for your brokerage and investment services.',
 
   robots: {
-    index: false,
-    follow: false,
+    index: true,
+    follow: true,
   },
 };
 

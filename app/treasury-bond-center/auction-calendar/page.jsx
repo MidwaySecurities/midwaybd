@@ -315,9 +315,9 @@ function CalendarSection({ calendar, links }) {
 }
 
 export default function AuctionCalendarPage({ content = defaultContent }) {
-  const { links, header, calendar, lastResults, afterYouBuy, bills, glossary, faq, cta, disclaimer } = content;
+  const { links, header, calendar, lastResults, afterYouBuy, bills, glossary, faq, cta, disclaimer, seo } = content;
   const graph = buildGraph(seoContent(content), site);
-
+  console.log(graph)
   return (
     <div className="mx-auto max-w-6xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(graph) }} />

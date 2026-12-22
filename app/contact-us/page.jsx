@@ -32,7 +32,7 @@ export const metadata = {
     description: 'Get in touch with Midway Securities. Trading hotline, email support, and branch locations across Bangladesh.',
     url: 'https://midwaybd.com/contact-us',
     type: 'website',
-    images: [{ url: 'https://midwaybd.com/images/contact-og.jpg' }],
+    images: [{ url: 'https://midwaybd.com/og/contact-us.png' }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -40,8 +40,8 @@ export const metadata = {
     description: 'Trading hotline, email support, and branch locations across Bangladesh.',
   },
   robots: {
-    index: false,
-    follow: false,
+    index: true,
+    follow: true,
   },
 }
 

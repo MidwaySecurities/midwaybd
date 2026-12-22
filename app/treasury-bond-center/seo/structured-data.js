@@ -144,6 +144,7 @@ export function organizationNode(site) {
 
 export function buildGraph(content, site) {
   const p = pageInfo(content, site);
+  console.log(147,p)
   const origin = site.origin.replace(/\/$/, "");
   const orgId = origin + "/#organization", siteId = origin + "/#website";
   const pageId = p.url + "#webpage", appId = p.url + "#app", faqId = p.url + "#faq", crumbId = p.url + "#breadcrumb";

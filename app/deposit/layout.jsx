@@ -3,8 +3,8 @@ export const metadata = {
   description: 'Deposit funds securely into your Midway Securities brokerage account for live stock trading.',
 
   robots: {
-    index: false,
-    follow: false,
+    index: true,
+    follow: true,
   },
 };
 

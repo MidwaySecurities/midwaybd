@@ -21,7 +21,7 @@ export const metadata = {
         description: 'Find Midway Securities branch locations across Bangladesh. Get contact details and directions to our offices.',
         url: 'https://midwaybd.com/our-branches',
         type: 'website',
-        images: [{ url: 'https://midwaybd.com/images/branches-og.jpg' }],
+        images: [{ url: 'https://midwaybd.com/og/our-branches.png' }],
     },
     twitter: {
         card: 'summary_large_image',

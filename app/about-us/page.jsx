@@ -34,6 +34,32 @@ export const metadata = {
   title: "About Us",
   description:
     "Midway Securities Ltd. (TREC 142) has been a part of Bangladesh's Capital Market since 1975, offering brokerage services through the Dhaka Stock Exchange.",
+
+  openGraph: {
+    title: "About Us | Midway Securities Limited",
+    description:
+      "Learn about Midway Securities Limited (TREC 142), providing brokerage services in Bangladesh's capital market since 1975.",
+    url: "https://midwaybd.com/about-us",
+    siteName: "Midway Securities Limited",
+    images: [
+      {
+        url: "https://midwaybd.com/og/about-us.png",
+        width: 1200,
+        height: 630,
+        alt: "About Midway Securities Limited",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "About Us | Midway Securities Limited",
+    description:
+      "Learn about Midway Securities Limited (TREC 142), providing brokerage services in Bangladesh's capital market since 1975.",
+    images: ["https://midwaybd.com/og/about-us.png"],
+  },
 };
 
 // ── Registration seal — the certificate motif, used in the regulatory block ─

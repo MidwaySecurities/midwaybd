@@ -7,24 +7,6 @@ import DownloadAppbutton from '../components/DownloadAppbutton'
 
 const MobileAppPage = () => {
   const [activeFeature, setActiveFeature] = useState('trading')
-
-  const tabs = [
-    {
-      id: "invest",
-      blog_id: 1,
-      label: 'blog',
-      content: 'hELLO WORLD',
-      createdAt: '2026-08-25',
-    },
-    {
-      id: "news",
-      blog_id: 2,
-      label: 'news',
-      content: 'News',
-      createdAt: '2026-08-25',
-    },
-  ];
-
   const features = [
     {
       id: 'trading',

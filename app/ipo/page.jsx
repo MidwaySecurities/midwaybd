@@ -86,7 +86,14 @@ export const metadata = {
     description: 'How to apply for a DSE IPO online with a BO Account: who can apply, the quota split, lottery, lock-in and refunds. Apply in the Midway Portal.',
     url: 'https://midwaybd.com/ipo',
     type: 'website',
-    images: [{ url: 'https://midwaybd.com/og/ipo.png' }],
+    images: [
+    {
+      url: 'https://midwaybd.com/og/ipo.png',
+      width: 1200,
+      height: 630,
+      alt: 'IPO | Midway Securities',
+    },
+  ],
   },
   twitter: {
     card: 'summary_large_image',

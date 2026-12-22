@@ -74,7 +74,30 @@ function CurrentlyOpen({ data }) {
     </section>
   );
 }
-
+export const metadata = {
+  title: 'Contact Us',
+  description: 'How to apply for a DSE IPO online with a BO Account: who can apply, the quota split, lottery, lock-in and refunds. Apply in the Midway Portal.',
+  authors: [{ name: 'Midway Securities Limited' }],
+  alternates: {
+    canonical: 'https://midwaybd.com/ipo',
+  },
+  openGraph: {
+    title: 'IPO | Midway Securities',
+    description: 'How to apply for a DSE IPO online with a BO Account: who can apply, the quota split, lottery, lock-in and refunds. Apply in the Midway Portal.',
+    url: 'https://midwaybd.com/ipo',
+    type: 'website',
+    images: [{ url: 'https://midwaybd.com/og/ipo.png' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'IPO | Midway Securities',
+    description: 'How to apply for a DSE IPO online with a BO Account: who can apply, the quota split, lottery, lock-in and refunds. Apply in the Midway Portal.',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+}
 export default function IPOPage({ content = defaultContent }) {
   const { links, header, glance, currentlyOpen, part1, part2, glossary, faq, related, cta, disclaimer } = content;
   const href = (h) => (links[h] ? links[h] : h);

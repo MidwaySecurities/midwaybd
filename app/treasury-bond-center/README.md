@@ -1,49 +1,40 @@
-# Tools Hub v6 (route: /tools)
+# Treasury Bond Center (v5): React/Tailwind + JSON
 
-Files: ToolsHubPage.jsx, tools-content.json, toolsRules.js, icons.jsx, track.js, whatsapp.js, WhatsAppFab.jsx (React + Tailwind, mobile-first). Keep the `../seo/` folder next to this one.
+Files: `TreasuryBondCenterPage.jsx`, `treasury-bond-center-content.json`, `centerRules.js`, `YieldCurve.jsx`, `yield-curve.json`, `icons.jsx`, `whatsapp.js`, `WhatsAppFab.jsx`. Needs the `../seo` package beside it.
+Mobile-first (base = phone, `md:` = desktop). Brand colors as arbitrary values, no Tailwind config needed.
 
-## Design
-Flat and clean: white cards, neutral hairline border, dark headings. No colored bars or colored edges on top, sides or bottom. Color only on buttons, links and the small icon tiles.
+## What Is New In v5 (30 Nov 2026, later)
+- **Reissued Bonds: Reading an Auction Result is now click to expand.** A collapsed bar (title, "Show / Hide", chevron) like the IPO Pipeline and the corporate calendar. Native `<details>`: works without JavaScript and the text stays in the page. A link to `#reissued-bonds` opens it. Labels: `reissue.showLabel` / `reissue.hideLabel`.
+- **20-Year yield now shows on the chart.** The chart axis was fixed at 8% to 10% (11.5% for one tenor), but the 20-Year yield is 10.53%, so its point and label were drawn above the chart and cut off on mobile and desktop. The axis range and ticks now come from the data (whole-percent ticks, headroom for the top label), and labels at the chart edges are kept inside it. Nothing about the range is typed in any more.
+- **Good to Know note shortened (owner):** removed "For now, the one Sukuk listed on the stock market can be traded through Midway. Minimum ৳1 lakh. Ask us on WhatsApp about charges." The note now ends after the Treasury Bills and Government Sukuk sentence. (The FAQ answer "Can I buy Treasury Bills or Sukuk through Midway?" still carries its own "one Sukuk listed" sentence: not changed.)
 
-## How to edit
-- Every tool is an entry in `groups[].tools` (name, body, href, cta, icon, optional `term` and `keyword` for search copy).
-- **Switch a tool off or on:** set `"live": false` and it moves to the Coming Soon block (not a link, not in the structured data, its "Not Sure Where to Start?" shortcut is hidden). Remove the flag or set `true` to launch. Nothing else needs editing.
-- A group whose tools are all off disappears. If nothing is Coming Soon, that block becomes "Missing a Tool?" with the WhatsApp idea card only.
-- New group: add it to `groups` with `id`, `title`, `intro`, `seoTopic` (list of short search terms) and optional `accent` (`stocks`, `bonds`; anything else gets a neutral icon tile).
-- Coming Soon tiles for tools with no entry yet: `soon.items` (name, body, icon).
+## What Was New In v4 (30 Nov 2026)
+- **"September 2026 auctions" heading:** the live page shows a month typed into the results line, above November results. This build has no month in that line (`results.subtitle` is generic), so it cannot go stale. Results rows are written by the updater with their own dates.
+- **SEO:** `seoContent(content, yieldData)` (in `centerRules.js`) feeds both the head (`buildHead` / `toNextMetadata`) and the JSON-LD. `seo.dateModified` is the later of the value the updater writes (only when the data changed) and the yield curve's own date. Title "Treasury Bond Auctions and Yields in Bangladesh | Midway", description unchanged. `lib/seo.js` and `page-metadata.csv` in `midway-seo-dev-handoff` now carry the same text (they had a shorter version).
+- **AIT wording (owner, 30 Nov):** FAQ now says AIT is 10% for individual investors (not tax advice).
+- **Clean design:** no coloured bars or edge borders on cards or callouts.
+- **Data refreshed to 30 Nov 2026** (results to the 24 Nov auctions, next auction 8 Dec, yield curve of 29 Nov).
+- **Site shell items for the developer** (not in this package): extra H1 tags from the header, logo `alt` text, footer Terms link (fixed in `footer-jsx` v5).
 
-## Corporate Events Calendar
-Card is live at `/tools/corporate-calendar` in "Dividends, Bonus and Rights Shares". The page itself is shared separately. Until that page is deployed the link returns 404: set `"live": false` on the card to show it as Coming Soon in the meantime. Update the route in `href` if it changes (tracking slug follows the last path segment, `corporate-calendar`).
+## Sections
+Header (+ "New to bonds?" link) · yield curve with tenor toggle · Next Auction box (apply-by date) · Recent Auction Results · Auction Frequency · Calculator card · Reissued Bonds explainer with worked example (sample figures, labelled) · glossary · How to Apply · CTA · disclaimer · mobile sticky bar.
 
-## Search description and structured data
-Built from what is live by `seoContent(content)` in `toolsRules.js`: description from `seo.descriptionTemplate` + each live group's `seoTopic` + each live tool's `term` (kept to 160 characters, trailing topics drop first); ItemList from live tools; keywords from `seo.keywords` + live tools' `keyword`. For the page head use `buildHead(seoContent(content), site)`; the page already uses it for the JSON-LD graph. Update `seo.dateModified` when the page changes. Validate: `node seo/validate.mjs built.html tools-content.json`. Confirm OG image `/og/tools.png`.
+## Data
+`python ../gsec-daily-update/gsec_update.py --publish-center .` refreshes `yield-curve.json`, `results.rows`, `nextAuction` and `seo.dateModified` (only when the data changed) from Bangladesh Bank. Everything else is hand-edited copy.
 
-## Routes to confirm
-/tools, /tools/corporate-calendar, /dividend-calculator, /dividend-income-goal-calculator, /bonus-share-adjustment-calculator, /rights-issue-calculator, /profit-and-loss-calculator, /position-size-calculator, /which-order-type, /valuation-ratios-calculator, /bond-interest-calculator, /bond-vs-bank-deposit-calculator, /treasury-bond-center, /treasury-bond-center/auction-calendar.
+## Rules applied
+- Apply in the Midway Portal by Thursday 1:00 PM for next week's auction (Sunday rule removed, 7 Oct 2026).
+- Portal link `https://portal.midwaybd.com/`. No bond fee shown (WhatsApp only). Reissue wording, AIT (10% for individuals), BB deposits interest and principal.
+- T-Bills and Government Sukuk auctions are not open to brokerage clients. (The "one listed Sukuk" sentence is off the Good to Know note since 30 Nov; it remains in the FAQ.)
 
-## Click tracking
-Every tool card and every "Not Sure Where to Start?" item fires `tool_click` (`track.js`) to dataLayer and gtag: `tool` (slug), `group`, `placement` (`start_here` or `group_card`), `page_path`, `language`. No personal data. Build a GTM trigger on the event name; pair it with BO Account opening conversions. Needs the same analytics consent as `whatsapp_click`.
+## Open items
+1. ~~Compliance read~~ Replaced by the disclaimer line: all data are taken from Bangladesh Bank's website.
+2. Final routes: `/government-bonds`, `/treasury-bond-center/auction-calendar`, `/bond-interest-calculator`.
+3. Worked example uses sample figures; keep the "Illustrative" badge.
+4. Preview files `treasury-bond-center-v5(.html/-mobile.html)` are rendered from this JSX.
 
-## Blog
-This is the only Tools page. The blog has none: its Tools links point here, and `/blog/tools` should 301 to `/tools`. Related links include "Read The Midway Blog".
 
-## Notes
-- The hub shows no live prices.
-- The footer already carries the Tools link.
+## v6 (23 Dec 2026)
+Next Auction box: when the updater (v6) finds no bond auction clients can still apply for, it sets `nextAuction.awaiting: true` and clears tenor, date, amount and apply-by; the box shows `awaitingTitle` ("Next Auction Dates Not Published Yet") and `awaitingText`, then the apply note and the Portal button. Deploy the JSX and the JSON together: the new keys on an older JSX give a blank box. The updater leaves the box alone when `awaitingTitle` is missing or when the calendar could not be read. Preview `treasury-bond-center-v6` shows that state (23 Dec 2026).
 
-## v5 (6 Dec 2026): Withdrawal Date Calculator
-- New group **Settlement and Withdrawals** (`id: settlement`) with the Withdrawal Date Calculator card (`/tools/withdrawal-date-calculator`, live). The English page only: the Bangla twin (`/bn/tools/withdrawal-date-calculator`) is reached from the tool page itself (hreflang and language link).
-- New first shortcut under Not Sure Where to Start?: "I sold shares and want to withdraw the money". It hides itself if the tool is switched off.
-- New FAQ: "When can I withdraw the money from a share sale?" (no number of days in the text, so it stays true when DSE moves to T+1).
-- The page now sets the shortcut grid from the count (`colsFor` in `toolsRules.js`): 4 shortcuts sit four across on desktop, 3 stay three, never 3 + 1.
-- **Search description:** still the v4 text. It is capped at 160 characters and the group has no `seoTopic`, because adding "withdrawal dates" would push "bond interest" out. The tool still appears in the structured data ItemList and keywords. Add `seoTopic` to the group if you would rather trade a topic for it.
-- Switch the card off with `"live": false` in `tools-content.json` until the calculator is deployed: the group and the shortcut disappear and the tool moves to Coming Soon.
-- Route to confirm: /tools/withdrawal-date-calculator. Hub is now 14 tools in 4 groups.
-
-## v6 (6 Dec 2026): Modern Web Guidance standard
-Checked against Google Chrome's Modern Web Guidance (copy in the Project: `modern-web-guidance-main.zip`; standard in `claude/modern-web-guidance-standard.md`). Changes:
-- **Contrast:** WhatsApp buttons are `#15803d` (white text 5:1; was `#1fa855`, 3.1:1). The WhatsApp standard colour must change on every page; until then other pages still use `#1fa855`.
-- **Landmarks:** the page is a single `<main>`; the shell must not add a second one and must supply the skip link ("Skip to main content" to `main`, with `tabindex="-1"` on the target if needed). Sections are no longer labelled regions (only `nav`s are labelled); heading ids stay for links.
-- **Target size:** Related Pages links have 24 px or more height.
-- **Text size:** all text sizes are in `rem` (`text-[0.875rem]`), and the head carries `<meta name="text-scale" content="scale">` (added to `headToHtml` and `toNextMetadata` in `seo/structured-data.js`, so every page gets it once its text is in `rem`). Pages that still use px simply ignore it.
-
+Also in v6: WhatsApp green is `#15803d` (site standard), and the JSON holds Bangladesh Bank data as of 23 Dec 2026. Run the updater after deploying.

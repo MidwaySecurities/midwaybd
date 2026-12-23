@@ -1,4 +1,4 @@
-'use client';
+'use client'
 import { useEffect, useState } from "react";
 import defaultContent from "./auction-calendar-content.json";
 import site from "../seo/site.json";
@@ -18,7 +18,7 @@ export { seoContent };
  * Colors (arbitrary values, no Tailwind config needed):
  *   #004990 navy, #fad870 gold, #e8f0f8 navy tint
  *   #1f7a4d / #e7f3ec  Government Bonds accent
- *   #1fa855 WhatsApp green (WhatsApp actions only)
+ *   #15803d WhatsApp green (WhatsApp actions only)
  *
  * Monthly update: run gsec-daily-update/gsec_update.py --publish (it rewrites the data sections of
  * auction-calendar-content.json), or edit the JSON by hand
@@ -216,6 +216,9 @@ function CalendarSection({ calendar, links }) {
       <p className="mt-3 text-[13px] text-[#4b5563]" aria-live="polite">
         {auctions.length} {auctions.length === 1 ? L.oneAuction : L.auctions} · <Taka />{fmt(monthTotal)} Cr {L.monthTotal}
       </p>
+      {!nextDate && calendar.awaitingNext && L.awaiting && (
+        <p className={card + " mt-3 p-3 text-[14px] text-[#374151]"}>{L.awaiting}</p>
+      )}
 
       <div id="cal-panel" role="tabpanel" aria-labelledby={"cal-tab-" + key}>
         {/* Phone: one card per auction date */}
@@ -315,24 +318,24 @@ function CalendarSection({ calendar, links }) {
 }
 
 export default function AuctionCalendarPage({ content = defaultContent }) {
-  const { links, header, calendar, lastResults, afterYouBuy, bills, glossary, faq, cta, disclaimer, seo } = content;
+  const { links, header, calendar, lastResults, afterYouBuy, bills, glossary, faq, cta, disclaimer } = content;
   const graph = buildGraph(seoContent(content), site);
-  console.log(graph)
+
   return (
     <div className="mx-auto max-w-6xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(graph) }} />
 
       {/* Header */}
       <header className="border-b border-[#e5e7e5] bg-white px-4 pb-6 pt-5 md:px-10 md:pb-10 md:pt-8">
-        <nav aria-label="Breadcrumb" className="text-[12px] text-[#6b7280]">
-          {/* {header.breadcrumb.map((b, i) => (
+        {/* <nav aria-label="Breadcrumb" className="text-[12px] text-[#6b7280]">
+          {header.breadcrumb.map((b, i) => (
             <span key={b}>
               {i > 0 && " / "}
               {i === header.breadcrumb.length - 1 ? <span aria-current="page" className="text-[#111827]">{b}</span> : b}
             </span>
-          ))} */}
-        </nav>
-        <p className="text-[11px] font-semibold uppercase tracking-wide text-[#1f7a4d] md:text-xs">
+          ))}
+        </nav> */}
+        <p className="mt-0 text-[11px] font-semibold uppercase tracking-wide text-[#1f7a4d] md:text-xs">
           {header.eyebrow}
         </p>
         <h1 className="mt-2 max-w-2xl text-[26px] font-semibold leading-tight md:text-5xl md:leading-tight">{header.headline}</h1>
@@ -517,7 +520,7 @@ export default function AuctionCalendarPage({ content = defaultContent }) {
           <a href={links.portal} className="rounded-lg bg-[#fad870] px-5 py-3.5 text-center text-[15px] font-semibold text-[#004990] md:px-6 md:py-3">
             {cta.primary}
           </a>
-          <a {...waProps(links.whatsapp, "auction-calendar", "page_cta")} className="flex items-center justify-center gap-2 rounded-lg bg-[#1fa855] px-5 py-3.5 text-[15px] font-semibold text-white md:px-6 md:py-3">
+          <a {...waProps(links.whatsapp, "auction-calendar", "page_cta")} className="flex items-center justify-center gap-2 rounded-lg bg-[#15803d] px-5 py-3.5 text-[15px] font-semibold text-white md:px-6 md:py-3">
             <Icon name="whatsapp" className="h-5 w-5" />
             {cta.whatsapp}
           </a>
@@ -531,7 +534,7 @@ export default function AuctionCalendarPage({ content = defaultContent }) {
         <a href={links.portal} className="flex-1 rounded-lg bg-[#004990] py-3 text-center text-[14px] font-semibold text-white">
           {cta.primary}
         </a>
-        <a {...waProps(links.whatsapp, "auction-calendar", "mobile_bar")} aria-label="WhatsApp" className="flex w-12 items-center justify-center rounded-lg bg-[#1fa855] text-white">
+        <a {...waProps(links.whatsapp, "auction-calendar", "mobile_bar")} aria-label="WhatsApp" className="flex w-12 items-center justify-center rounded-lg bg-[#15803d] text-white">
           <Icon name="whatsapp" className="h-6 w-6" />
         </a>
       </div>

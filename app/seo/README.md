@@ -32,3 +32,5 @@ On this standard: Bond Interest Calculator, Tools hub, Treasury Bond Center. Oth
 
 ## Brand files and share images (23 Oct 2026)
 `public/brand/`: midway-logo.png (full, with tagline), midway-logo-square-512.png (used in schema), quicktrade-pro-logo.png (navy and sky), quicktrade-pro-logo-light.png (white and sky, transparent). `public/og/`: one 1200x630 image per page, made by `og-generator/make_og.py` from each page's `seo` block (run it again after a title or section changes).
+
+Note (4 Dec 2026): a page that deliberately shows no date (the FAQ) sets `seo.undated: true` and omits `dateModified`; the validator then skips the freshness warning and the sitemap omits `lastmod` for it. FAQ answers may carry inline links written `[label](key)`; `faqParts` returns the plain words and `faqRaw` keeps the markup.

@@ -1,8 +1,8 @@
 {
   "meta": {
     "path": "/treasury-bond-center",
-    "title": "Treasury Bond Center | Midway Securities Ltd.",
-    "description": "Bangladesh Treasury Bond yield curve, recent auction results, the next auction and how to apply through Midway Securities Ltd."
+    "title": "Treasury Bond Auctions and Yields in Bangladesh | Midway",
+    "description": "Bangladesh Treasury Bond yield curve, latest auction results and cut-off yields, the next auction date, and how to apply through Midway Securities."
   },
   "links": {
     "guide": "/government-bonds",
@@ -28,7 +28,7 @@
   },
   "results": {
     "title": "Recent Auction Results",
-    "subtitle": "September 2026 auctions, from Bangladesh Bank. Tenor groups each bond by about how many years it has left.",
+    "subtitle": "Latest auction for each tenor, from Bangladesh Bank. Tenor groups each bond by about how many years it has left.",
     "columns": [
       "Tenor",
       "Auction Date",
@@ -37,6 +37,20 @@
       "Cut-off Yield"
     ],
     "rows": [
+      {
+        "tenor": "20-Year",
+        "auctionDate": "22 Dec 2026",
+        "yearsLeft": "18.68",
+        "amount": "৳700 Cr",
+        "cutoff": "9.53%"
+      },
+      {
+        "tenor": "15-Year",
+        "auctionDate": "22 Dec 2026",
+        "yearsLeft": "15.27",
+        "amount": "৳700 Cr",
+        "cutoff": "9.53%"
+      },
       {
         "tenor": "10-Year",
         "auctionDate": "15 Dec 2026",
@@ -57,32 +71,21 @@
         "yearsLeft": "1.78",
         "amount": "৳2,500 Cr",
         "cutoff": "8.35%"
-      },
-      {
-        "tenor": "20-Year",
-        "auctionDate": "24 Nov 2026",
-        "yearsLeft": "18.75",
-        "amount": "৳2,750 Cr",
-        "cutoff": "9.60%"
-      },
-      {
-        "tenor": "15-Year",
-        "auctionDate": "24 Nov 2026",
-        "yearsLeft": "16.09",
-        "amount": "৳2,750 Cr",
-        "cutoff": "9.57%"
       }
     ],
     "calendarLink": "See the full Auction Calendar"
   },
   "nextAuction": {
     "label": "Next Auction",
-    "tenor": "15-Year and 20-Year",
-    "date": "22 Dec 2026",
-    "amount": "৳1,400 Cr",
-    "applyBy": "Thursday 17 Dec 2026, 1:00 PM",
+    "tenor": "",
+    "date": "",
+    "amount": "",
+    "applyBy": "",
     "applyNote": "Clients apply in the Midway Portal by Thursday 1:00 PM for next week’s auction.",
-    "cta": "Apply via Midway Portal"
+    "cta": "Apply via Midway Portal",
+    "awaitingTitle": "Next Auction Dates Not Published Yet",
+    "awaitingText": "Bangladesh Bank has not published its next Treasury Bond auction dates. This box updates as soon as it does.",
+    "awaiting": true
   },
   "frequency": {
     "title": "Auction Frequency by Tenor",
@@ -186,7 +189,9 @@
         "title": "Same Automatic Payments",
         "body": "Interest and maturity payments still go straight to your bank account with nothing for you to do."
       }
-    ]
+    ],
+    "showLabel": "Show",
+    "hideLabel": "Hide"
   },
   "glossary": {
     "title": "New to These Terms? Quick Glossary",
@@ -231,7 +236,7 @@
     ],
     "note": {
       "title": "Good to Know",
-      "body": "Through Midway you can apply for Treasury Bond auctions. Treasury Bills and Government Sukuk auctions are not open to brokerage clients. For now, the one Sukuk listed on the stock market can be traded through Midway. Minimum ৳1 lakh. Ask us on WhatsApp about charges."
+      "body": "Through Midway you can apply for Treasury Bond auctions. Treasury Bills and Government Sukuk auctions are not open to brokerage clients."
     }
   },
   "cta": {
@@ -240,5 +245,131 @@
     "primary": "Apply via Midway Portal",
     "whatsapp": "WhatsApp Us"
   },
-  "disclaimer": "All data on this page are taken from Bangladesh Bank’s website. Bond yields and prices change with each auction and past results do not indicate future results. Returns are not guaranteed. The worked example uses sample figures for explanation only."
+  "disclaimer": "All data on this page are taken from Bangladesh Bank’s website. Bond yields and prices change with each auction and past results do not indicate future results. Returns are not guaranteed. The worked example uses sample figures for explanation only.",
+  "seo": {
+    "type": "page",
+    "path": "/treasury-bond-center",
+    "title": "Treasury Bond Auctions and Yields in Bangladesh | Midway",
+    "description": "Bangladesh Treasury Bond yield curve, latest auction results and cut-off yields, the next auction date, and how to apply through Midway Securities.",
+    "datePublished": "2026-09-20",
+    "dateModified": "2026-12-23",
+    "section": "Government Bonds",
+    "image": "/og/treasury-bond-center.png",
+    "breadcrumb": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "Government Bonds",
+        "path": "/government-bonds"
+      },
+      {
+        "name": "Treasury Bond Center",
+        "path": "/treasury-bond-center"
+      }
+    ],
+    "about": [
+      {
+        "name": "Treasury Bond",
+        "description": "A Government of Bangladesh bond that pays interest every 6 months and returns the principal at maturity."
+      },
+      {
+        "name": "Treasury Bond auction",
+        "description": "The Bangladesh Bank auction where Treasury Bonds are sold, with a cut-off yield set for each tenor."
+      },
+      {
+        "name": "Yield curve",
+        "description": "Secondary-market yield by years remaining to maturity."
+      }
+    ],
+    "keywords": [
+      "Treasury Bond auction Bangladesh",
+      "Bangladesh Treasury Bond yield",
+      "cut-off yield",
+      "BGTB auction results",
+      "Bangladesh yield curve"
+    ],
+    "sources": [
+      {
+        "name": "Bangladesh Bank: Treasury Bill and Bond Auctions",
+        "url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury"
+      },
+      {
+        "name": "Bangladesh Bank: Auction Calendar",
+        "url": "https://www.bb.org.bd/en/index.php/monetaryactivity/auc_calendar"
+      },
+      {
+        "name": "Bangladesh Bank GSOM: Yield Curve",
+        "url": "https://gsom.bb.org.bd/index.php/ytm"
+      },
+      {
+        "name": "Bangladesh Bank GSOM: Treasury Bond Market Yields",
+        "url": "https://gsom.bb.org.bd/index.php/tbond"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Treasury Bond Questions",
+    "items": [
+      {
+        "q": "How do I buy a Treasury Bond through Midway?",
+        "a": "You need a BO Account. Apply in the Midway Portal by Thursday 1:00 PM for next week’s auction. Bangladesh Bank holds the auction the following week, and the bonds are credited to your BO Account about a week later."
+      },
+      {
+        "q": "What is the minimum amount?",
+        "a": "The minimum is ৳1,00,000, in multiples of ৳1,00,000. Ask us on WhatsApp about charges."
+      },
+      {
+        "q": "What is a cut-off yield?",
+        "a": "The highest yield Bangladesh Bank accepted at an auction. Bids above it were rejected. The table above shows the latest cut-off yield for each tenor."
+      },
+      {
+        "q": "How often are Treasury Bond auctions held?",
+        "a": "Bangladesh Bank publishes an auction calendar for each fiscal year. Each tenor (2, 5, 10, 15 and 20 years) is held on roughly a monthly cadence. See the Auction Calendar for the exact dates and amounts."
+      },
+      {
+        "q": "What is a reissued bond?",
+        "a": "Bangladesh Bank often sells more of a bond it has already issued, with the same interest rate and maturity date. A reissued 5-year bond can therefore have fewer than 5 years left, and you pay the seller the interest accrued so far."
+      },
+      {
+        "q": "When is Treasury Bond interest paid, and is tax deducted?",
+        "a": "Interest is paid every 6 months. Bangladesh Bank deducts AIT from each interest payment, at 10% for individual investors, and deposits the interest, and the principal at maturity, directly into your bank account. Your tax position may differ, and this is not tax advice."
+      },
+      {
+        "q": "Can I sell a Treasury Bond before maturity?",
+        "a": "Bonds held in your BO Account can be bought and sold in QuickTrade Pro. The price can be higher or lower than you paid."
+      },
+      {
+        "q": "Can I buy Treasury Bills or Sukuk through Midway?",
+        "a": "Treasury Bill and Government Sukuk auctions are not open to brokerage clients. For now, the one Sukuk listed on the stock market can be traded through Midway."
+      },
+      {
+        "q": "Are the yields and results guaranteed?",
+        "a": "No. Yields and prices change with each auction, and past results do not indicate future results. Returns are not guaranteed, and investing involves risk."
+      }
+    ]
+  },
+  "related": [
+    {
+      "label": "Bond Interest Calculator",
+      "href": "/bond-interest-calculator"
+    },
+    {
+      "label": "Auction Calendar",
+      "href": "/treasury-bond-center/auction-calendar"
+    },
+    {
+      "label": "Bond vs Bank Deposit Calculator",
+      "href": "/bond-vs-bank-deposit-calculator"
+    },
+    {
+      "label": "Government Bonds Guide",
+      "href": "/government-bonds"
+    },
+    {
+      "label": "All Tools",
+      "href": "/tools"
+    }
+  ]
 }

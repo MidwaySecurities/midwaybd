@@ -53,3 +53,9 @@ Real colours; calendar leads the page; mobile cards instead of a squeezed table;
 1. Apply-by rule: Thursday 1:00 PM (for next week’s auction) confirmed by Midway, 7 Oct 2026. Sunday rule removed.
 2. ~~Portal URL~~ Done.
 3. ~~Compliance read~~ Replaced by the disclaimer line: all data are taken from Bangladesh Bank's website. Page is final.
+
+
+## v6 (23 Dec 2026)
+When no bond auction is ahead on the published calendar, the page shows `calendar.labels.awaiting` under the month selector ("Bangladesh Bank has not published its next Treasury Bond auction dates. This page updates as soon as it does."). It shows only when the updater (v6) has read the calendar and found nothing ahead (`calendar.awaitingNext: true`) and no listed date is still to come. The updater keeps the last month with auctions when nothing newer is published. Preview `auction-calendar-page-v6` shows that state (23 Dec 2026).
+
+Also in v6: WhatsApp green is `#15803d` (site standard), and the JSON holds Bangladesh Bank data as of 23 Dec 2026. Run the updater after deploying.

@@ -45,7 +45,6 @@ export const abs = (path, origin) => (/^https?:\/\//.test(path) ? path : origin.
 
 export function pageInfo(content, site) {
   const seo = content.seo || {};
-  console.log(47, seo.image)
   const meta = content.meta || {};
   const path = seo.path || meta.path || "/";
   const names = (content.header && content.header.breadcrumb) || [];

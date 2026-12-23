@@ -1,4 +1,3 @@
-'use client'
 import { useState } from "react";
 import defaultData from "./yield-curve.json";
 
@@ -20,10 +19,26 @@ const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "
 const label = (iso) => `${Number(iso.slice(8))} ${MONTHS[Number(iso.slice(5, 7)) - 1]}`;
 const pretty = (iso) => `${Number(iso.slice(8))} ${MONTHS[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}`;
 
+/** Axis range from the data, so a high or low yield can never fall off the chart (the 20-Year point was cut off
+ *  when the range was fixed at 8% to 10%). Whole-percent ticks; headroom above the highest point for its label. */
+function axis(values) {
+  const lo = Math.floor(Math.min(...values) - 0.15);
+  let hi = Math.ceil(Math.max(...values) + 0.45);
+  const step = hi - lo > 6 ? 2 : 1;
+  hi = lo + Math.ceil(Math.max(hi - lo, 2) / step) * step;
+  const ticks = [];
+  for (let g = lo; g <= hi; g += step) ticks.push(g);
+  return { lo, hi, ticks };
+}
+
 function Chart({ size, kind, tenor, data }) {
   const { W, H, L, R, T, B, fs } = size;
-  const lo = 8, hi = kind === "all" ? 10 : 11.5;
-  const ticks = kind === "all" ? [8, 9, 10] : [8, 9, 10, 11];
+  const pool = kind === "all"
+    ? [...data.curve.map((p) => p.yield), ...TENORS.map((t) => data.standard[t])]
+    : data.monthly.map((m) => m[`y${tenor}`]).concat(data.standard[tenor]);
+  const { lo, hi, ticks } = axis(pool.filter((v) => typeof v === "number"));
+  // keep a label inside the chart edges (the last tenor sits at the right edge)
+  const keep = (x, text) => { const h = String(text).length * fs * 0.32 + 2; return Math.min(Math.max(x, h), W - h); };
   const y = (v) => H - B - ((v - lo) / (hi - lo)) * (H - B - T);
   const grid = ticks.map((g) => (
     <g key={g}>
@@ -41,8 +56,8 @@ function Chart({ size, kind, tenor, data }) {
         {TENORS.map((t) => (
           <g key={t}>
             <circle cx={x(t)} cy={y(data.standard[t])} r="5" fill={NAVY} />
-            <text x={x(t)} y={y(data.standard[t]) - 11} textAnchor="middle" fontSize={fs} fontWeight="600" fill="#111827">{data.standard[t].toFixed(2)}%</text>
-            <text x={x(t)} y={H - B + fs + 8} textAnchor="middle" fontSize={fs} fontWeight="600" fill="#4b5563">{t}-Year</text>
+            <text x={keep(x(t), data.standard[t].toFixed(2) + "%")} y={y(data.standard[t]) - 11} textAnchor="middle" fontSize={fs} fontWeight="600" fill="#111827">{data.standard[t].toFixed(2)}%</text>
+            <text x={keep(x(t), t + "-Year")} y={H - B + fs + 8} textAnchor="middle" fontSize={fs} fontWeight="600" fill="#4b5563">{t}-Year</text>
           </g>
         ))}
         <text x={(L + W - R) / 2} y={H - 2} textAnchor="middle" fontSize={fs - 1} fill="#6b7280">Years remaining until the bond matures</text>
@@ -60,9 +75,9 @@ function Chart({ size, kind, tenor, data }) {
         {pts.map((p, i) => (
           <g key={p.d}>
             <circle cx={x(i)} cy={y(p.v)} r={i === n - 1 ? 5 : 3.5} fill={NAVY} />
-            {show.has(i) && <text x={x(i)} y={y(p.v) - 10} textAnchor="middle" fontSize={fs} fontWeight="600" fill="#111827">{p.v.toFixed(2)}%</text>}
+            {show.has(i) && <text x={keep(x(i), p.v.toFixed(2) + "%")} y={y(p.v) - 10} textAnchor="middle" fontSize={fs} fontWeight="600" fill="#111827">{p.v.toFixed(2)}%</text>}
             {(!size.compact || i % 2 === 0 || i === n - 1) && (
-              <text x={x(i)} y={H - B + fs + 8} textAnchor="middle" fontSize={fs} fontWeight="600" fill="#4b5563">{label(p.d)}</text>
+              <text x={keep(x(i), label(p.d))} y={H - B + fs + 8} textAnchor="middle" fontSize={fs} fontWeight="600" fill="#4b5563">{label(p.d)}</text>
             )}
           </g>
         ))}

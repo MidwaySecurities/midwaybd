@@ -26,7 +26,7 @@
   "calendar": {
     "title": "Auction Calendar",
     "unit": "Amounts in ৳ Crore",
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "tenors": [
       "2-Year",
       "5-Year",
@@ -87,7 +87,8 @@
       "coupon": "coupon",
       "specialHelp": "Bangladesh Bank announced this auction outside its calendar. The auction date and apply-by time are in the notice.",
       "readNotice": "Read the Notice",
-      "askWhatsapp": "Ask Us on WhatsApp"
+      "askWhatsapp": "Ask Us on WhatsApp",
+      "awaiting": "Bangladesh Bank has not published its next Treasury Bond auction dates. This page updates as soon as it does."
     },
     "totalLabel": "Total Amount",
     "howToApply": {
@@ -99,7 +100,8 @@
       ],
       "note": "Charges are shared when you contact us on WhatsApp."
     },
-    "specials": []
+    "specials": [],
+    "awaitingNext": true
   },
   "lastResults": {
     "title": "Last Auction Results",
@@ -113,24 +115,6 @@
       "Cut-off Yield"
     ],
     "rows": [
-      {
-        "tenor": "15-Year",
-        "yearsLeft": "16.09",
-        "auctionDate": "24 Nov",
-        "issueDate": "28 Dec 2022",
-        "reissue": true,
-        "coupon": "8.95%",
-        "cutoff": "9.57%"
-      },
-      {
-        "tenor": "20-Year",
-        "yearsLeft": "18.75",
-        "auctionDate": "24 Nov",
-        "issueDate": "27 Aug 2025",
-        "reissue": true,
-        "coupon": "10.30%",
-        "cutoff": "9.60%"
-      },
       {
         "tenor": "2-Year",
         "yearsLeft": "1.78",
@@ -157,6 +141,24 @@
         "reissue": true,
         "coupon": "7.98%",
         "cutoff": "9.51%"
+      },
+      {
+        "tenor": "15-Year",
+        "yearsLeft": "15.27",
+        "auctionDate": "22 Dec",
+        "issueDate": "30 Mar 2022",
+        "reissue": true,
+        "coupon": "7.75%",
+        "cutoff": "9.53%"
+      },
+      {
+        "tenor": "20-Year",
+        "yearsLeft": "18.68",
+        "auctionDate": "22 Dec",
+        "issueDate": "27 Aug 2025",
+        "reissue": true,
+        "coupon": "10.30%",
+        "cutoff": "9.53%"
       }
     ],
     "reissueTag": "Reissue",
@@ -209,27 +211,27 @@
       },
       {
         "tenor": "91 Days",
-        "auctionDate": "27 Dec 2026",
+        "auctionDate": "20 Dec 2026",
         "issueDate": "21 Dec 2026",
         "cutoff": "9.01%",
-        "auctionIso": "2026-11-22",
-        "issueIso": "2026-11-23"
+        "auctionIso": "2026-12-20",
+        "issueIso": "2026-12-21"
       },
       {
         "tenor": "182 Days",
-        "auctionDate": "27 Dec 2026",
+        "auctionDate": "20 Dec 2026",
         "issueDate": "21 Dec 2026",
         "cutoff": "9.03%",
-        "auctionIso": "2026-11-22",
-        "issueIso": "2026-11-23"
+        "auctionIso": "2026-12-20",
+        "issueIso": "2026-12-21"
       },
       {
         "tenor": "364 Days",
-        "auctionDate": "27 Dec 2026",
+        "auctionDate": "20 Dec 2026",
         "issueDate": "21 Dec 2026",
         "cutoff": "9.10%",
-        "auctionIso": "2026-11-22",
-        "issueIso": "2026-11-23"
+        "auctionIso": "2026-12-20",
+        "issueIso": "2026-12-21"
       }
     ]
   },
@@ -302,9 +304,9 @@
     "type": "page",
     "path": "/treasury-bond-center/auction-calendar",
     "title": "Treasury Bond Auction Calendar | Midway Securities Ltd.",
-    "description": "Treasury Bond auction dates and amounts for this month and the next, latest cut-off yields and how to apply through Midway Securities Ltd.!!",
+    "description": "Treasury Bond auction dates and amounts for this month and the next, latest cut-off yields and how to apply through Midway Securities Ltd.",
     "datePublished": "2026-10-07",
-    "dateModified": "2026-11-30",
+    "dateModified": "2026-12-23",
     "section": "Government Bonds",
     "image": "/og/auction-calendar.png",
     "breadcrumb": [

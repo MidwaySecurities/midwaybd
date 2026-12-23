@@ -41,7 +41,7 @@ export const MESSAGES = {
       "text": "I have a question about planning for dividend income."
     },
     "faq": {
-      "path": "/faq",
+      "path": "/frequently-asked-question",
       "text": "I have a question that I could not find in the FAQ."
     },
     "government-bonds": {

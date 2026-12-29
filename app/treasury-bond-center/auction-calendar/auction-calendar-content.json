@@ -26,7 +26,7 @@
   "calendar": {
     "title": "Auction Calendar",
     "unit": "Amounts in ৳ Crore",
-    "asOf": "2026-12-28",
+    "asOf": "2026-12-29",
     "tenors": [
       "2-Year",
       "5-Year",
@@ -211,27 +211,27 @@
       },
       {
         "tenor": "91 Days",
-        "auctionDate": "20 Dec 2026",
-        "issueDate": "21 Dec 2026",
-        "cutoff": "9.01%",
-        "auctionIso": "2026-12-20",
-        "issueIso": "2026-12-21"
+        "auctionDate": "27 Dec 2026",
+        "issueDate": "28 Dec 2026",
+        "cutoff": "8.96%",
+        "auctionIso": "2026-12-27",
+        "issueIso": "2026-12-28"
       },
       {
         "tenor": "182 Days",
-        "auctionDate": "20 Dec 2026",
-        "issueDate": "21 Dec 2026",
-        "cutoff": "9.03%",
-        "auctionIso": "2026-12-20",
-        "issueIso": "2026-12-21"
+        "auctionDate": "27 Dec 2026",
+        "issueDate": "28 Dec 2026",
+        "cutoff": "8.92%",
+        "auctionIso": "2026-12-27",
+        "issueIso": "2026-12-28"
       },
       {
         "tenor": "364 Days",
-        "auctionDate": "20 Dec 2026",
-        "issueDate": "21 Dec 2026",
-        "cutoff": "9.10%",
-        "auctionIso": "2026-12-20",
-        "issueIso": "2026-12-21"
+        "auctionDate": "27 Dec 2026",
+        "issueDate": "28 Dec 2026",
+        "cutoff": "8.90%",
+        "auctionIso": "2026-12-27",
+        "issueIso": "2026-12-28"
       }
     ]
   },
@@ -306,7 +306,7 @@
     "title": "Treasury Bond Auction Calendar | Midway Securities Ltd.",
     "description": "Treasury Bond auction dates and amounts for this month and the next, latest cut-off yields and how to apply through Midway Securities Ltd.",
     "datePublished": "2026-10-07",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-29",
     "section": "Government Bonds",
     "image": "/og/auction-calendar.png",
     "breadcrumb": [

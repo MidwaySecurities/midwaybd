@@ -10,8 +10,8 @@ const FirstApproachModal = () => {
     const { os } = useDeviceDetect()
     return (
         <>
-            <div className={`backdrop-blur-sm csr112 p-8 z-[5000000] ${isModalOpen ? '' : 'hidden'}`}>
-                <div className = "w-full flex items-center lg:container lg:mx-auto lg:px-2">
+            <div className={`backdrop-blur-sm csr112 p-8 z-[5000000] lg:container lg:mx-auto ${isModalOpen ? '' : 'hidden'}`}>
+                <div className = "w-full flex items-center lg:container lg:mx-auto">
                     <Image src={Logo} alt="" className="csr115 p-2 py-3" />
                     <div className="csr114 text-[14px] leading-4">Now trade from anywhere.</div>
                     <div className="csr116 bg-secondary_color">

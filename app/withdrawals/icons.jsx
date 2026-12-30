@@ -1,5 +1,5 @@
 /**
- * Dependency-free inline-SVG icons for the Pricing page.
+ * Dependency-free inline-SVG icons for the Switching Brokers page.
  * Swap for @tabler/icons-react or lucide-react if you prefer; keep the
  * `className` prop shape.
  */
@@ -23,6 +23,14 @@ const paths = {
     <>
       <circle cx="12" cy="12" r="9" />
       <polyline points="12 7 12 12 15 14" />
+    </>
+  ),
+  calendar: (
+    <>
+      <rect x="4" y="5" width="16" height="15" rx="2" />
+      <line x1="4" y1="10" x2="20" y2="10" />
+      <line x1="9" y1="3" x2="9" y2="7" />
+      <line x1="15" y1="3" x2="15" y2="7" />
     </>
   ),
   shield: (
@@ -80,29 +88,6 @@ const paths = {
     <>
       <path d="M3 21l1.65-3.8A9 9 0 1 1 8 19.4Z" />
       <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
-    </>
-  ),
-  gift: (
-    <>
-      <rect x="3" y="8" width="18" height="4" rx="1" />
-      <path d="M12 8v13" />
-      <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" />
-      <path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5" />
-    </>
-  ),
-  grid: (
-    <>
-      <rect x="3" y="3" width="7" height="7" rx="1" />
-      <rect x="14" y="3" width="7" height="7" rx="1" />
-      <rect x="3" y="14" width="7" height="7" rx="1" />
-      <rect x="14" y="14" width="7" height="7" rx="1" />
-    </>
-  ),
-  percent: (
-    <>
-      <line x1="19" y1="5" x2="5" y2="19" />
-      <circle cx="7" cy="7" r="2" />
-      <circle cx="17" cy="17" r="2" />
     </>
   ),
   chevron: <polyline points="6 9 12 15 18 9" />,

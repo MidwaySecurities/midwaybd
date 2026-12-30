@@ -40,12 +40,14 @@
     "whatsapp": "https://wa.me/8801874444816?text=Hello%20Midway%2C%20I%20need%20help%20with%20a%20withdrawal",
     "deposits": "/deposit",
     "pricing": "/pricing",
-    "phone": "tel:01776106410"
+    "phone": "tel:01776106410",
+    "calculator": "/withdrawal-date-calculator",
+    "faq": "/frequently-asked-question"
   },
   "hero": {
     "eyebrow": "Withdraw Funds · টাকা উত্তোলন",
-    "headline": "Withdraw Your Matured Funds to Your Own Bank Account",
-    "subhead": "Request before 12 PM on a working day. Your request is processed automatically the same day, and the money reaches your bank by the end of business the next working day. Free of charge.",
+    "headline": "Withdraw Your Money to Your Own Bank Account",
+    "subhead": "Free, automated and no branch visit. Request by 1:50 PM on a working day.",
     "primaryCta": {
       "label": "Request a Withdrawal",
       "href": "#request"
@@ -54,7 +56,7 @@
       "label": "Ask on WhatsApp"
     },
     "badges": [
-      "Free Withdrawals",
+      "Free",
       "Automated",
       "No Branch Visit"
     ]
@@ -90,30 +92,14 @@
     "body": "“End of business” (EOD) means the time banks close their books for the day. Money sent to you that day appears in your account by then, not at a fixed hour such as 12 PM or 2 PM. If you are waiting for a withdrawal, please check your bank balance after the bank closes before you contact us.",
     "example": "Example: You place a request at 11:30 AM on Sunday. We process it on Sunday, and the money reaches your bank by the end of business on Monday."
   },
-  "steps": {
-    "title": "How a Withdrawal Works",
-    "items": [
-      {
-        "title": "Funds Mature",
-        "body": "Sale proceeds become available (matured) in your BO account on the day your shares settle."
-      },
-      {
-        "title": "Place Your Request",
-        "body": "Use one of the forms above before 12 PM on a working day. Requests placed later are processed on the next working day."
-      },
-      {
-        "title": "Automatic Processing",
-        "body": "The system processes your request. There is no manual approval step and nothing more to do."
-      },
-      {
-        "title": "Money in Your Bank",
-        "body": "The money is sent to your registered bank account by BEFTN and arrives by the end of business the next working day."
-      }
-    ]
+  "calc": {
+    "title": "Sold shares recently?",
+    "body": "Sale money can be withdrawn once the trade settles. Check the date it can reach your bank.",
+    "cta": "Check My Withdrawal Date"
   },
   "request": {
     "title": "Request a Withdrawal",
-    "intro": "Choose the way that matches you. Your money is always sent to the bank account registered with your BO account.",
+    "intro": "Money is always sent to the bank account registered with your BO Account. Choose one way:All fields are required unless marked optional.",
     "portal": {
       "title": "I Have a Portal Account",
       "badge": "Fastest",
@@ -123,19 +109,19 @@
           "label": "Client Code",
           "placeholder": "e.g. M00000",
           "type": "text",
-          "name":"client_code"
+          "name": "client_code"
         },
         {
           "label": "Portal Password",
           "placeholder": "Your portal password",
           "type": "password",
-          "name":"password"
+          "name": "password"
         },
         {
           "label": "Withdrawal Amount (৳)",
           "placeholder": "e.g. 10000",
           "type": "number",
-          "name":"amount"
+          "name": "amount"
         }
       ],
       "submit": "Submit Withdrawal",
@@ -150,38 +136,38 @@
           "label": "Full Name / নাম *",
           "placeholder": "Your full name",
           "type": "text",
-          "name":"name"
+          "name": "name"
         },
         {
           "label": "Client Code / ক্লায়েন্ট কোড *",
           "placeholder": "e.g. M00000",
           "type": "text",
-          "name":"client_code"
+          "name": "client_code"
         },
         {
           "label": "Amount / টাকা (৳) *",
           "placeholder": "e.g. 10000",
           "type": "number",
-          "name":"amount"
+          "name": "amount"
         },
         {
           "label": "Phone / ফোন নম্বর *",
           "placeholder": "+880 17XXXXXXXX",
           "type": "tel",
-          "name":"phone"
+          "name": "phone"
         },
         {
           "label": "Email / ই-মেইল",
           "placeholder": "your@email.com",
           "type": "email",
           "wide": true,
-          "name":"email"
+          "name": "email"
         },
         {
           "label": "Your Signature",
           "type": "file",
           "wide": true,
-          "name":"signature"
+          "name": "signature"
         },
         {
           "label": "Comment (Optional)",
@@ -223,51 +209,85 @@
       "The account must always be in your own name."
     ]
   },
+  "steps": {
+    "title": "How It Works",
+    "items": [
+      {
+        "title": "Your money is ready",
+        "body": "After a share sale, the money can be withdrawn once the trade settles.",
+        "link": {
+          "label": "Find your date",
+          "hrefKey": "calculator"
+        }
+      },
+      {
+        "title": "You place a request",
+        "body": "Use one of the two ways above by {cutoff} on a working day. Later requests go the next working day."
+      },
+      {
+        "title": "Money reaches your bank",
+        "body": "The money goes by RTGS or BEFTN, depending on the amount (see below)."
+      }
+    ]
+  },
+  "speed": {
+    "title": "How Fast Does It Arrive?",
+    "rows": [
+      {
+        "label": "{rtgsFrom} or more",
+        "method": "RTGS",
+        "body": "Bangladesh Bank’s real-time system. Sent automatically and reaches your bank the same working day."
+      },
+      {
+        "label": "Below {rtgsFrom}",
+        "method": "BEFTN",
+        "body": "Arrives by the end of the next working day. Check your balance after the bank closes."
+      }
+    ]
+  },
   "faq": {
     "title": "Withdrawal Questions",
+    "visible": 4,
     "items": [
       {
         "q": "When can I withdraw my money?",
-        "a": "Once your funds are matured. After you sell shares, the money becomes available (matured) in your BO account on the day your shares settle."
+        "a": [
+          "Once your funds are matured. After you sell shares, that is when the trade settles. To see your own date, use the [Withdrawal Date Calculator](calculator)."
+        ]
       },
       {
         "q": "How long does a withdrawal take?",
-        "a": "Place your request before 12 PM on a working day. It is processed the same day, and the money reaches your bank account by the end of business the next working day. Requests placed after 12 PM are processed on the next working day."
+        "a": [
+          "Withdrawals of {rtgsFrom} or more are sent automatically by RTGS and reach your bank the same working day. Withdrawals below {rtgsFrom} go by BEFTN and arrive by the end of the next working day.",
+          "Place your request by {cutoff} on a working day. Requests placed later are processed on the next working day."
+        ]
       },
       {
-        "q": "What does end of business mean?",
-        "a": "It is the time banks close their books for the day. Your money arrives in your account by then, not at a fixed hour. Please check your balance after the bank closes."
+        "q": "Is there a fee or a limit?",
+        "a": [
+          "Midway does not charge any withdrawal fee, and Midway does not set a withdrawal limit."
+        ]
       },
       {
         "q": "What if my money is late?",
-        "a": "First check your bank balance after the bank closes, because money arrives by the end of business on the next working day. Delays can come from the banking network, which is outside Midway’s control. If the bank details on file are wrong, the transfer can fail, so check them in the Midway Portal, where you can also see the status of every request."
-      },
-      {
-        "q": "Is there a withdrawal limit?",
-        "a": "No. There are no limits on standard withdrawals. The RTGS pilot has a minimum of ৳1,00,000."
-      },
-      {
-        "q": "Is there a fee?",
-        "a": "No. Withdrawals from Midway are free."
+        "a": [
+          "First check your bank balance after the bank closes, because BEFTN money arrives by the end of business on the next working day. Delays can come from the banking network, which is outside Midway’s control.",
+          "If the bank details on file are wrong, the transfer can fail. Check them in the Midway Portal, where you can also see the status of every request."
+        ]
       },
       {
         "q": "Which bank account is used?",
-        "a": "The registered bank account you used to open your BO account. You can change it in the Midway Portal, but it must always be your own bank account."
-      },
-      {
-        "q": "Do I need to approve or follow up on my request?",
-        "a": "No. Withdrawals are fully automated. Once you place a request, nothing more is needed."
+        "a": [
+          "The registered bank account you used to open your BO Account. You can change it in the Midway Portal, but it must always be in your own name."
+        ]
       },
       {
         "q": "Can I withdraw without a Portal account?",
-        "a": "Yes. Use the manual form on this page and we will process it manually."
-      },
-      {
-        "q": "What is the RTGS pilot?",
-        "a": "A test program for larger withdrawals. RTGS is Bangladesh Bank’s real-time system, and during banking hours the money reaches your bank account in up to 10 minutes. The minimum is ৳1,00,000."
+        "a": [
+          "Yes. Use the manual form on this page. A team member processes it, so it is not automatic."
+        ]
       }
-    ],
-    "visible": 4
+    ]
   },
   "finalCta": {
     "title": "Need Help With a Withdrawal?",
@@ -296,5 +316,10 @@
       }
     ]
   },
-  "disclaimer": "Processing and arrival times depend on banking days and hours and on the receiving bank. Midway is not responsible for delays caused by the banking network or by incorrect bank details."
+  "disclaimer": "Processing and arrival times depend on banking days and hours and on the receiving bank. Midway is not responsible for delays caused by the banking network or by incorrect bank details.",
+  "values": {
+    "cutoff": "1:50 PM",
+    "rtgsFrom": "Tk 1,00,000",
+    "_note": "Single place for the request cut-off and the RTGS threshold on this page; both must equal shared/withdrawal-rules.json (a test checks it). The cut-off can change when DSE changes its hours (for example Ramadan): update the shared file first."
+  }
 }

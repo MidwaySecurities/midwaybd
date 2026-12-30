@@ -18,6 +18,9 @@ import axios from "axios";
 const PRIMARY = "#004990";
 const card = "rounded-lg border border-[#e5e7e5] bg-white";
 const input = "mt-1 w-full rounded-lg border border-[#c9cdc9] bg-white px-3 py-3 text-[14px] text-[#111827]";
+const fill = (s, v) => String(s).replace(/\{(\w+)\}/g, (m, k) => (v && v[k] !== undefined ? v[k] : m));
+
+const ring = "focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[#004990]";
 
 // Fields that are allowed to stay empty
 // (any textarea, or a field named like comment / remarks / note / message)
@@ -228,7 +231,7 @@ function Method({ m, cols, type }) {
       showError(
         "Something went wrong",
         error?.response?.data?.message ||
-          "Could not submit your withdrawal request. Please check your connection and try again."
+        "Could not submit your withdrawal request. Please check your connection and try again."
       );
     } finally {
       setSubmitting(false);
@@ -288,10 +291,11 @@ function Method({ m, cols, type }) {
 
 
 export default function WithdrawPage({ content = defaultContent }) {
-  const { links, hero, keyFacts, eod, steps, request, rtgs, account, faq, finalCta, related, disclaimer } = content;
+  const { links, values, breadcrumb, hero, calc, request, steps, speed, faq, finalCta, related, disclaimer, keyFacts, eod, rtgs, account } = content;
   const graph = buildGraph(content, site);
+  const v = (s) => fill(s, values);
   return (
-    <div className="mx-auto max-w-5xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
+    <div className="mx-auto max-w-5xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-4">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(graph) }} />
 
       <header className="border-b border-[#e5e7e5] bg-white px-4 pb-6 pt-6 md:px-10 md:pb-10 md:pt-10">
@@ -299,8 +303,20 @@ export default function WithdrawPage({ content = defaultContent }) {
         <h1 className="mt-2 max-w-2xl text-[26px] font-semibold leading-tight md:text-5xl md:leading-tight">{hero.headline}</h1>
         <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-[#4b5563] md:text-lg">{hero.subhead}</p>
         <ul className="mt-5 flex flex-wrap gap-2">{hero.badges.map((b) => <li key={b} className="rounded-full bg-[#e8f0f8] px-3 py-1 text-[11px] font-semibold text-[#004990]">{b}</li>)}</ul>
+        <a href={hero.primaryCta.href} className={"mt-5 inline-flex min-h-12 items-center justify-center rounded-lg bg-[#004990] px-6 text-base font-semibold text-white " + ring}>{hero.primaryCta.label}</a>
       </header>
-
+      <section className="px-4 pt-5 md:px-10 md:pt-8">
+        <div className="flex flex-col gap-3 rounded-lg border border-[#c9d9ea] bg-[#e8f0f8] p-4 md:flex-row md:items-center md:justify-between md:p-5">
+          <div className="flex gap-3">
+            <Icon name="calendar" className="mt-0.5 h-6 w-6 shrink-0 text-[#004990]" />
+            <div>
+              <h2 className="text-lg font-semibold">{calc.title}</h2>
+              <p className="mt-0.5 text-base text-[#374151]">{calc.body}</p>
+            </div>
+          </div>
+          <a href={links.calculator} className={"inline-flex min-h-12 shrink-0 items-center justify-center rounded-lg border-2 border-[#004990] bg-white px-5 text-base font-semibold text-[#004990] " + ring}>{calc.cta}</a>
+        </div>
+      </section>
       <section id="request" aria-labelledby="req" className="px-4 py-6 md:px-10 md:py-8">
         <h2 id="req" className="text-xl font-semibold md:text-2xl">{request.title}</h2>
         <p className="mt-1 text-[14px] text-[#4b5563]">{request.intro}</p>
@@ -310,64 +326,32 @@ export default function WithdrawPage({ content = defaultContent }) {
         </div>
       </section>
 
-      <section aria-label="Key facts" className="px-4 py-5 md:px-10 md:py-8">
-        <ul className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
-          {keyFacts.map((f) => (
-            <li key={f.label} className="rounded-lg border border-[#e5e7e5] border-t-[3px] border-t-[#004990] bg-white p-3.5 md:p-4">
-              <Icon name={f.icon} className="h-5 w-5 text-[#004990]" />
-              <p className="mt-2 text-[10px] font-semibold uppercase tracking-wide text-[#6b7280]">{f.label}</p>
-              <p className="text-[15px] font-semibold leading-snug md:text-base">{f.value}</p>
-              <p className="mt-0.5 text-[11px] text-[#4b5563]">{f.sub}</p>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <details className="group mx-4 rounded-lg border border-[#fad870] bg-[#fdf6e3] md:mx-10">
-        <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-4 md:px-6 [&::-webkit-details-marker]:hidden">
-          <span className="flex items-center gap-2 text-[16px] font-semibold text-[#8a6a0f]"><Icon name="clock" className="h-5 w-5" />{eod.title}</span>
-          <Icon name="chevron" className="h-4 w-4 shrink-0 text-[#8a6a0f] transition-transform group-open:rotate-180" />
-        </summary>
-        <div className="px-4 pb-4 md:px-6 md:pb-6">
-          <p className="text-[14px] leading-relaxed text-[#374151]">{eod.body}</p>
-          <p className="mt-2 text-[13px] font-semibold text-[#374151]">{eod.example}</p>
-        </div>
-      </details>
-
-      <section aria-labelledby="steps" className="mb-5 border-y border-[#e5e7e5] bg-white px-4 py-6 md:px-10 md:py-10">
-        <h2 id="steps" className="text-xl font-semibold md:text-2xl">{steps.title}</h2>
-        <ol className="mt-4 grid gap-3 md:grid-cols-4 md:gap-4">
+      {/* How It Works */}
+      <section className="border-y border-[#e5e7e5] bg-white px-4 py-6 md:px-10 md:py-10">
+        <h2 className="text-2xl font-semibold">{steps.title}</h2>
+        <ol className="mt-4 grid gap-4 md:grid-cols-3">
           {steps.items.map((s, i) => (
-            <li key={s.title} className="flex gap-3 md:flex-col">
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#004990] text-sm font-semibold text-[#fad870]">{i + 1}</span>
-              <div><h3 className="text-[15px] font-semibold">{s.title}</h3><p className="mt-0.5 text-[13px] leading-relaxed text-[#4b5563]">{s.body}</p></div>
+            <li key={s.title} className="flex gap-3">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#004990] text-base font-semibold text-[#fad870]">{i + 1}</span>
+              <div>
+                <h3 className="text-base font-semibold">{s.title}</h3>
+                <p className="mt-0.5 text-base leading-relaxed text-[#4b5563]">{v(s.body)}{s.link && <> <a href={links[s.link.hrefKey]} className={"font-semibold text-[#004990] underline underline-offset-2 " + ring}>{s.link.label}</a>.</>}</p>
+              </div>
             </li>
           ))}
         </ol>
       </section>
-
-      <section aria-labelledby="rtgs" className="mx-4 rounded-lg border border-[#e5e7e5] border-l-[4px] border-l-[#fad870] bg-white p-4 md:mx-10 md:p-6">
-        <span className="rounded bg-[#fdf6e3] px-2 py-[3px] text-[10px] font-semibold text-[#8a6a0f]">{rtgs.badge}</span>
-        <h2 id="rtgs" className="mt-2 text-[18px] font-semibold md:text-xl">{rtgs.title}</h2>
-        <p className="mt-1 max-w-2xl text-[14px] leading-relaxed text-[#4b5563]">{rtgs.body}</p>
-        <ul className="mt-3 grid grid-cols-3 gap-2 md:max-w-xl">
-          {rtgs.facts.map((f) => (
-            <li key={f.label} className="rounded-lg bg-[#e8f0f8] p-3">
-              <p className="text-[10px] font-semibold uppercase tracking-wide text-[#6b7280]">{f.label}</p>
-              <p className="text-[14px] font-semibold text-[#004990]">{f.value}</p>
+      {/* speed */}
+      <section className="px-4 py-6 md:px-10 md:py-10">
+        <h2 className="text-2xl font-semibold">{speed.title}</h2>
+        <ul className="mt-4 grid gap-3 md:max-w-3xl md:grid-cols-2">
+          {speed.rows.map((r) => (
+            <li key={r.method} className="rounded-lg border border-[#e5e7e5] bg-white p-4">
+              <p className="flex items-center justify-between gap-3"><span className="text-base font-semibold">{v(r.label)}</span><span className="rounded bg-[#e8f0f8] px-2 py-0.5 text-sm font-semibold text-[#004990]">{r.method}</span></p>
+              <p className="mt-1 text-base text-[#4b5563]">{r.body}</p>
             </li>
           ))}
         </ul>
-        <p className="mt-3 text-[13px] font-semibold text-[#8a6a0f]">{rtgs.how}</p>
-        <p className="mt-1 text-[12px] text-[#6b7280]">{rtgs.note}</p>
-      </section>
-
-      <section className="px-4 py-6 md:px-10 md:py-10">
-        <div className="rounded-lg bg-[#004990] p-5 text-white">
-          <Icon name="bank" className="h-6 w-6 text-[#fad870]" />
-          <h2 className="mt-2 text-lg font-semibold">{account.title}</h2>
-          <ul className="mt-2 space-y-2">{account.items.map((t) => <li key={t} className="flex gap-2.5 text-[14px] text-[#dbe7f3]"><Icon name="check" className="mt-0.5 h-4 w-4 shrink-0 text-[#fad870]" />{t}</li>)}</ul>
-        </div>
       </section>
 
       <section aria-labelledby="faq" className="border-t border-[#e5e7e5] bg-white px-4 py-6 md:px-10 md:py-10">
@@ -403,10 +387,10 @@ export default function WithdrawPage({ content = defaultContent }) {
         </div>
       </section>
 
-      <nav aria-label={related.title} className="px-4 pb-2 text-[14px] font-semibold text-[#0b78bd] md:px-10">
-        {related.items.map((r, i) => <span key={r.href}>{i > 0 && " · "}<a href={r.href}>{r.label}</a></span>)}
+      <nav aria-label={related.title} className="flex flex-wrap items-center gap-x-4 px-4 pb-2 text-base font-semibold text-[#004990] md:px-10">
+        {related.items.map((r) => <a key={r.href} href={r.href} className={"inline-block py-2 underline-offset-2 hover:underline " + ring}>{r.label}</a>)}
       </nav>
-      <p className="mx-4 mb-6 mt-3 rounded-lg border border-dashed border-[#c9cdc9] p-3 text-[11px] leading-relaxed text-[#6b7280] md:mx-10">{disclaimer}</p>
+      <p className="mx-4 mb-6 mt-3 text-sm leading-relaxed text-[#4b5563] md:mx-10">{disclaimer}</p>
 
       <div className="fixed inset-x-0 bottom-0 z-20 flex gap-2 border-t border-[#e5e7e5] bg-white p-3 md:hidden">
         <a href="#request" className="flex-1 rounded-lg bg-[#004990] px-4 py-3 text-center text-[14px] font-semibold text-white">Request a Withdrawal</a>

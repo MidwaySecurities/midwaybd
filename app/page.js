@@ -20,7 +20,7 @@ export async function generateMetadata() {
   const title =
     "Midway Securities | Online Stock Trading Platform in Bangladesh";
   const description =
-    "Trade online with Midway Securities — a DSE & CSE registered brokerage offering Real-time market trading, advanced charting, QuickTrade Pro mobile trading, and secure online account opening in Bangladesh.";
+    "Trade online with Midway Securities — a DSE registered brokerage offering Real-time market trading, advanced charting, QuickTrade Pro mobile trading, and secure online account opening in Bangladesh.";
 
   return {
     title,
@@ -28,7 +28,6 @@ export async function generateMetadata() {
     keywords: [
       "Midway Securities",
       "DSE trading",
-      "CSE trading",
       "Bangladesh stock market",
       "online share trading Bangladesh",
       "QuickTrade Pro",
@@ -129,7 +128,7 @@ export default async function Home() {
         image:
           "https://www.midwaybd.com/uploads/6/0/4/6/60462737/quicktrade-pro-website-1-png-transparent-compressed_orig.png",
         description:
-          "DSE & CSE registered brokerage offering online stock trading, Real-time market trading, and account opening in Bangladesh.",
+          "DSE registered brokerage offering online stock trading, Real-time market trading, and account opening in Bangladesh.",
         areaServed: "BD",
       },
       {

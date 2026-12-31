@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: 'Which brokers are eligible?',
-    a: "Any BO account held at a DSE & CSE registered brokerage is eligible for transfer.",
+    a: "Any BO account held at a DSE registered brokerage is eligible for transfer.",
   },
   {
     q: 'How long does the transfer take?',

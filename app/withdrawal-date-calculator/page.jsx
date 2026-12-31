@@ -118,7 +118,7 @@ export default function WithdrawalDateCalculator({ content = defaultContent, rul
   const graph = buildGraph(content, site);
 
   return (
-    <div lang={lang} style={bn ? { fontFamily: '"Noto Sans Bengali","Segoe UI",system-ui,sans-serif' } : undefined} className={"mx-auto max-w-7xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0 " + (bn ? "[&_.leading-relaxed]:leading-[1.85]" : "")}>
+    <div lang={lang} style={bn ? { fontFamily: '"Noto Sans Bengali","Segoe UI",system-ui,sans-serif' } : undefined} className={"mx-auto max-w-7xl lg:container px-8 bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0 " + (bn ? "[&_.leading-relaxed]:leading-[1.85]" : "")}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(graph) }} />
 
       <header className="border-b border-[#e5e7e5] bg-white px-4 pb-6 pt-5 md:px-10 md:pb-10 md:pt-8">

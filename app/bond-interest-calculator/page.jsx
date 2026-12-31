@@ -66,7 +66,7 @@ export default function BondInterestCalculator({ content = defaultContent }) {
   ];
 
   return (
-    <div className="mx-auto max-w-7xl lg:container bg-[#f7f8f7] pb-6 text-[#111827]">
+    <div className="mx-auto max-w-7xl lg:container px-8 bg-[#f7f8f7] pb-6 text-[#111827]">
       <section className="border-b border-[#e5e7e5] bg-white px-4 pb-6 pt-5 md:px-10 md:pb-10 md:pt-8">
         {/* <nav aria-label="Breadcrumb" className="text-[12px] text-[#6b7280]">
           {header.breadcrumb.map((b, i) => (

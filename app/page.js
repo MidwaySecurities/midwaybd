@@ -1,14 +1,11 @@
 import Image from "next/image";
 import HeroSection from "./components/Home/hero-section";
 import AccountOpenningSteps from "./components/Home/account-openning-step";
-import Platform from "./components/Home/platform";
 import Link from "next/link";
 import Whatsapp from "./components/whatsapp-button";
 import Regulators from "./components/Home/Regulators";
-import FirstApproachModal from "./components/firstApproachModal";
 import IndexGraph from "./components/Home/index-graph";
 import Tickers from "./components/tickers";
-import { getABlog } from "@/lib/actions/blog/getABlog";
 import TabsSection from "./components/TabSection";
 import DownloadAppbutton from "./components/DownloadAppbutton";
 import TradingPlatforms from "./components/TradingPlatforms";

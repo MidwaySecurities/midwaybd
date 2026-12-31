@@ -72,16 +72,13 @@ function HeroCarouselDesktop() {
         <div className="slider-container">
             <Slider {...settings}>
                 <div>
-                    <SliderTitle title={``} />
                     <Image className="w-full" src={mobile_app1} width={320} alt='QuickTrade Pro 1' />
                 </div>
 
                 <div>
-                    <SliderTitle title={``} />
                     <Image className="w-full" src={mobile_app2} width={320} alt='QuickTrade Pro 2' />
                 </div>
                 <div>
-                    <SliderTitle title={``} />
                     <Image className="w-full transform" src={hero_image2} width={320} alt='QuickTrade Pro 3' />
                 </div>
 

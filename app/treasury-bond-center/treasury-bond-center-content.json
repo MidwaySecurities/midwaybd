@@ -77,15 +77,14 @@
   },
   "nextAuction": {
     "label": "Next Auction",
-    "tenor": "",
-    "date": "",
-    "amount": "",
-    "applyBy": "",
+    "tenor": "2-Year",
+    "date": "5 Jan 2027",
+    "amount": "৳4,500 Cr",
+    "applyBy": "Thursday 31 Dec 2026, 1:00 PM",
     "applyNote": "Clients apply in the Midway Portal by Thursday 1:00 PM for next week’s auction.",
     "cta": "Apply via Midway Portal",
     "awaitingTitle": "Next Auction Dates Not Published Yet",
-    "awaitingText": "Bangladesh Bank has not published its next Treasury Bond auction dates. This box updates as soon as it does.",
-    "awaiting": true
+    "awaitingText": "Bangladesh Bank has not published its next Treasury Bond auction dates. This box updates as soon as it does."
   },
   "frequency": {
     "title": "Auction Frequency by Tenor",
@@ -252,7 +251,7 @@
     "title": "Treasury Bond Auctions and Yields in Bangladesh | Midway",
     "description": "Bangladesh Treasury Bond yield curve, latest auction results and cut-off yields, the next auction date, and how to apply through Midway Securities.",
     "datePublished": "2026-09-20",
-    "dateModified": "2026-12-30",
+    "dateModified": "2026-12-31",
     "section": "Government Bonds",
     "image": "/og/treasury-bond-center.png",
     "breadcrumb": [

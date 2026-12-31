@@ -90,20 +90,28 @@ export default function BondVsDepositCalculator({ content = defaultContent }) {
 
   const url = (meta.origin || "") + meta.path;
   const jsonLd = [
-    { "@context": "https://schema.org", "@type": "WebApplication", name: header.headline, url, description: meta.description,
+    {
+      "@context": "https://schema.org", "@type": "WebApplication", name: header.headline, url, description: meta.description,
       applicationCategory: "FinanceApplication", operatingSystem: "Any", browserRequirements: "Requires JavaScript",
       offers: { "@type": "Offer", price: "0", priceCurrency: "BDT" },
-      provider: { "@type": "Organization", name: "Midway Securities Ltd.", url: meta.origin } },
-    { "@context": "https://schema.org", "@type": "FAQPage",
-      mainEntity: faq.items.map((i) => ({ "@type": "Question", name: i.q, acceptedAnswer: { "@type": "Answer", text: i.a } })) },
-    { "@context": "https://schema.org", "@type": "BreadcrumbList",
-      itemListElement: header.breadcrumb.map((b, i) => ({ "@type": "ListItem", position: i + 1, name: b,
+      provider: { "@type": "Organization", name: "Midway Securities Ltd.", url: meta.origin }
+    },
+    {
+      "@context": "https://schema.org", "@type": "FAQPage",
+      mainEntity: faq.items.map((i) => ({ "@type": "Question", name: i.q, acceptedAnswer: { "@type": "Answer", text: i.a } }))
+    },
+    {
+      "@context": "https://schema.org", "@type": "BreadcrumbList",
+      itemListElement: header.breadcrumb.map((b, i) => ({
+        "@type": "ListItem", position: i + 1, name: b,
         // Google requires "item" (an absolute URL) on every step: parents from CRUMB_PATHS, the last step is this page.
-        item: (meta.origin || "") + (i === header.breadcrumb.length - 1 ? meta.path : (CRUMB_PATHS[b] || "/")) })) },
+        item: (meta.origin || "") + (i === header.breadcrumb.length - 1 ? meta.path : (CRUMB_PATHS[b] || "/"))
+      }))
+    },
   ];
 
   return (
-    <div className="mx-auto max-w-6xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
+    <div className="mx-auto max-w-7xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <section className="border-b border-[#e5e7e5] bg-white px-4 pb-6 pt-5 md:px-10 md:pb-10 md:pt-8">

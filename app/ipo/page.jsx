@@ -87,13 +87,13 @@ export const metadata = {
     url: 'https://midwaybd.com/ipo',
     type: 'website',
     images: [
-    {
-      url: 'https://midwaybd.com/og/ipo.png',
-      width: 1200,
-      height: 630,
-      alt: 'IPO | Midway Securities',
-    },
-  ],
+      {
+        url: 'https://midwaybd.com/og/ipo.png',
+        width: 1200,
+        height: 630,
+        alt: 'IPO | Midway Securities',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
@@ -112,7 +112,7 @@ export default function IPOPage({ content = defaultContent }) {
   const { steps, good, club } = part2;
 
   return (
-    <div className="mx-auto max-w-6xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
+    <div className="mx-auto max-w-7xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(buildGraph(content, site)) }} />
 
       {/* Header */}
@@ -269,12 +269,12 @@ export default function IPOPage({ content = defaultContent }) {
           <details className="group">
             <summary className="flex cursor-pointer list-none items-center justify-center gap-1.5 py-3 text-[14px] font-semibold text-[#0b78bd] [&::-webkit-details-marker]:hidden">More Questions ({faq.items.length - faq.visible})<Icon name="chevron" className="h-4 w-4 transition-transform group-open:rotate-180" /></summary>
             <div className="space-y-2">
-          {faq.items.slice(faq.visible).map((f) => (
-            <details key={f.q} className="group rounded-lg border border-[#e5e7e5] bg-[#f7f8f7]">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-4 text-[14px] font-semibold [&::-webkit-details-marker]:hidden">{f.q}<Icon name="chevron" className="h-4 w-4 shrink-0 text-[#004990] transition-transform group-open:rotate-180" /></summary>
-              <p className="px-4 pb-4 text-[14px] leading-relaxed text-[#4b5563]">{f.a}</p>
-            </details>
-          ))}
+              {faq.items.slice(faq.visible).map((f) => (
+                <details key={f.q} className="group rounded-lg border border-[#e5e7e5] bg-[#f7f8f7]">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-4 text-[14px] font-semibold [&::-webkit-details-marker]:hidden">{f.q}<Icon name="chevron" className="h-4 w-4 shrink-0 text-[#004990] transition-transform group-open:rotate-180" /></summary>
+                  <p className="px-4 pb-4 text-[14px] leading-relaxed text-[#4b5563]">{f.a}</p>
+                </details>
+              ))}
             </div>
           </details>
         </div>

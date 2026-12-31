@@ -55,7 +55,7 @@ export default function SiteFooter({ content = defaultContent }) {
 
   return (
     <footer className="bg-[#0b1220] text-white">
-      <div className="mx-auto max-w-6xl lg:container px-4 md:px-10">
+      <div className="mx-auto max-w-7xl lg:container px-4 md:px-10">
         {/* Registration */}
         <div className={"border-b py-5 md:py-6 " + line}>
           <p className="text-[11px] font-semibold uppercase tracking-wide text-[#fad870]">{registration.title}</p>
@@ -77,7 +77,7 @@ export default function SiteFooter({ content = defaultContent }) {
         <div className="py-6 md:grid md:grid-cols-[1.4fr_1fr_1fr_1fr_1fr] md:gap-6 md:py-10">
           <div className="mb-4 md:mb-0">
             <Link href={links.home} className="block text-[20px] font-semibold">{brand.name}</Link>
-            <p className= {`mt-2 text-[24px] leading-tight text-[#fad870] ${architectsDaughter.className} `}>{brand.tagline}</p>
+            <p className={`mt-2 text-[24px] leading-tight text-[#fad870] ${architectsDaughter.className} `}>{brand.tagline}</p>
             <Link href={links.openBo} target="_blank" className="mt-4 block rounded-lg bg-[#fad870] px-5 py-3 text-center text-[14px] font-semibold text-[#0b1220] md:max-w-[200px]">{brand.openBo}</Link>
           </div>
           {groups.map((g, i) => (

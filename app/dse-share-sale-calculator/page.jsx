@@ -156,8 +156,8 @@ export default function ShareSaleCalculator({ content = defaultContent, rules = 
 
   const warn = r && r.status !== "ok" ? (
     r.status === "closed" ? t(r.why === "holiday" ? messages.closedHoliday : r.why === "recordDay" ? messages.closedRecordDay : messages.closedWeekend, { date: long(r.tradeDate), weekday: labels.weekdays[new Date(r.tradeDate + "T00:00:00Z").getUTCDay()], name: r.name })
-    : r.status === "invalid" ? t(messages[r.why], { from: long(cal.from) })
-    : t({ calendar: messages.checkCalendar, unconfirmed: messages.checkUnconfirmed, category: messages.checkCategory, spotUnknown: messages.checkSpotUnknown, badRecord: messages.checkBadRecord }[r.why], { through: cal.through ? long(cal.through) : "", record: r.recordDate ? long(r.recordDate) : "" })
+      : r.status === "invalid" ? t(messages[r.why], { from: long(cal.from) })
+        : t({ calendar: messages.checkCalendar, unconfirmed: messages.checkUnconfirmed, category: messages.checkCategory, spotUnknown: messages.checkSpotUnknown, badRecord: messages.checkBadRecord }[r.why], { through: cal.through ? long(cal.through) : "", record: r.recordDate ? long(r.recordDate) : "" })
   ) : null;
 
   // Share card lines (category, spot status on the trade day, next spot window, record date still in words)
@@ -205,7 +205,7 @@ export default function ShareSaleCalculator({ content = defaultContent, rules = 
   const catOptions = rules.categories.map((c) => ({ id: c, label: c }));
 
   return (
-    <main lang={lang} style={bn ? { fontFamily: '"Noto Sans Bengali","Segoe UI",system-ui,sans-serif' } : undefined} className={"mx-auto max-w-6xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0 " + (bn ? "[&_.leading-relaxed]:leading-[1.85]" : "")}>
+    <main lang={lang} style={bn ? { fontFamily: '"Noto Sans Bengali","Segoe UI",system-ui,sans-serif' } : undefined} className={"mx-auto max-w-7xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0 " + (bn ? "[&_.leading-relaxed]:leading-[1.85]" : "")}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(graph) }} />
 
       <header className="border-b border-[#e5e7e5] bg-white px-4 pb-6 pt-5 md:px-10 md:pb-10 md:pt-8">

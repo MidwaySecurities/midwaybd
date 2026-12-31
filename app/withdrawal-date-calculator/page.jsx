@@ -96,8 +96,8 @@ export default function WithdrawalDateCalculator({ content = defaultContent, rul
   const r = ready ? calculate(rules, mode === "sale" ? { mode, saleDate, category, spot: spot === "yes", amount: amt } : { mode, requestDate, amount: amt }, now, lang) : null;
   const warn = r && r.status !== "ok" ? (
     r.status === "closed" ? t(r.why === "holiday" ? messages.closedHoliday : messages.closedWeekend, { date: long(r.saleDate), name: r.name })
-    : r.status === "invalid" ? t(messages[r.why] || messages.invalid)
-    : t(r.why === "unconfirmed" ? messages.checkUnconfirmed : messages.checkCalendar)
+      : r.status === "invalid" ? t(messages[r.why] || messages.invalid)
+        : t(r.why === "unconfirmed" ? messages.checkUnconfirmed : messages.checkCalendar)
   ) : null;
 
   const S = result.steps;
@@ -110,15 +110,15 @@ export default function WithdrawalDateCalculator({ content = defaultContent, rul
     ? (r.settled
       ? [[S.trade, long(r.tradeDate)], [settleStep("settled"), long(r.settlementDate)], [send, long(r.transferDate)], ...arrive]
       : [[S.trade, long(r.tradeDate)],
-         r.requestOpen ? [S.requestNow, S.requestNow.date] : [S.requestFrom, t(S.requestFrom.dateTemplate, { date: long(r.requestFrom) })],
-         [settleStep("settle"), long(r.settlementDate)],
-         [send, long(r.transferDate)], ...arrive])
+      r.requestOpen ? [S.requestNow, S.requestNow.date] : [S.requestFrom, t(S.requestFrom.dateTemplate, { date: long(r.requestFrom) })],
+      [settleStep("settle"), long(r.settlementDate)],
+      [send, long(r.transferDate)], ...arrive])
     : [[r.requestDay === r.requestDate ? S.requestDay : S.requestMoved, long(r.requestDay)], [send, long(r.transferDate)], ...arrive];
   const skippedText = r && r.status === "ok" && r.skipped.length ? t(result.skipped, { list: r.skipped.map((x) => `${x.name} (${x.from === x.to ? long(x.from) : long(x.from) + " to " + long(x.to)})`).join("; ") }) : null;
   const graph = buildGraph(content, site);
 
   return (
-    <div lang={lang} style={bn ? { fontFamily: '"Noto Sans Bengali","Segoe UI",system-ui,sans-serif' } : undefined} className={"mx-auto max-w-6xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0 " + (bn ? "[&_.leading-relaxed]:leading-[1.85]" : "")}>
+    <div lang={lang} style={bn ? { fontFamily: '"Noto Sans Bengali","Segoe UI",system-ui,sans-serif' } : undefined} className={"mx-auto max-w-7xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0 " + (bn ? "[&_.leading-relaxed]:leading-[1.85]" : "")}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(graph) }} />
 
       <header className="border-b border-[#e5e7e5] bg-white px-4 pb-6 pt-5 md:px-10 md:pb-10 md:pt-8">

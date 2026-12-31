@@ -99,7 +99,7 @@ export default function TreasuryBondCenterPage({ content = defaultContent, yield
   const graph = buildGraph(seoContent(content, yieldData), site);
 
   return (
-    <div className="mx-auto max-w-6xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
+    <div className="mx-auto max-w-7xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(graph) }} />
 
       {/* Header */}

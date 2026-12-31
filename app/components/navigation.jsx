@@ -8,7 +8,7 @@ const NavigationBar = () => {
         <>
             <Navigation />
             {/* <TimeDate /> */}
-            <div className='max-w-6xl lg:container m-auto mt-6'>
+            <div className='max-w-7xl lg:container m-auto mt-6'>
                 <FirstNavBar />
             </div>
             <div className="backdrop-blur-sm sticky top-0 z-9 py-6">

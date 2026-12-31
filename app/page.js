@@ -259,7 +259,7 @@ export default async function Home() {
                     height={300}
                     className="max-w-full h-auto filter drop-shadow-2xl rounded-xl"
                   /> */}
-                  <div className="w-[500px]">
+                  <div className="w-125">
                     <HeroCarousol />
                   </div>
                 </div>

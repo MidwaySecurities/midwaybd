@@ -145,7 +145,7 @@ function CalendarSection({ calendar, links }) {
     try {
       window.history.replaceState(null, "", "#" + k);
       (window.dataLayer = window.dataLayer || []).push({ event: "calendar_month_select", month: k });
-    } catch (e) {}
+    } catch (e) { }
   };
   const onKey = (e) => {
     const i = months.findIndex((m) => m.key === key);
@@ -322,7 +322,7 @@ export default function AuctionCalendarPage({ content = defaultContent }) {
   const graph = buildGraph(seoContent(content), site);
 
   return (
-    <div className="mx-auto max-w-6xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
+    <div className="mx-auto max-w-7xl lg:container bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(graph) }} />
 
       {/* Header */}

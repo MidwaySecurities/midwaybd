@@ -12,7 +12,7 @@ const NavigationBar = () => {
                 <FirstNavBar />
             </div>
             <div className="backdrop-blur-sm sticky top-0 z-9 py-6">
-                <div className="max-w-6xl lg:container m-auto sticky top-0 z-9">
+                <div className="max-w-7xl lg:container m-auto sticky top-0 z-9">
                     <SubNav />
                 </div>
             </div>

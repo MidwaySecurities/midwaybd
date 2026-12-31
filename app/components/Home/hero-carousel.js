@@ -8,11 +8,10 @@ import hero_image3 from '../../../public/images/home/hero-carousel/QTP-desktop.p
 import Image from "next/image";
 
 
-import React, { Component } from "react";
+import React from "react";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import SliderTitle from './slider-title'
 
 function HeroCarousol() {
     var settings = {

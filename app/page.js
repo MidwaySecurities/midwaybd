@@ -10,6 +10,7 @@ import TabsSection from "./components/TabSection";
 import DownloadAppbutton from "./components/DownloadAppbutton";
 import TradingPlatforms from "./components/TradingPlatforms";
 import { Icon } from "./icons";
+import HeroCarousol from "./components/Home/hero-carousel";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.midwaybd.com";
 
@@ -223,25 +224,13 @@ export default async function Home() {
           <div className="container mx-auto px-4 lg:px-0">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="order-2 lg:order-1">
-                <div className="hidden lg:block bg-white rounded-2xl shadow-2xl p-8 px-4 lg:px-8 lg:p-12">
+                <div className="hidden lg:block bg-white rounded-2xl shadow-2xl p-8 px-4 lg:px-12 lg:p-12">
                   <div className="space-y-6">
-                    {/* <div className="inline-flex items-center bg-blue-100 text-primary_color px-4 py-2 rounded-full font-medium">
-                      <span className="w-2 h-2 bg-primary_color rounded-full mr-2 animate-pulse"></span>
-                      Latest Technology
-                    </div> */}
-
-
-                    {/* <h2 id="quicktrade-heading" className="text-3xl lg:text-4xl font-bold text-gray-800">
-                      <span className="text-secondary_color">QuickTrade Pro</span> -
-                      <br />The Ultimate Trading App
-                    </h2> */}
                     <div className="flex flex-col md:flex-row gap-0 md:gap-2 justify-start items-start mb-0">
                       <div className="bg-blue-100 text-primary_color px-4 py-1 rounded-full font-medium text-sm mb-3 lg:mb-6">
-                        {/* <span className="w-2 h-2 bg-blue-500 rounded-full mr-2 animate-pulse"></span> */}
                         BSEC Registered
                       </div>
                       <div className="bg-blue-100 text-primary_color px-4 py-1 rounded-full font-medium text-sm mb-6">
-                        {/* <span className="w-2 h-2 bg-blue-500 rounded-full mr-2 animate-pulse"></span> */}
                         DSE TREC 142
                       </div>
                       <div className="bg-blue-100 text-primary_color px-4 py-1 rounded-full font-medium text-sm mb-6">
@@ -254,30 +243,8 @@ export default async function Home() {
                     </h2>
 
                     <p className="hidden lg:block text-lg text-gray-600 leading-relaxed">
-                      {/* <strong>QuickTrade Pro</strong> is designed to streamline your trading experience with its powerful, user-friendly platform. Whether you're a seasoned trader or just starting, our features include Real-time market trading, advanced charting tools, and seamless trade execution. */}
                       Real-time execution, advanced trading system, and secure BO account opening - built for Bangladesh's capital market.
                     </p>
-
-                    {/* <ul className="space-y-4 list-none">
-                      <li className="flex items-center space-x-3">
-                        <div className="w-6 h-6 text-primary_color items-center justify-center" aria-hidden="true">
-                          <span className="text-sm font-bold">✓</span>
-                        </div>
-                        <span className="text-gray-700">Real-time market trading & analytics</span>
-                      </li>
-                      <li className="flex items-center space-x-3">
-                        <div className="w-6 h-6 text-primary_color items-center justify-center" aria-hidden="true">
-                          <span className="text-sm font-bold">✓</span>
-                        </div>
-                        <span className="text-gray-700">Lightning-fast order execution</span>
-                      </li>
-                      <li className="flex items-center space-x-3">
-                        <div className="w-6 h-6 text-primary_color items-center justify-center" aria-hidden="true">
-                          <span className="text-sm font-bold">✓</span>
-                        </div>
-                        <span className="text-gray-700">Advanced charting & technical indicators</span>
-                      </li>
-                    </ul> */}
                     <DownloadAppbutton />
                   </div>
                 </div>
@@ -285,15 +252,16 @@ export default async function Home() {
 
               <div className="hidden lg:block order-1 lg:order-2 text-center">
                 <div className="relative inline-block">
-                  <img
+                  {/* <img
                     src="/images/home/quickTradePro.png"
                     alt="QuickTrade Pro mobile trading app screen showing live Bangladesh stock market charts"
                     width={700}
                     height={300}
                     className="max-w-full h-auto filter drop-shadow-2xl rounded-xl"
-                  />
-
-                  {/* <HeroSectionDesktop /> */}
+                  /> */}
+                  <div className="w-[500px]">
+                    <HeroCarousol />
+                  </div>
                 </div>
               </div>
             </div>

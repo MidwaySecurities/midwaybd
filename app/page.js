@@ -147,7 +147,7 @@ export default async function Home() {
       />
 
       <section className="my-3" aria-label="Live market data">
-        <div className="container mx-auto px-0 lg:px-0">
+        <div className="max-w-7xl lg:container mx-auto px-0 lg:px-8">
           <Tickers />
         </div>
       </section>
@@ -222,7 +222,7 @@ export default async function Home() {
         {/* QuickTrade Pro Showcase */}
         <section className="pb-0 lg:pb-8 pt-8 md:pt-4 bg-linear-to-br from-gray-50 to-blue-50 hidden lg:block" aria-labelledby="quicktrade-heading">
           <div className="container mx-auto px-4 lg:px-0">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="grid lg:grid-cols-2 gap-12 items-center px-8">
               <div className="order-2 lg:order-1">
                 <div className="hidden lg:block bg-white rounded-2xl shadow-2xl p-8 px-4 lg:px-12 lg:p-12">
                   <div className="space-y-6">
@@ -270,7 +270,7 @@ export default async function Home() {
 
         {/* Stock Chart Section */}
         <section className="py-16 bg-white" aria-labelledby="analytics-heading">
-          <div className="container mx-auto lg:px-0">
+          <div className="container mx-auto lg:px-8">
             <div className="text-center mb-12">
               <h2 id="analytics-heading" className="text-3xl lg:text-4xl font-bold text-gray-800 mb-4">
                 DSEX INDEX: <span className="text-secondary_color">LIVE</span>
@@ -288,7 +288,7 @@ export default async function Home() {
         {/* user choose */}
         <section className="py-16 lg:mb-0">
           <h2 className="text-3xl lg:text-5xl font-bold text-gray-800 mb-6 leading-tight text-center px-2">Which best <span className="bg-linear-to-r from-secondary_color to-primary_color bg-clip-text text-transparent">describes you?</span></h2>
-          <div className="mt-0 grid lg:grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 lg:gap-6 container m-auto px-2">
+          <div className="mt-0 grid lg:grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 lg:gap-6 container m-auto px-8">
             <Link href="/new-investor">
               <div className="flex sm:block items-center text-left sm:text-center gap-4 sm:gap-0 p-3 lg:p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition">
                 <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 sm:mx-auto sm:mb-3">

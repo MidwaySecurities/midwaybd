@@ -33,7 +33,7 @@ export default function PricingPage({ content = defaultContent }) {
   const card = "rounded-lg border border-[#e5e7e5] bg-white p-4 md:p-5";
 
   return (
-    <div className="mx-auto max-w-7xl lg:container px-8 lg:px-4 bg-[#f7f8f7] pb-4 text-[#111827] md:pb-0">
+    <div className="mx-auto max-w-7xl lg:container lg:px-8 lg:px-4 bg-[#f7f8f7] pb-4 text-[#111827] md:pb-0">
       {/* Header */}
       <section className="border-b border-[#e5e7e5] bg-white px-4 pb-6 pt-6 md:px-10 md:pb-12 md:pt-14">
         <h1 className="mt-2 max-w-2xl text-[26px] font-semibold leading-tight md:text-5xl md:leading-tight">{header.headline}</h1>

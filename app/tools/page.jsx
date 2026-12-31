@@ -35,7 +35,7 @@ export default function ToolsHubPage({ content = defaultContent }) {
   const graph = buildGraph(c, site);
 
   return (
-    <main className="mx-auto max-w-7xl lg:container px-8 bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
+    <main className="mx-auto max-w-7xl lg:container lg:px-8 bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(graph) }} />
 
       {/* Header */}

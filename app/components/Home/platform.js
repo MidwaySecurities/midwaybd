@@ -57,7 +57,7 @@ const Platform = () => {
         <div className="max-w-7xl mx-auto px-4">
             {/* Desktop Layout */}
             <div className="hidden lg:block">
-                <div className="grid lg:grid-cols-2 gap-12 items-center">
+                <div className="grid lg:grid-cols-2 gap-12 items-center px-8">
                     {/* Content Side */}
                     <div className="space-y-8">
                         <div className="space-y-4">

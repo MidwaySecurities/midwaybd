@@ -55,7 +55,7 @@ export default function SiteFooter({ content = defaultContent }) {
 
   return (
     <footer className="bg-[#0b1220] text-white">
-      <div className="mx-auto max-w-7xl lg:container px-8 px-4 md:px-10">
+      <div className="mx-auto max-w-7xl lg:container lg:px-8 px-4 md:px-10">
         {/* Registration */}
         <div className={"border-b py-5 md:py-6 " + line}>
           <p className="text-[11px] font-semibold uppercase tracking-wide text-[#fad870]">{registration.title}</p>

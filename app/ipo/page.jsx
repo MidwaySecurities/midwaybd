@@ -112,7 +112,7 @@ export default function IPOPage({ content = defaultContent }) {
   const { steps, good, club } = part2;
 
   return (
-    <div className="mx-auto max-w-7xl lg:container px-8 bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
+    <div className="mx-auto max-w-7xl lg:container lg:px-8 bg-[#f7f8f7] pb-24 text-[#111827] md:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: graphToString(buildGraph(content, site)) }} />
 
       {/* Header */}
